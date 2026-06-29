@@ -1,0 +1,1001 @@
+restaurant_id,restaurant_name,area,cuisine,rating
+1,Choudhary-Rao,Malad,South Indian,3.1
+2,Kale Inc,Thane,Italian,3.4
+3,Raman-Sekhon,Kandivali,South Indian,4.4
+4,Dugar Ltd,Dombivli,South Indian,4.2
+5,Chatterjee-Mitter,Andheri,North Indian,3.2
+6,"Raju, Sule and Raval",Borivali,North Indian,4.1
+7,"Zacharia, Comar and Grover",Kandivali,Desserts,3.4
+8,Ratta Ltd,Panvel,Fast Food,4.6
+9,Rout Group,Andheri,Chinese,4.4
+10,Prabhakar and Sons,Dadar,Fast Food,3.3
+11,Bath Ltd,Mulund,Cafe,3.2
+12,Deshmukh Inc,Chembur,South Indian,3.7
+13,Oak-Chaudhari,Dadar,Fast Food,4.6
+14,Mukherjee and Sons,Kandivali,Biryani,4.1
+15,Koshy-Ratti,Dombivli,Desserts,3.2
+16,Sen-Apte,Thane,Cafe,4.2
+17,Rattan-Bhagat,Kandivali,South Indian,3.1
+18,Sen Inc,Borivali,Fast Food,5.0
+19,Chakraborty-Korpal,Kalyan,Italian,4.7
+20,"Walla, Mitter and Lad",Chembur,Fast Food,3.9
+21,Tripathi-Sidhu,Kalyan,Cafe,3.3
+22,"Mann, Mani and Pandey",Dadar,Italian,4.3
+23,Sheth-Narang,Kandivali,South Indian,4.2
+24,"Ganguly, Palla and Mohan",Powai,Italian,3.3
+25,"Chhabra, Kaul and Edwin",Chembur,Fast Food,5.0
+26,Khanna-Thaker,Malad,Italian,4.4
+27,Sane-More,Kalyan,North Indian,3.5
+28,Balay-Dhawan,Andheri,Cafe,3.8
+29,Yogi-Jhaveri,Bandra,Italian,4.8
+30,Sastry-Ranganathan,Panvel,Cafe,3.4
+31,Agarwal-Badal,Ghatkopar,Desserts,4.8
+32,Zachariah-Sur,Malad,Biryani,3.3
+33,Wali PLC,Powai,Italian,4.5
+34,Pau-Kashyap,Vashi,Fast Food,4.5
+35,Buch LLC,Chembur,Desserts,3.7
+36,"Doctor, Wable and Sagar",Powai,Biryani,3.2
+37,Prabhakar and Sons,Andheri,South Indian,3.3
+38,"Aggarwal, Sankar and Butala",Powai,Desserts,4.2
+39,Suri-Verma,Chembur,Desserts,4.2
+40,"Nayar, Bedi and Rau",Ghatkopar,Fast Food,4.9
+41,Tata-Solanki,Kalyan,North Indian,4.4
+42,Magar and Sons,Bandra,Fast Food,4.5
+43,Karpe Inc,Dadar,South Indian,3.6
+44,Patla-Agarwal,Powai,Biryani,3.0
+45,Choudhry LLC,Kandivali,Fast Food,4.9
+46,"Ram, Deshmukh and Dhillon",Mulund,Chinese,4.0
+47,Swamy PLC,Bandra,Fast Food,4.7
+48,Mital-Barad,Vashi,Italian,3.3
+49,Mani PLC,Mulund,Chinese,4.1
+50,"Mahajan, Warrior and Sharaf",Mulund,North Indian,4.2
+51,Menon LLC,Ghatkopar,North Indian,3.2
+52,Pillay LLC,Dadar,Fast Food,3.5
+53,Kata LLC,Borivali,South Indian,3.2
+54,Baral-Arora,Ghatkopar,South Indian,5.0
+55,Chaudry-Patla,Vashi,Chinese,3.3
+56,Warrior-Rana,Ghatkopar,Chinese,3.5
+57,"Bandi, Bhatt and Salvi",Kalyan,Desserts,4.9
+58,Sabharwal-Dhingra,Dombivli,Italian,4.4
+59,Suresh Inc,Chembur,Cafe,3.9
+60,Brahmbhatt and Sons,Vashi,Biryani,3.2
+61,Sarna LLC,Borivali,South Indian,3.7
+62,"Warrior, Ramakrishnan and Deshmukh",Panvel,Italian,4.2
+63,Das-Shanker,Andheri,South Indian,4.4
+64,Mani and Sons,Andheri,Italian,3.1
+65,Nigam and Sons,Andheri,Cafe,3.1
+66,Dixit-Chada,Borivali,Fast Food,4.3
+67,Garde-Jain,Borivali,Chinese,4.4
+68,"Tailor, Andra and Parikh",Dombivli,Biryani,3.5
+69,"Khosla, Kamdar and Dutt",Ghatkopar,Desserts,3.4
+70,"Bhatia, Venkataraman and Bir",Bandra,Desserts,3.7
+71,"Rajan, Varty and Mistry",Chembur,Biryani,4.7
+72,Konda-Talwar,Andheri,South Indian,3.1
+73,"Roy, Brar and Pillai",Kandivali,Cafe,4.6
+74,"Randhawa, Subramaniam and Golla",Bandra,Italian,3.4
+75,"Kadakia, Batta and Saxena",Vashi,Biryani,3.3
+76,Nath PLC,Powai,Fast Food,3.9
+77,"Dhar, Rout and Suresh",Kalyan,South Indian,3.9
+78,Palla and Sons,Kalyan,South Indian,3.1
+79,Padmanabhan Inc,Vashi,North Indian,4.9
+80,"Buch, Nori and Rastogi",Dombivli,Italian,3.3
+81,Kala Inc,Ghatkopar,Biryani,3.4
+82,Master-Master,Chembur,North Indian,3.3
+83,"Bhattacharyya, Borde and Bhalla",Andheri,Desserts,3.5
+84,Chandra-Dhillon,Mulund,Biryani,3.6
+85,Bose-Randhawa,Kandivali,Biryani,3.3
+86,Khatri Inc,Thane,Italian,4.9
+87,"Jayaraman, Borde and Mander",Panvel,North Indian,4.5
+88,Datta and Sons,Andheri,North Indian,4.2
+89,Bhandari PLC,Vashi,Chinese,3.1
+90,"Swamy, Doctor and Dar",Vashi,South Indian,4.7
+91,Zacharia Group,Bandra,South Indian,4.4
+92,Sarraf and Sons,Borivali,Desserts,3.2
+93,"Pai, Kuruvilla and Dalal",Dombivli,Italian,4.2
+94,"Hayer, Sehgal and Vora",Andheri,South Indian,3.8
+95,Sane PLC,Panvel,Cafe,4.9
+96,Divan Inc,Borivali,Cafe,3.5
+97,Goyal Inc,Chembur,Chinese,4.3
+98,"Patla, Nair and Raja",Thane,Biryani,3.6
+99,Sankar-Kothari,Mulund,South Indian,3.0
+100,Dey and Sons,Panvel,South Indian,3.1
+101,Dewan-Kapoor,Borivali,Fast Food,3.3
+102,Gole Group,Dadar,South Indian,4.8
+103,Dhar LLC,Dadar,Fast Food,3.3
+104,Lad-Munshi,Kalyan,Fast Food,4.2
+105,Prabhakar-Goel,Mulund,North Indian,4.3
+106,Dua and Sons,Vashi,Fast Food,4.9
+107,Dara Group,Bandra,Chinese,3.5
+108,Ganguly Group,Dombivli,South Indian,4.5
+109,"Hayre, Thaman and Sule",Powai,Fast Food,3.6
+110,"Yogi, Mody and Tata",Borivali,Cafe,3.4
+111,"Khurana, Chaudhary and Yohannan",Malad,Fast Food,4.0
+112,Nazareth-Acharya,Thane,North Indian,3.2
+113,Sarna-Kalla,Chembur,Fast Food,3.1
+114,"Singh, Dhillon and Lad",Dadar,Chinese,4.3
+115,Menon LLC,Thane,Chinese,4.5
+116,Sule PLC,Vashi,Desserts,4.1
+117,Mitter and Sons,Bandra,South Indian,4.9
+118,"Ratta, Ahuja and Setty",Kandivali,Chinese,4.1
+119,Parikh-Chad,Kalyan,Cafe,4.2
+120,Dora Ltd,Powai,Desserts,3.3
+121,Rajagopalan PLC,Thane,Cafe,4.8
+122,"Magar, Randhawa and Mall",Mulund,North Indian,4.8
+123,Natt and Sons,Borivali,Italian,4.3
+124,"Arya, Dixit and Pau",Dadar,Desserts,4.9
+125,Wali Inc,Kandivali,Chinese,4.9
+126,Dhar Group,Borivali,Chinese,5.0
+127,Hayer-Dyal,Mulund,Chinese,4.8
+128,"Ramachandran, Nigam and Jani",Andheri,Chinese,4.5
+129,"Nagi, Kannan and Kanda",Dadar,Desserts,4.6
+130,Sarin Inc,Kalyan,Italian,3.5
+131,Narula PLC,Mulund,South Indian,3.8
+132,Ben LLC,Andheri,Biryani,3.4
+133,"Vig, Sekhon and Shan",Kalyan,Biryani,3.7
+134,Buch Ltd,Kalyan,Italian,3.4
+135,Nadkarni LLC,Malad,Italian,3.8
+136,Oza-Sankaran,Thane,South Indian,4.9
+137,Sekhon-Bhatt,Thane,Cafe,4.3
+138,"Verma, Nayak and Kara",Chembur,Cafe,4.9
+139,Sodhi-Din,Bandra,Fast Food,3.4
+140,Roy-Balay,Thane,North Indian,3.2
+141,"Buch, Kumer and Dass",Chembur,Cafe,4.5
+142,Khatri-Prabhu,Dadar,Desserts,4.2
+143,Trivedi PLC,Vashi,South Indian,3.8
+144,Dara PLC,Panvel,Italian,3.5
+145,Ratta-Shenoy,Kandivali,Desserts,3.0
+146,"Morar, Gupta and Mahajan",Dombivli,Italian,3.7
+147,Hari LLC,Bandra,Cafe,4.2
+148,Wali Inc,Malad,South Indian,4.4
+149,Oak Group,Thane,Fast Food,4.3
+150,Sarraf PLC,Dadar,Desserts,4.4
+151,"Bal, Raju and Gopal",Vashi,Chinese,3.4
+152,"Salvi, Tella and Sarin",Malad,Desserts,4.4
+153,Pall Inc,Dombivli,Chinese,4.2
+154,Dhawan and Sons,Thane,Desserts,4.1
+155,"Chhabra, Virk and Sekhon",Andheri,Fast Food,3.6
+156,Muni LLC,Chembur,Cafe,3.9
+157,Mukherjee-Naik,Ghatkopar,Italian,4.0
+158,"Biswas, Kade and Singhal",Mulund,Chinese,4.3
+159,Nagar Group,Thane,Cafe,3.2
+160,Gulati-Seshadri,Mulund,Italian,4.3
+161,"Parsa, Majumdar and Mitter",Borivali,Italian,3.3
+162,Goel-Dayal,Andheri,Italian,5.0
+163,"Radhakrishnan, Wable and Bedi",Panvel,South Indian,3.9
+164,Rege-Tiwari,Dombivli,Italian,4.4
+165,Pandit Ltd,Chembur,Biryani,3.8
+166,Maharaj-Kulkarni,Powai,North Indian,4.8
+167,Bhandari PLC,Kalyan,South Indian,4.6
+168,Chada Group,Borivali,Chinese,4.6
+169,D’Alia-Master,Kandivali,Biryani,3.1
+170,"Dhingra, Prabhu and Sami",Borivali,South Indian,3.9
+171,Kothari-Dar,Mulund,Biryani,4.3
+172,Ramesh Ltd,Vashi,Cafe,4.9
+173,"Wagle, Sachar and Hans",Dombivli,Biryani,4.2
+174,"Dugar, Pau and Dalal",Kandivali,Desserts,4.7
+175,"Tank, Kakar and Ramanathan",Vashi,Biryani,4.8
+176,"Bhalla, Ramakrishnan and Om",Kandivali,Biryani,3.9
+177,Saran Inc,Mulund,Italian,4.7
+178,Hans-Subramanian,Thane,Biryani,4.3
+179,Shankar-Dutta,Thane,Biryani,3.2
+180,Naik-Tara,Thane,Italian,3.5
+181,Bora and Sons,Dadar,South Indian,3.3
+182,"Tandon, Shan and Gill",Borivali,Desserts,4.4
+183,"Tak, Dhillon and Agate",Kandivali,Italian,3.1
+184,"Salvi, Issac and Bandi",Chembur,Cafe,4.1
+185,"Gala, Kar and Vala",Chembur,North Indian,3.4
+186,"Sarraf, Divan and Som",Chembur,Desserts,4.8
+187,"Sami, Majumdar and Dhillon",Panvel,North Indian,4.7
+188,"Varughese, Rana and Om",Mulund,Desserts,4.0
+189,Dass-Johal,Dadar,Fast Food,4.5
+190,"Thaker, Kale and Babu",Kalyan,Desserts,4.1
+191,Kumer-Ravel,Kandivali,Italian,4.0
+192,Contractor Ltd,Thane,Desserts,4.0
+193,Pillay-Ahluwalia,Chembur,Cafe,4.3
+194,Sha-Bansal,Mulund,Desserts,4.4
+195,"Bains, Rau and Krishnan",Kalyan,Biryani,4.8
+196,Sankar-Krishnan,Panvel,North Indian,4.8
+197,"Mital, Naidu and Dutt",Panvel,North Indian,3.2
+198,Vala Inc,Chembur,Chinese,4.7
+199,Dasgupta PLC,Powai,North Indian,3.5
+200,Kashyap LLC,Dadar,Italian,3.9
+201,Mangal Ltd,Dadar,Desserts,3.6
+202,Dey-Subramanian,Kalyan,Desserts,3.5
+203,"Subramanian, Behl and Nagarajan",Bandra,Biryani,3.0
+204,Doctor Group,Vashi,North Indian,5.0
+205,"Patil, Mallick and Pall",Dadar,Italian,4.3
+206,Devi-Lalla,Mulund,North Indian,4.5
+207,Mahajan-Ranganathan,Borivali,Italian,4.7
+208,Walia-Chad,Panvel,Chinese,3.5
+209,Brar-Rai,Ghatkopar,South Indian,4.1
+210,"Sura, Sandhu and Bahri",Borivali,Biryani,4.4
+211,"Kari, Seshadri and Kapoor",Mulund,Cafe,3.3
+212,Pant PLC,Panvel,South Indian,4.6
+213,Ganguly-Varty,Powai,Fast Food,3.2
+214,"Sahni, Raj and Kapur",Andheri,Fast Food,4.2
+215,Rana-Ravi,Dombivli,Desserts,3.8
+216,Garg-Dey,Kandivali,Italian,3.2
+217,Karan PLC,Kandivali,Italian,3.2
+218,Kurian-Arya,Mulund,Fast Food,4.7
+219,"Dhawan, Sodhi and Sathe",Panvel,South Indian,4.6
+220,Padmanabhan Group,Panvel,North Indian,3.7
+221,"Dasgupta, Sharaf and Som",Chembur,Cafe,3.1
+222,"Murthy, Srinivasan and Grewal",Malad,Cafe,3.0
+223,"Atwal, Kari and Nath",Chembur,Biryani,3.2
+224,Kaul Ltd,Dadar,Biryani,4.4
+225,"Goda, Koshy and Thakur",Chembur,Chinese,4.5
+226,Mukhopadhyay and Sons,Malad,Fast Food,4.2
+227,Palan LLC,Dombivli,Biryani,3.9
+228,Lata-Bhat,Kalyan,Fast Food,3.6
+229,Sachdev PLC,Borivali,South Indian,3.6
+230,Kata-Mann,Ghatkopar,Italian,4.5
+231,Wason Inc,Panvel,Desserts,3.7
+232,"Sankar, Barman and Nazareth",Ghatkopar,Cafe,3.4
+233,"Ravi, Varty and Bakshi",Borivali,Cafe,4.6
+234,"Barad, Bhasin and Master",Dadar,Fast Food,4.8
+235,"Mall, Kumer and Zacharia",Kandivali,Fast Food,4.1
+236,"Dutta, Madan and Batra",Vashi,Italian,3.2
+237,"Vyas, Patla and Dass",Kandivali,Desserts,4.0
+238,Thaker PLC,Mulund,Italian,4.4
+239,Magar-Venkatesh,Malad,Biryani,3.9
+240,Buch PLC,Andheri,South Indian,3.6
+241,"Shukla, Dugal and Rajan",Chembur,Italian,3.6
+242,Goswami Group,Panvel,Cafe,3.9
+243,Jha Group,Vashi,Cafe,3.9
+244,"Bail, Dube and Agate",Kandivali,Cafe,3.7
+245,Basak PLC,Ghatkopar,Fast Food,3.6
+246,Dhillon-Samra,Borivali,South Indian,4.4
+247,Dash-Prakash,Dadar,South Indian,4.5
+248,"Biswas, Sankar and Gera",Mulund,Chinese,3.4
+249,Raju and Sons,Kandivali,Biryani,3.6
+250,Yohannan-Biswas,Panvel,Fast Food,5.0
+251,Dora Inc,Kalyan,Italian,3.6
+252,Sachdev Group,Dadar,Chinese,3.6
+253,Bail-Palla,Kandivali,Chinese,3.5
+254,Choudhry-Misra,Andheri,Fast Food,4.4
+255,"Brahmbhatt, Sem and Sheth",Powai,Biryani,3.2
+256,Prabhu and Sons,Andheri,Fast Food,3.9
+257,Acharya-Lala,Ghatkopar,Cafe,3.4
+258,Bail Group,Andheri,Fast Food,4.9
+259,Subramaniam-Sunder,Ghatkopar,South Indian,4.6
+260,"Ben, Pau and Anne",Chembur,Biryani,3.1
+261,"Bandi, Bains and Ramesh",Malad,North Indian,3.3
+262,Kata-Dave,Mulund,Fast Food,3.2
+263,Raj Group,Borivali,South Indian,4.1
+264,Patla Inc,Chembur,Italian,4.6
+265,"Din, Sheth and Din",Chembur,Biryani,4.8
+266,"Chopra, Singh and Chaudhari",Thane,Desserts,3.6
+267,"Karan, Saini and Aurora",Panvel,North Indian,4.2
+268,Ray-Sahota,Kandivali,South Indian,4.9
+269,Banik Ltd,Borivali,Italian,3.5
+270,"Chaudhari, Nagar and Talwar",Bandra,Chinese,3.5
+271,Bumb-Rau,Vashi,South Indian,3.3
+272,Ghosh-Raj,Chembur,Biryani,4.4
+273,Saxena-Gola,Ghatkopar,Fast Food,3.1
+274,Hora and Sons,Thane,Fast Food,4.4
+275,"Natt, Khurana and Modi",Ghatkopar,South Indian,4.4
+276,"Pradhan, Kashyap and Banik",Dombivli,Fast Food,4.6
+277,Jani PLC,Malad,Italian,3.9
+278,Pandey-Thaker,Vashi,Italian,4.3
+279,Rajagopalan PLC,Dombivli,Fast Food,4.7
+280,"Morar, Rau and Ganesh",Bandra,North Indian,3.3
+281,Sodhi-Som,Thane,Fast Food,3.9
+282,"Manda, Karpe and Badami",Ghatkopar,Fast Food,4.4
+283,"Balakrishnan, Dhillon and Pandey",Thane,Biryani,3.9
+284,"Baral, Bhavsar and Karnik",Panvel,North Indian,4.8
+285,"Pillai, Babu and Ramesh",Kandivali,Cafe,4.2
+286,Badal and Sons,Andheri,South Indian,3.5
+287,Bail-Verma,Malad,North Indian,5.0
+288,Cheema-Peri,Malad,Fast Food,4.2
+289,"Naik, Jaggi and Handa",Mulund,Chinese,3.9
+290,Lalla-Tiwari,Malad,Biryani,4.8
+291,"Nayar, Lata and Mukherjee",Powai,Desserts,4.3
+292,"Chadha, Joshi and Tata",Ghatkopar,South Indian,3.9
+293,Soni-Dugal,Chembur,Cafe,3.6
+294,Nagar-Prashad,Bandra,Chinese,3.7
+295,"Kaur, Varghese and Jaggi",Kandivali,Biryani,3.6
+296,"Lata, Dara and Krishna",Chembur,North Indian,3.9
+297,Sant PLC,Dadar,Fast Food,3.6
+298,"Mitra, Bail and Anand",Mulund,Desserts,4.7
+299,Tank Ltd,Kalyan,North Indian,4.3
+300,Sundaram-Khanna,Vashi,Biryani,3.8
+301,Brahmbhatt-Acharya,Borivali,Cafe,4.2
+302,"Mani, Virk and Prabhu",Ghatkopar,Biryani,4.5
+303,Menon Ltd,Borivali,Fast Food,4.1
+304,"Puri, Gola and Divan",Dombivli,Fast Food,3.9
+305,Boase LLC,Kandivali,Biryani,3.2
+306,Sanghvi and Sons,Malad,Italian,4.4
+307,Nadig Ltd,Thane,North Indian,4.1
+308,"Dhar, Seshadri and Patel",Bandra,Italian,5.0
+309,Rout Ltd,Dombivli,South Indian,3.9
+310,Borah-Chhabra,Bandra,Chinese,4.0
+311,"Ganguly, Mahajan and Prakash",Kandivali,Fast Food,4.0
+312,Oak Group,Thane,Desserts,4.7
+313,Bhardwaj and Sons,Ghatkopar,Italian,3.9
+314,Roy-Brar,Powai,Desserts,3.4
+315,Mody LLC,Panvel,Chinese,4.7
+316,Parekh Inc,Thane,Desserts,3.7
+317,Prakash-Solanki,Mulund,Fast Food,4.6
+318,Sinha-Basak,Thane,Fast Food,4.7
+319,"Kurian, Patla and Sem",Panvel,Biryani,4.7
+320,Chaudhry Group,Ghatkopar,Biryani,3.7
+321,Sastry-Lad,Vashi,Desserts,3.9
+322,"Sabharwal, Nayar and Arya",Dadar,Italian,5.0
+323,Bali Group,Borivali,Desserts,3.5
+324,Dhar-Sandhu,Mulund,Desserts,3.1
+325,Nadkarni and Sons,Kandivali,Biryani,4.4
+326,"Kale, Gara and Palan",Mulund,Desserts,3.8
+327,Sheth-Sidhu,Malad,Chinese,4.0
+328,"Taneja, Dhar and Hayre",Andheri,Chinese,4.0
+329,"Uppal, Dhar and Radhakrishnan",Panvel,Cafe,4.7
+330,Kamdar-Pandya,Kalyan,Biryani,3.2
+331,Ravel and Sons,Dombivli,Biryani,3.0
+332,Sankaran-Sawhney,Powai,Desserts,4.7
+333,Rajan LLC,Powai,South Indian,3.9
+334,Dhillon PLC,Thane,Cafe,4.2
+335,Sagar Ltd,Chembur,South Indian,4.7
+336,"Chawla, Narang and Keer",Kalyan,Desserts,4.9
+337,"Naik, Kala and Rama",Malad,Biryani,4.7
+338,Bhatnagar-Doctor,Andheri,South Indian,3.5
+339,"Mukherjee, Joshi and Pathak",Malad,Fast Food,5.0
+340,"Chakraborty, Kant and Srinivas",Kandivali,South Indian,3.9
+341,Sundaram-Tak,Bandra,South Indian,3.9
+342,Palla-Buch,Kandivali,Fast Food,4.8
+343,Batta Inc,Andheri,Cafe,4.6
+344,Kalita LLC,Thane,Cafe,3.7
+345,Narang LLC,Powai,Italian,4.1
+346,"Kashyap, Bail and Mohanty",Panvel,Chinese,3.3
+347,"Subramaniam, Tandon and Reddy",Bandra,Desserts,4.2
+348,"Sen, Arya and Sant",Borivali,Biryani,4.8
+349,Barman Inc,Powai,Italian,3.9
+350,"Shankar, Rai and Kara",Thane,Biryani,3.5
+351,Kar Inc,Andheri,Biryani,4.8
+352,Krishnan Ltd,Malad,Chinese,3.1
+353,Goswami Inc,Dadar,Fast Food,4.3
+354,"Bhatti, Bhavsar and Kalita",Chembur,Fast Food,3.9
+355,Gaba-Sunder,Thane,Italian,5.0
+356,Kakar-Bhargava,Kalyan,Biryani,3.2
+357,Rastogi-Goel,Chembur,Cafe,4.1
+358,Rama-Devan,Kandivali,Fast Food,3.0
+359,Dugar-Sandhu,Kalyan,Desserts,3.5
+360,Khare-Mandal,Panvel,North Indian,4.8
+361,"Bajwa, Nagarajan and Setty",Kandivali,Biryani,4.7
+362,Menon LLC,Dombivli,Fast Food,4.6
+363,Savant and Sons,Borivali,Cafe,3.4
+364,"Goyal, Natt and Wadhwa",Borivali,Fast Food,4.4
+365,"Bahl, Borah and Khare",Kandivali,Chinese,4.3
+366,"Borah, Nadig and Varkey",Dombivli,North Indian,3.6
+367,Rau-Muni,Ghatkopar,North Indian,4.2
+368,Raj Inc,Kandivali,Chinese,3.2
+369,Salvi-Balay,Thane,Cafe,4.5
+370,Banerjee-Pai,Powai,Italian,3.3
+371,"Shere, Chana and Kade",Vashi,Cafe,4.1
+372,Sachdev-Oza,Dombivli,Fast Food,4.7
+373,Korpal-Dyal,Thane,Biryani,4.9
+374,Verma Group,Thane,Cafe,4.6
+375,Munshi-Deep,Ghatkopar,South Indian,3.3
+376,Korpal-Ben,Borivali,Desserts,4.9
+377,"Sarraf, Chand and Kara",Mulund,Cafe,3.2
+378,"Chadha, Parekh and Venkataraman",Chembur,North Indian,3.5
+379,"Reddy, Bhatnagar and Chandran",Bandra,Biryani,3.7
+380,"Baral, Dhingra and Dave",Kandivali,Fast Food,4.2
+381,"Chaudhari, Dash and Sarraf",Kalyan,Cafe,3.2
+382,Goyal and Sons,Borivali,Biryani,3.1
+383,Tara-Ghose,Dombivli,Cafe,4.8
+384,"Madan, Yogi and Mani",Borivali,South Indian,4.3
+385,"Arya, Mukhopadhyay and Sankaran",Ghatkopar,Fast Food,4.3
+386,Ahuja-Barad,Bandra,Chinese,3.1
+387,Balasubramanian Ltd,Andheri,Fast Food,5.0
+388,Garde-Narula,Bandra,South Indian,3.5
+389,"Ramakrishnan, Krishnamurthy and Buch",Vashi,Chinese,3.8
+390,"Rege, Gour and Narain",Dadar,Desserts,4.2
+391,"Balasubramanian, Shah and Ray",Kandivali,Chinese,4.8
+392,Walla-Ratta,Malad,South Indian,4.7
+393,Sankaran-Bhandari,Panvel,Desserts,4.9
+394,"Sandal, Kashyap and Dara",Thane,North Indian,4.4
+395,Palla PLC,Borivali,Biryani,3.9
+396,Munshi-Chanda,Borivali,Cafe,3.2
+397,"Aurora, Salvi and Pingle",Malad,Cafe,4.1
+398,Cheema LLC,Malad,Cafe,3.1
+399,Jhaveri Group,Thane,Italian,4.9
+400,Dhar-Sangha,Kalyan,Biryani,3.2
+401,"Chatterjee, Char and Nori",Borivali,North Indian,3.1
+402,"Parmer, Baral and Basu",Dadar,Italian,5.0
+403,Balasubramanian-Ramaswamy,Mulund,Italian,3.1
+404,Mahal-D’Alia,Mulund,Italian,4.2
+405,Batta PLC,Kalyan,Italian,3.7
+406,"Dubey, Kamdar and Subramaniam",Powai,North Indian,3.6
+407,"Gola, Nair and Sodhi",Powai,Chinese,4.1
+408,Iyer Group,Mulund,Chinese,3.2
+409,"Mani, Chakraborty and Gandhi",Kalyan,North Indian,3.3
+410,Bhattacharyya-Apte,Dadar,Italian,4.2
+411,"Doctor, Karan and Mody",Andheri,Chinese,3.5
+412,Tandon-Bora,Powai,Desserts,4.1
+413,Shan-Rama,Kandivali,South Indian,4.0
+414,Dhingra and Sons,Mulund,Cafe,4.0
+415,"Sathe, Batta and Sen",Bandra,Biryani,4.0
+416,"Lal, Bhandari and Nair",Panvel,North Indian,4.5
+417,Koshy LLC,Dombivli,Fast Food,3.9
+418,Ravel Inc,Andheri,North Indian,5.0
+419,"Sengupta, Kashyap and Pathak",Kalyan,Desserts,3.9
+420,Balan Group,Bandra,Biryani,4.4
+421,"Bose, Divan and Cherian",Ghatkopar,South Indian,4.8
+422,Kapoor-Karan,Dadar,Chinese,3.1
+423,"Rajagopalan, Venkataraman and Aggarwal",Thane,Cafe,3.8
+424,Ahluwalia Inc,Panvel,Fast Food,3.9
+425,Sengupta Group,Panvel,Desserts,3.2
+426,"Buch, Varty and Rana",Kandivali,South Indian,4.7
+427,"Kohli, Rastogi and Nazareth",Malad,Italian,3.9
+428,Kapur Inc,Dombivli,Italian,3.8
+429,Zachariah-Kade,Kalyan,Biryani,3.8
+430,Sama Ltd,Kandivali,South Indian,3.6
+431,Sen and Sons,Dadar,Fast Food,3.7
+432,"Basu, Bhat and Zacharia",Powai,Biryani,3.1
+433,"Sahota, Balakrishnan and Sawhney",Kalyan,South Indian,3.2
+434,Reddy-Lala,Bandra,Cafe,4.6
+435,Choudhry-Nadkarni,Vashi,North Indian,4.2
+436,Bora LLC,Vashi,Cafe,4.3
+437,Singhal LLC,Chembur,Cafe,4.7
+438,Ahuja Group,Mulund,Desserts,4.7
+439,Swamy-Ghosh,Kandivali,North Indian,4.9
+440,Baria-Bhalla,Panvel,Fast Food,3.7
+441,Golla-Rau,Panvel,Italian,3.3
+442,Kaur-Pau,Ghatkopar,Italian,4.7
+443,Cheema Group,Dadar,Cafe,3.2
+444,"Tandon, Bahri and Bala",Thane,Italian,4.6
+445,Buch-Salvi,Kalyan,North Indian,4.2
+446,"Bal, Magar and Sarraf",Malad,Fast Food,3.1
+447,Patel and Sons,Thane,Fast Food,4.8
+448,Krish PLC,Dadar,North Indian,3.4
+449,"Seth, Murthy and Srinivas",Powai,Desserts,3.1
+450,Sani-Borra,Kandivali,North Indian,3.2
+451,Nadig-Oommen,Vashi,Italian,3.8
+452,"Pingle, Raj and Randhawa",Ghatkopar,Cafe,3.3
+453,"Bahri, Vohra and Dey",Thane,Cafe,4.6
+454,Sama Ltd,Panvel,South Indian,4.8
+455,Tella-Lad,Powai,Chinese,4.5
+456,Pandey Ltd,Andheri,South Indian,3.5
+457,Mann Ltd,Malad,Desserts,4.0
+458,"Wadhwa, Kakar and Agrawal",Ghatkopar,Desserts,3.5
+459,"Mistry, Karan and Walia",Mulund,South Indian,3.7
+460,Bakshi-Dhar,Bandra,Fast Food,4.4
+461,Mohan Inc,Panvel,Biryani,4.1
+462,Peri Ltd,Thane,North Indian,3.4
+463,Dugal and Sons,Panvel,North Indian,3.0
+464,"Tara, Mahajan and Mutti",Thane,Italian,4.5
+465,Wagle PLC,Mulund,Fast Food,3.6
+466,"Bose, Suri and Krishnan",Bandra,North Indian,4.0
+467,"Khurana, Brahmbhatt and Chawla",Chembur,Chinese,3.3
+468,"Khanna, Krish and Aggarwal",Vashi,Italian,4.0
+469,Prabhakar PLC,Kalyan,Cafe,3.1
+470,Nagy PLC,Kalyan,North Indian,3.9
+471,"Kurian, Virk and Khalsa",Ghatkopar,South Indian,4.7
+472,Gandhi PLC,Panvel,Desserts,4.1
+473,"Mital, Dutt and Chatterjee",Kandivali,Desserts,3.6
+474,"Chaudhry, Dewan and Chadha",Chembur,North Indian,4.9
+475,"Pandya, Goda and Lall",Powai,Biryani,4.7
+476,Virk-Varughese,Dombivli,Cafe,3.2
+477,Ravi-Patel,Kalyan,South Indian,3.5
+478,Vasa Ltd,Panvel,Desserts,4.0
+479,"Lala, Bhagat and Raj",Chembur,Fast Food,4.5
+480,Sami-Prasad,Borivali,Cafe,4.6
+481,Ganguly-Shukla,Bandra,South Indian,4.1
+482,"Ravel, Nadkarni and Rege",Borivali,Cafe,3.7
+483,Vaidya Inc,Kalyan,Chinese,3.5
+484,"Singhal, Narayan and Malhotra",Powai,Fast Food,3.4
+485,"Tata, Seth and Narain",Panvel,Chinese,4.5
+486,Warrior-Munshi,Malad,South Indian,3.4
+487,Bhalla Inc,Mulund,Biryani,3.9
+488,Samra-Nadkarni,Panvel,Biryani,4.4
+489,Hora Group,Dombivli,Cafe,4.7
+490,"Sangha, Sundaram and Chaudhari",Malad,Cafe,3.3
+491,Chaudry-Chandran,Bandra,Biryani,3.9
+492,Som LLC,Thane,Fast Food,4.2
+493,Devi-Varghese,Dadar,South Indian,3.6
+494,Raja and Sons,Ghatkopar,North Indian,3.1
+495,Behl Inc,Kalyan,Fast Food,3.2
+496,Kata-Chakraborty,Kalyan,South Indian,4.2
+497,Narayan PLC,Vashi,Desserts,3.9
+498,"Hari, Ganesh and Cherian",Vashi,North Indian,3.9
+499,Rau LLC,Mulund,Italian,3.6
+500,"Agarwal, Lall and Dhawan",Ghatkopar,Chinese,4.9
+501,Deol-Ramanathan,Ghatkopar,South Indian,4.6
+502,Warrior and Sons,Kalyan,Cafe,5.0
+503,"Bora, Maharaj and Mall",Bandra,Chinese,3.1
+504,Mangat-Khatri,Kandivali,Biryani,5.0
+505,Bava-Nagi,Vashi,Chinese,3.7
+506,Roy-Doshi,Dombivli,Fast Food,3.8
+507,"Rajagopal, Sampath and Memon",Mulund,Cafe,4.4
+508,"Nagarajan, Shah and Mahajan",Andheri,Cafe,3.1
+509,"Srivastava, Bhandari and Ahuja",Bandra,Desserts,3.6
+510,"Mitra, Varkey and Dalal",Kandivali,Chinese,3.7
+511,Vyas and Sons,Panvel,Chinese,4.8
+512,Palla LLC,Thane,Desserts,3.3
+513,Luthra PLC,Kandivali,South Indian,3.6
+514,"Hegde, Kashyap and Dhingra",Chembur,Cafe,4.6
+515,Jain-Lata,Malad,South Indian,4.3
+516,"Sastry, Karan and Kamdar",Chembur,Cafe,3.0
+517,Borde and Sons,Thane,Chinese,4.9
+518,"Gola, Soman and Keer",Dadar,Biryani,3.4
+519,Bhargava-Batta,Powai,Chinese,3.2
+520,Seth-Chanda,Kalyan,South Indian,4.0
+521,Bir Group,Vashi,North Indian,4.3
+522,Narula Group,Dombivli,Chinese,4.2
+523,Kamdar Group,Powai,Chinese,3.4
+524,Gara-Majumdar,Kandivali,Chinese,4.4
+525,Tara-Khare,Andheri,Desserts,3.7
+526,"Pandya, Mohanty and Bassi",Kandivali,Italian,4.9
+527,Devan-Subramanian,Panvel,Fast Food,4.5
+528,"Nath, Devi and Pai",Mulund,Biryani,3.5
+529,Oommen-Goda,Borivali,Fast Food,4.9
+530,"Krishnamurthy, Basu and Lall",Mulund,Biryani,4.8
+531,"Chawla, Dixit and Chakraborty",Borivali,Cafe,4.4
+532,"Sule, Sarraf and Pillay",Panvel,Biryani,3.9
+533,"Narasimhan, Shukla and Mohanty",Thane,Desserts,4.0
+534,"Dugal, Barad and Tank",Chembur,Chinese,4.6
+535,Gaba-Saini,Mulund,Chinese,4.7
+536,Babu-Buch,Andheri,Biryani,4.7
+537,Nagy PLC,Vashi,South Indian,4.4
+538,Ramesh PLC,Vashi,South Indian,3.6
+539,Sachar Inc,Mulund,Chinese,3.5
+540,Loyal LLC,Dombivli,Chinese,4.7
+541,Thaker LLC,Bandra,Italian,4.6
+542,"Malhotra, Dar and Deol",Dombivli,Cafe,4.9
+543,"Hegde, Dass and Sathe",Chembur,North Indian,3.8
+544,Tata-Sethi,Dadar,Italian,3.8
+545,Rege-Sibal,Bandra,Cafe,3.4
+546,Madan Group,Dadar,South Indian,4.7
+547,Balan-Tara,Malad,Cafe,4.6
+548,Kale Inc,Powai,North Indian,3.6
+549,"Tandon, Rao and Vasa",Kalyan,Biryani,4.4
+550,"Tank, Vala and Nagar",Powai,Biryani,3.9
+551,Chandra LLC,Andheri,South Indian,3.0
+552,Bala PLC,Borivali,Chinese,4.1
+553,Singh Inc,Kandivali,Desserts,3.2
+554,Gill-Kibe,Thane,Italian,3.6
+555,Sethi Inc,Andheri,Italian,3.8
+556,"Jhaveri, Dora and Chaudhry",Mulund,Biryani,3.1
+557,"Naidu, Thaman and Iyengar",Kalyan,Biryani,4.2
+558,"Hari, Karpe and Hora",Andheri,Italian,4.4
+559,"Apte, Bora and Tella",Thane,Desserts,3.0
+560,"Raju, Acharya and Deep",Dadar,Italian,4.1
+561,Rajagopal-Wagle,Powai,South Indian,4.0
+562,Dey LLC,Dadar,South Indian,4.9
+563,Choudhary-Bhargava,Vashi,North Indian,3.8
+564,Date-Master,Ghatkopar,North Indian,4.3
+565,Hayre-Mody,Dadar,Fast Food,4.5
+566,Ray-Sinha,Dadar,South Indian,3.7
+567,Dhar-Tandon,Kandivali,South Indian,4.5
+568,"Shetty, Sahni and Sen",Kandivali,Cafe,3.3
+569,Grover-Jani,Dadar,Cafe,4.6
+570,Dey-Peri,Powai,Biryani,5.0
+571,Morar PLC,Ghatkopar,Chinese,4.6
+572,Lall-Wadhwa,Bandra,Biryani,3.1
+573,"Ghose, Grewal and Rout",Borivali,North Indian,4.6
+574,Vora PLC,Dombivli,North Indian,3.6
+575,Kanda-Pingle,Thane,Desserts,5.0
+576,Gulati LLC,Vashi,Biryani,3.5
+577,Chaudhary Group,Mulund,Italian,3.6
+578,"Sidhu, Wable and Seshadri",Kalyan,North Indian,4.7
+579,Oak Group,Dadar,Fast Food,3.2
+580,Sane and Sons,Dadar,Desserts,4.8
+581,"Khurana, Chokshi and Ramakrishnan",Kandivali,Biryani,4.8
+582,Chakraborty-Verma,Chembur,Cafe,4.9
+583,Banik Group,Ghatkopar,Biryani,3.7
+584,"Raja, Ahluwalia and Sule",Mulund,Fast Food,4.6
+585,Johal PLC,Kandivali,Desserts,3.2
+586,Konda-Chowdhury,Panvel,Chinese,4.1
+587,Hari Ltd,Dadar,South Indian,3.2
+588,Dubey-Nair,Malad,Fast Food,3.6
+589,Gara-Wali,Panvel,Desserts,3.3
+590,"Sandhu, D’Alia and Babu",Ghatkopar,Cafe,3.9
+591,Soni Inc,Kandivali,Cafe,4.2
+592,"Borra, Nadig and Randhawa",Chembur,Fast Food,4.3
+593,"Kale, Pillay and Mutti",Mulund,North Indian,3.2
+594,Bedi-Kale,Malad,Desserts,3.7
+595,Banerjee LLC,Mulund,Chinese,4.9
+596,Prabhu Inc,Powai,Biryani,3.1
+597,Nigam-Pal,Bandra,Italian,4.6
+598,"Chandran, Nagarajan and Sur",Dadar,Cafe,3.8
+599,D’Alia-Wali,Panvel,North Indian,4.2
+600,Patel Inc,Malad,Biryani,4.9
+601,Raman-Zachariah,Dadar,Biryani,4.5
+602,"Madan, Narasimhan and Toor",Panvel,Chinese,4.1
+603,"Dora, Bajwa and Pathak",Chembur,Cafe,4.3
+604,Sane LLC,Borivali,South Indian,3.1
+605,Verma PLC,Powai,Biryani,4.0
+606,"Chopra, Dalal and Manne",Dombivli,South Indian,3.5
+607,Gaba-Jha,Thane,Biryani,3.4
+608,"Mukhopadhyay, Narain and Wali",Panvel,Fast Food,4.4
+609,"Ravi, Kuruvilla and Dora",Ghatkopar,Italian,3.2
+610,Mandal Group,Kalyan,South Indian,3.9
+611,Sidhu Inc,Dombivli,Biryani,5.0
+612,Sahni Ltd,Mulund,Cafe,4.3
+613,Khurana LLC,Kandivali,South Indian,4.1
+614,Varghese PLC,Thane,Fast Food,4.7
+615,Kohli LLC,Kandivali,Chinese,4.6
+616,Char and Sons,Vashi,Italian,3.2
+617,Banik-Choudhury,Borivali,Chinese,3.5
+618,"Nadig, Pau and Mitra",Ghatkopar,North Indian,3.7
+619,Pillai Ltd,Panvel,Cafe,3.9
+620,Saini LLC,Vashi,Chinese,4.2
+621,"Shan, Vala and Sura",Bandra,South Indian,3.6
+622,"Parmar, Thakkar and Gokhale",Kandivali,Biryani,4.1
+623,Guha Inc,Mulund,Desserts,4.6
+624,Dey-Bahri,Bandra,Chinese,4.9
+625,Kumer-Jaggi,Malad,South Indian,3.9
+626,"Oommen, Goda and Johal",Malad,Cafe,3.3
+627,"Dyal, Chand and Goel",Kalyan,Chinese,4.5
+628,Chaudhuri Group,Powai,Desserts,4.0
+629,"Date, Deep and Basak",Kalyan,North Indian,4.7
+630,Muni and Sons,Vashi,Chinese,3.6
+631,Mammen-Gade,Powai,Cafe,4.9
+632,Patla-Mand,Borivali,Cafe,4.9
+633,Kari-Raj,Vashi,Fast Food,4.7
+634,"Patel, Kothari and Hayer",Thane,Italian,4.3
+635,Sane-Purohit,Vashi,Fast Food,3.3
+636,"Gopal, Venkataraman and Tank",Thane,South Indian,4.0
+637,Vig-Chanda,Powai,Chinese,3.3
+638,Mukhopadhyay-Narayan,Panvel,Cafe,4.7
+639,"Gupta, Pillai and Bhat",Panvel,North Indian,4.7
+640,Majumdar-Lalla,Andheri,South Indian,3.1
+641,"Balasubramanian, Dugar and Dhar",Malad,Fast Food,4.3
+642,"Sarkar, Aggarwal and Zachariah",Mulund,Desserts,4.2
+643,"Mallick, Ganesh and Nanda",Andheri,Biryani,4.8
+644,Wable-Jayaraman,Vashi,Fast Food,4.3
+645,Kant Group,Thane,Biryani,3.5
+646,"Sathe, Bhatia and Nagar",Mulund,Desserts,3.6
+647,Bassi LLC,Bandra,North Indian,3.3
+648,"Virk, Bhatia and Sen",Chembur,Biryani,3.9
+649,Srivastava Inc,Dadar,Chinese,3.6
+650,"Sani, Bawa and Jaggi",Kandivali,Cafe,4.5
+651,"Dugal, Balan and Ratti",Kalyan,Cafe,5.0
+652,Murthy-Sawhney,Powai,Cafe,4.0
+653,Nagar Inc,Bandra,Cafe,3.5
+654,Babu-Trivedi,Bandra,Fast Food,3.9
+655,Chacko LLC,Powai,South Indian,3.1
+656,Rama Inc,Chembur,Desserts,3.5
+657,"Deol, Nair and Sarraf",Kalyan,Chinese,4.6
+658,Naidu-Comar,Dombivli,Cafe,3.4
+659,"Dixit, Malhotra and Kurian",Powai,Biryani,5.0
+660,Narayan-Pall,Ghatkopar,Biryani,4.8
+661,Bawa PLC,Ghatkopar,North Indian,3.2
+662,Bhagat PLC,Chembur,Biryani,4.9
+663,"Vaidya, Dalal and Mannan",Borivali,Cafe,3.1
+664,"Nayar, Som and Jha",Thane,Biryani,4.2
+665,Pradhan-Venkataraman,Kalyan,Biryani,3.6
+666,Shetty-Patel,Andheri,South Indian,3.9
+667,Ahuja-Gala,Dombivli,Fast Food,4.5
+668,"Nazareth, Bose and Dar",Mulund,Desserts,3.7
+669,Shukla PLC,Chembur,North Indian,4.1
+670,Warrior-Wali,Borivali,Cafe,4.1
+671,"Taneja, Barad and Khatri",Bandra,Desserts,4.0
+672,Halder-Bandi,Mulund,Fast Food,4.7
+673,Nagi-Chauhan,Panvel,South Indian,3.3
+674,"Comar, Kakar and Char",Bandra,Desserts,3.7
+675,"Kota, Thaman and Samra",Dadar,Cafe,4.5
+676,"Sathe, Tak and Jhaveri",Borivali,Desserts,4.0
+677,"Bakshi, Swaminathan and Sarkar",Andheri,North Indian,3.3
+678,Vohra PLC,Dadar,Biryani,4.0
+679,"Doctor, Soman and Gupta",Powai,Chinese,3.7
+680,Garde-Vyas,Panvel,Cafe,3.3
+681,Thakur PLC,Panvel,Fast Food,4.2
+682,"Pingle, Deol and Madan",Vashi,Biryani,4.4
+683,Garg Ltd,Thane,Biryani,4.6
+684,"Thakur, Aggarwal and Buch",Dadar,Cafe,4.3
+685,Kumar-Badal,Chembur,Fast Food,4.6
+686,Handa LLC,Kandivali,North Indian,4.2
+687,"Tak, Loke and Roy",Thane,Italian,4.4
+688,Sandal-Narain,Panvel,Biryani,3.3
+689,"Kara, Chhabra and Bose",Malad,Desserts,3.3
+690,Nayak-Mall,Malad,Italian,3.1
+691,Dube Group,Kandivali,South Indian,3.4
+692,"Sanghvi, Boase and Sagar",Ghatkopar,Cafe,3.8
+693,"Dave, Goswami and Sagar",Chembur,Italian,3.8
+694,"Varghese, Wable and Bora",Mulund,Biryani,4.7
+695,"Sarraf, Amble and Jaggi",Kandivali,North Indian,4.4
+696,Sethi LLC,Vashi,Italian,4.1
+697,"Ghose, Krishnamurthy and Viswanathan",Malad,Biryani,4.1
+698,"Rege, Kumar and Mall",Dadar,Chinese,3.9
+699,Mitter Inc,Vashi,Cafe,4.1
+700,Kothari Inc,Malad,Fast Food,4.2
+701,Wable-Merchant,Borivali,Italian,3.6
+702,Bora Inc,Thane,Italian,4.9
+703,Kala LLC,Thane,Fast Food,4.4
+704,"Prasad, Ghosh and Sule",Kandivali,Biryani,3.6
+705,"Mohanty, Gupta and Dhillon",Dadar,Fast Food,3.6
+706,Saraf PLC,Panvel,Desserts,4.8
+707,Nagarajan and Sons,Chembur,Cafe,4.9
+708,Dixit Inc,Mulund,Chinese,3.6
+709,Sanghvi Ltd,Thane,South Indian,3.7
+710,Rajagopal Ltd,Ghatkopar,Fast Food,4.5
+711,Malhotra Group,Borivali,Italian,4.7
+712,"Mukhopadhyay, Dubey and Keer",Thane,Fast Food,3.3
+713,"Pandey, Hans and Dugar",Panvel,Italian,3.5
+714,Sangha-Khurana,Malad,Italian,4.3
+715,Gade-Rana,Andheri,South Indian,3.8
+716,Sankar and Sons,Kandivali,Biryani,3.2
+717,Apte Ltd,Mulund,Chinese,3.0
+718,"Shah, Ganesan and Grover",Vashi,Chinese,3.8
+719,"Madan, Dutta and Kalla",Dombivli,Biryani,4.0
+720,Deshmukh-Mannan,Borivali,Fast Food,3.6
+721,Shanker PLC,Malad,North Indian,4.8
+722,Dhingra-Divan,Bandra,Italian,4.1
+723,Bandi-Mutti,Kandivali,North Indian,4.8
+724,Vora LLC,Powai,Desserts,4.8
+725,"Hora, Kunda and Atwal",Powai,North Indian,5.0
+726,"Om, Kant and Dhillon",Chembur,Biryani,3.4
+727,Sawhney PLC,Kandivali,Fast Food,4.8
+728,Acharya LLC,Andheri,Fast Food,4.1
+729,Buch LLC,Bandra,Cafe,3.6
+730,Chhabra Ltd,Malad,Biryani,4.8
+731,Rege-Kant,Powai,Biryani,3.5
+732,"Memon, Sami and Sule",Mulund,South Indian,3.7
+733,Sha PLC,Kandivali,Biryani,4.3
+734,"Wable, Nagarajan and Dayal",Kandivali,Chinese,3.0
+735,Lala-Sehgal,Dadar,Fast Food,4.1
+736,Mangat-Samra,Mulund,Italian,3.4
+737,"Lata, Narang and Rao",Kalyan,Desserts,4.7
+738,Saraf-Vohra,Vashi,Cafe,3.2
+739,Majumdar-Handa,Malad,South Indian,3.4
+740,Deshmukh-Sastry,Powai,Biryani,3.6
+741,Deshmukh-Prabhakar,Borivali,North Indian,3.5
+742,"Shanker, Banerjee and Mukhopadhyay",Borivali,Biryani,4.5
+743,"Raghavan, Sawhney and Kanda",Dadar,Fast Food,4.2
+744,Lalla Inc,Panvel,North Indian,3.5
+745,"Kale, Brar and Dhar",Dadar,Italian,3.1
+746,"Luthra, Chhabra and Batta",Bandra,Biryani,3.6
+747,"Bahl, Patla and Chowdhury",Chembur,Fast Food,4.4
+748,Batta-Balakrishnan,Malad,Fast Food,3.7
+749,"Bandi, Chokshi and Varkey",Borivali,Italian,4.9
+750,"Srivastava, Pillay and Ramakrishnan",Ghatkopar,Chinese,3.9
+751,Chada Group,Panvel,Cafe,3.8
+752,Lala-Bal,Vashi,Biryani,4.5
+753,Ranganathan and Sons,Mulund,Italian,4.5
+754,Biswas and Sons,Malad,South Indian,4.1
+755,Bhattacharyya PLC,Vashi,Cafe,3.2
+756,"Patel, Ghosh and Lall",Panvel,South Indian,3.1
+757,"Varghese, Raval and Narayanan",Vashi,Italian,4.1
+758,"Thaman, Devi and Sabharwal",Powai,Chinese,3.7
+759,Talwar Ltd,Vashi,Biryani,3.2
+760,Karpe-Choudhry,Borivali,Biryani,3.2
+761,Khosla and Sons,Vashi,Biryani,4.6
+762,Sarin Ltd,Ghatkopar,Chinese,4.0
+763,"Sastry, Kala and Radhakrishnan",Ghatkopar,North Indian,4.1
+764,"Roy, Bhakta and Manda",Malad,Fast Food,4.4
+765,Comar-Mander,Chembur,Fast Food,4.6
+766,Konda-Patla,Kandivali,Italian,4.2
+767,Magar-Salvi,Andheri,Desserts,3.7
+768,Sanghvi-Dasgupta,Bandra,North Indian,4.9
+769,Toor-Samra,Bandra,Biryani,3.1
+770,"Sant, Ganguly and Gole",Chembur,Chinese,4.5
+771,"Sabharwal, Nath and Devan",Mulund,Desserts,3.7
+772,Aggarwal Inc,Dombivli,Desserts,3.9
+773,Lal-Viswanathan,Dombivli,Desserts,3.8
+774,Lad-Setty,Malad,Chinese,4.3
+775,Madan-Char,Dadar,South Indian,3.4
+776,"More, Naik and Nadkarni",Vashi,Desserts,4.1
+777,Dey-Dugar,Kandivali,Italian,4.7
+778,"Palan, Zacharia and Contractor",Mulund,North Indian,5.0
+779,Solanki LLC,Ghatkopar,Desserts,4.1
+780,"Butala, Dara and Varma",Kalyan,Italian,3.5
+781,"Shroff, Agate and Ray",Dadar,Chinese,3.6
+782,Raval-Bhandari,Dombivli,South Indian,3.1
+783,"Jhaveri, Sharaf and Bali",Malad,Desserts,4.2
+784,Chakraborty and Sons,Dombivli,North Indian,3.5
+785,Subramanian-Srivastava,Bandra,South Indian,4.2
+786,Dasgupta-Arora,Ghatkopar,North Indian,3.5
+787,Oza-Mitter,Andheri,Desserts,3.9
+788,"Balakrishnan, Radhakrishnan and Lanka",Vashi,Italian,4.5
+789,"Tak, Saxena and Suri",Mulund,North Indian,3.3
+790,Trivedi-Chakrabarti,Thane,Italian,4.6
+791,"Cherian, Choudhury and Krishnan",Kandivali,Cafe,4.2
+792,"Gopal, Rajagopalan and Sethi",Mulund,Cafe,3.5
+793,Dixit LLC,Dombivli,Chinese,5.0
+794,Chaudry Group,Vashi,Italian,3.8
+795,Edwin Inc,Thane,North Indian,4.1
+796,"Sami, Mani and Bail",Panvel,Chinese,4.3
+797,Krish Inc,Chembur,Biryani,3.1
+798,Butala Ltd,Dadar,Desserts,4.6
+799,"Tiwari, Cheema and Ramesh",Dadar,Desserts,3.8
+800,"Kakar, Mann and Sharaf",Thane,Desserts,3.4
+801,Malhotra-Sarin,Vashi,Biryani,3.5
+802,Sandhu Group,Borivali,Fast Food,4.7
+803,Dey and Sons,Powai,Biryani,4.8
+804,Prashad Ltd,Vashi,Desserts,4.9
+805,Atwal-Joshi,Vashi,Chinese,3.8
+806,"Mohanty, Kaur and Memon",Thane,Italian,3.7
+807,Mannan and Sons,Bandra,Biryani,4.7
+808,Tella and Sons,Bandra,Italian,3.1
+809,Naidu-Naidu,Chembur,North Indian,4.7
+810,Barad Inc,Borivali,Italian,4.0
+811,"Yogi, Rastogi and Peri",Kalyan,Cafe,3.6
+812,Kanda Ltd,Dombivli,North Indian,3.4
+813,Kota-Randhawa,Borivali,South Indian,4.5
+814,Parikh Ltd,Mulund,Biryani,4.8
+815,"Palla, Sahota and Kalita",Kandivali,Italian,3.8
+816,Chaudhary LLC,Borivali,Cafe,4.6
+817,"Panchal, Solanki and Manne",Chembur,Biryani,4.1
+818,"Deshpande, Rattan and Balay",Dadar,Fast Food,3.5
+819,Ratta-Kumer,Vashi,Biryani,3.9
+820,Barad PLC,Mulund,Biryani,4.5
+821,Swamy-Shere,Dadar,Italian,3.7
+822,Shroff-Jani,Chembur,North Indian,4.1
+823,Verma-Dalal,Borivali,Chinese,3.0
+824,Badami and Sons,Vashi,Desserts,3.6
+825,Viswanathan-Dugar,Borivali,Cafe,3.5
+826,Mallick Ltd,Panvel,Italian,4.0
+827,Karnik-Ganesh,Malad,Cafe,3.5
+828,Palla-Ghosh,Kalyan,Biryani,4.9
+829,Sur Group,Malad,Biryani,3.9
+830,Nath Inc,Kandivali,Cafe,3.3
+831,Borra LLC,Kandivali,Biryani,3.4
+832,"Hayre, Sangha and Bora",Dombivli,North Indian,4.0
+833,Sen-Ramaswamy,Kalyan,South Indian,4.9
+834,Palla LLC,Malad,North Indian,4.5
+835,"Oza, Chahal and Bawa",Chembur,Chinese,4.7
+836,"Bose, Sahota and Rattan",Borivali,South Indian,4.4
+837,"Contractor, Narayanan and Andra",Andheri,Italian,4.0
+838,"Suresh, Wadhwa and Sarkar",Dadar,North Indian,4.2
+839,Chana-Agrawal,Malad,Biryani,4.3
+840,Reddy-Walla,Andheri,North Indian,4.1
+841,Bala Inc,Chembur,North Indian,3.0
+842,Kanda Inc,Kandivali,Fast Food,4.1
+843,Iyer-Bera,Thane,North Indian,4.0
+844,More Group,Kandivali,Desserts,4.6
+845,"Savant, Mutti and Agarwal",Dombivli,Chinese,3.2
+846,"Hora, Dhar and Chhabra",Bandra,Chinese,3.5
+847,Lata-Pillai,Panvel,Fast Food,4.6
+848,Shankar-Krishnan,Thane,Desserts,3.2
+849,Sem-Natt,Chembur,Biryani,4.1
+850,Garg-Khosla,Kandivali,Italian,3.6
+851,"Dar, Bhagat and Choudhury",Kalyan,South Indian,4.3
+852,Panchal-Varma,Kalyan,North Indian,3.2
+853,Morar-Nagar,Chembur,Desserts,4.1
+854,Mane-Pradhan,Andheri,North Indian,4.4
+855,Chaudhari-Parikh,Bandra,Biryani,4.7
+856,"Basu, Baral and Sani",Malad,Cafe,4.1
+857,Chakrabarti Ltd,Kalyan,South Indian,4.8
+858,"Seshadri, Pillay and Kalla",Dombivli,North Indian,3.5
+859,"Morar, Sampath and Basu",Dombivli,Biryani,3.5
+860,Dube-Murthy,Dombivli,South Indian,4.4
+861,Das LLC,Thane,North Indian,3.4
+862,"Vasa, Verma and Date",Kalyan,Cafe,3.0
+863,"Mand, Bajaj and Raju",Borivali,Chinese,4.5
+864,Kashyap-Deshpande,Kandivali,Desserts,4.9
+865,"Sant, Dhawan and Sachdev",Thane,Chinese,4.1
+866,Nagarajan-Rai,Panvel,Desserts,4.4
+867,Bhardwaj Inc,Vashi,Cafe,3.8
+868,"Dora, Wagle and Varughese",Kandivali,Chinese,4.6
+869,Thaman Ltd,Kandivali,South Indian,4.0
+870,Palla-Hora,Dadar,North Indian,3.2
+871,"Pall, Kakar and Majumdar",Borivali,South Indian,3.7
+872,Mandal-Sethi,Mulund,Desserts,4.9
+873,"Kapoor, Sura and Sinha",Dadar,North Indian,4.3
+874,Dar Ltd,Mulund,Biryani,4.0
+875,"Loke, Kadakia and Cheema",Dadar,Desserts,3.9
+876,Sastry Ltd,Malad,Desserts,3.2
+877,"Hayer, Mukherjee and Bhatti",Panvel,Fast Food,4.6
+878,"Ramanathan, Brahmbhatt and Mangat",Kandivali,South Indian,3.2
+879,Rai-Ghosh,Powai,Desserts,4.4
+880,Chaudry LLC,Malad,Chinese,4.5
+881,Vohra-Hari,Dadar,Cafe,3.2
+882,D’Alia PLC,Andheri,Fast Food,3.9
+883,"Vala, Verma and Chaudhuri",Mulund,Fast Food,3.2
+884,"Aggarwal, Lall and Rattan",Bandra,Chinese,3.9
+885,"Kulkarni, Choudhry and Banik",Vashi,Desserts,3.2
+886,"Choudhry, Datta and Banerjee",Bandra,Cafe,4.1
+887,Patil-Shenoy,Panvel,Cafe,4.7
+888,Bhatti Group,Andheri,Fast Food,3.8
+889,"Bhalla, Lall and Desai",Mulund,South Indian,4.4
+890,Choudhury-Iyengar,Vashi,Italian,4.1
+891,"Kar, Bal and Guha",Powai,Desserts,3.3
+892,Gole-Krish,Thane,Fast Food,3.5
+893,Jani-Raman,Powai,South Indian,3.3
+894,Borah-Bhargava,Thane,Desserts,3.6
+895,Jain Group,Mulund,South Indian,3.7
+896,Behl-Chand,Borivali,Biryani,4.2
+897,Bali-Sachar,Borivali,Biryani,3.2
+898,"Ganesh, Sha and Apte",Thane,North Indian,4.9
+899,"Baral, Buch and Ramakrishnan",Dadar,Desserts,4.6
+900,Jain-Sabharwal,Dadar,Biryani,3.7
+901,Johal-Bakshi,Kalyan,Chinese,3.6
+902,Mander and Sons,Panvel,Italian,4.0
+903,Gole LLC,Powai,Desserts,4.9
+904,Lad-Parekh,Thane,Biryani,4.9
+905,Venkataraman-Sekhon,Mulund,Italian,3.7
+906,"Kamdar, Andra and Majumdar",Thane,Desserts,3.7
+907,Dash Group,Dombivli,Italian,4.2
+908,"Babu, Toor and Atwal",Vashi,Chinese,4.4
+909,Rao Inc,Vashi,North Indian,4.9
+910,"Soni, Chana and Iyengar",Ghatkopar,Italian,3.9
+911,Pall LLC,Thane,South Indian,4.6
+912,Kaur-Taneja,Mulund,Desserts,4.3
+913,Sanghvi-Krishnan,Powai,Fast Food,3.5
+914,"Chacko, Mittal and Sule",Malad,Chinese,4.4
+915,Srinivas-Chanda,Mulund,Desserts,3.1
+916,"Dhillon, Dugar and Kapoor",Panvel,Biryani,4.2
+917,"Borah, Narayanan and Mann",Vashi,Desserts,4.1
+918,"Sahota, Mand and Basak",Mulund,Cafe,4.4
+919,"Khatri, Tank and Prakash",Mulund,South Indian,3.2
+920,Dave-Sibal,Borivali,Cafe,3.3
+921,Nayar LLC,Panvel,North Indian,4.1
+922,"Aurora, Pandya and Kala",Malad,Desserts,4.9
+923,"Vaidya, Nagar and Choudhry",Dadar,Desserts,3.2
+924,"Dey, Lanka and Sathe",Bandra,Fast Food,3.4
+925,Bala-Magar,Kandivali,Italian,3.9
+926,Trivedi LLC,Chembur,Biryani,4.5
+927,Vig and Sons,Panvel,Chinese,3.7
+928,Dada Group,Andheri,Biryani,3.2
+929,"Biswas, Ramakrishnan and Chawla",Chembur,South Indian,3.2
+930,"Vig, Narula and Choudhury",Kandivali,Chinese,3.7
+931,"Sur, Mukherjee and Natarajan",Dadar,Biryani,4.6
+932,Bhatti-Rao,Vashi,Biryani,3.7
+933,Varty Inc,Bandra,Biryani,4.4
+934,Narula-Konda,Ghatkopar,Cafe,3.1
+935,Bahl Ltd,Andheri,South Indian,3.0
+936,Krish Inc,Dadar,South Indian,4.4
+937,"Kakar, Viswanathan and Sur",Powai,Italian,4.0
+938,Deo Group,Vashi,Chinese,3.7
+939,Palan-Mann,Chembur,Biryani,3.5
+940,"Khalsa, Dubey and Bir",Chembur,Chinese,3.4
+941,"Mitter, Bhatia and Guha",Malad,Desserts,3.8
+942,"Gupta, Bobal and Khare",Kandivali,Italian,3.9
+943,Banerjee and Sons,Chembur,Desserts,3.0
+944,Goyal-Gour,Borivali,Italian,3.6
+945,Baral Group,Kandivali,South Indian,4.2
+946,Karnik Ltd,Mulund,Chinese,3.7
+947,Chander and Sons,Borivali,Biryani,3.2
+948,Buch Group,Malad,Biryani,4.1
+949,"Sinha, Dugar and Narang",Malad,Cafe,4.2
+950,"Shukla, Shroff and Badami",Panvel,Desserts,4.2
+951,Varma PLC,Dadar,Cafe,4.7
+952,Kadakia-Sunder,Panvel,Chinese,4.6
+953,Khatri Ltd,Kandivali,Fast Food,4.8
+954,Baria LLC,Panvel,South Indian,4.3
+955,Sunder-Walia,Dadar,South Indian,3.5
+956,Sarkar-Srivastava,Bandra,Chinese,3.7
+957,"Sani, Merchant and Yogi",Powai,Desserts,3.8
+958,"Mannan, Pandey and Zacharia",Powai,Desserts,3.8
+959,"Kapoor, Nair and Zacharia",Ghatkopar,Chinese,4.1
+960,"Khatri, Chacko and Badami",Ghatkopar,Fast Food,3.3
+961,"Mohan, Brahmbhatt and Butala",Dadar,Biryani,4.2
+962,Boase-Palla,Kalyan,Cafe,4.9
+963,"Varghese, Choudhry and Kota",Ghatkopar,Chinese,3.4
+964,"Kohli, Bassi and Buch",Chembur,Biryani,3.8
+965,Iyengar and Sons,Ghatkopar,Desserts,4.4
+966,Lad Ltd,Ghatkopar,Biryani,3.3
+967,Joshi LLC,Panvel,North Indian,4.6
+968,"Chand, Ranganathan and Sha",Borivali,Fast Food,3.1
+969,"Loke, Jaggi and Raj",Borivali,Fast Food,3.3
+970,Mane-Wason,Ghatkopar,Biryani,4.1
+971,Mistry PLC,Bandra,South Indian,3.5
+972,Aggarwal-Purohit,Vashi,Cafe,4.1
+973,"Sachdev, Gandhi and Seth",Mulund,North Indian,4.5
+974,Behl Inc,Ghatkopar,Italian,5.0
+975,Pall LLC,Bandra,Italian,3.6
+976,Halder-Devi,Andheri,Biryani,3.5
+977,"Choudhary, Kala and Lalla",Kalyan,South Indian,3.9
+978,Walia-Wadhwa,Bandra,Italian,3.4
+979,"Devan, Tailor and Patel",Kandivali,Cafe,4.7
+980,Basu Ltd,Panvel,Desserts,3.3
+981,"Gaba, Dewan and Shankar",Powai,Italian,4.6
+982,"Nori, Vyas and Rau",Mulund,North Indian,4.1
+983,Anne and Sons,Vashi,Fast Food,4.2
+984,"Mander, Bhatti and Bhatti",Powai,Cafe,5.0
+985,Vyas LLC,Thane,Fast Food,4.1
+986,Mohanty-Peri,Kalyan,South Indian,3.3
+987,"Mittal, Korpal and Halder",Mulund,Desserts,4.8
+988,Garde PLC,Thane,Chinese,4.4
+989,Sarna-Narayan,Powai,Italian,3.3
+990,Pal-Kota,Dadar,Italian,4.5
+991,Ramakrishnan-Pandya,Malad,Desserts,4.0
+992,Dua Group,Panvel,Fast Food,4.3
+993,Rajagopal-Vora,Chembur,Biryani,3.2
+994,Nath-Mody,Mulund,South Indian,3.8
+995,"Pall, Goswami and Natt",Kandivali,Fast Food,4.4
+996,Sinha Inc,Dombivli,Cafe,3.9
+997,"Nigam, Pradhan and Parikh",Ghatkopar,Cafe,4.2
+998,Ganesh Group,Kalyan,South Indian,4.5
+999,"Raman, Karan and Dayal",Ghatkopar,Cafe,4.7
+1000,Mangal Group,Mulund,Desserts,3.4

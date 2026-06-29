@@ -1,0 +1,6011 @@
+ticket_id,order_id,issue_type,ticket_status
+1,2,Refund,Open
+2,9,Wrong Item,Open
+3,11,Wrong Item,Resolved
+4,17,Missing Item,Open
+5,38,Wrong Item,Closed
+6,104,Food Quality,Resolved
+7,118,Refund,Closed
+8,119,Refund,Closed
+9,146,Poor Packaging,Open
+10,148,Food Quality,Resolved
+11,151,Refund,Open
+12,176,Wrong Item,Closed
+13,185,Late Delivery,Open
+14,252,Missing Item,Resolved
+15,272,Missing Item,Open
+16,278,Late Delivery,Resolved
+17,303,Food Quality,Closed
+18,312,Payment Issue,Open
+19,329,Refund,Open
+20,332,Poor Packaging,Closed
+21,340,Payment Issue,Open
+22,368,Missing Item,Resolved
+23,387,Payment Issue,Resolved
+24,397,Missing Item,Open
+25,445,Missing Item,Resolved
+26,447,Refund,Closed
+27,458,Refund,Resolved
+28,465,Payment Issue,Resolved
+29,467,Food Quality,Closed
+30,480,Poor Packaging,Open
+31,489,Wrong Item,Open
+32,503,Refund,Resolved
+33,548,Missing Item,Closed
+34,556,Wrong Item,Open
+35,564,Refund,Open
+36,595,Late Delivery,Resolved
+37,601,Refund,Closed
+38,641,Refund,Resolved
+39,654,Wrong Item,Open
+40,671,Wrong Item,Resolved
+41,678,Missing Item,Open
+42,717,Food Quality,Resolved
+43,721,Payment Issue,Open
+44,746,Food Quality,Closed
+45,779,Wrong Item,Closed
+46,808,Refund,Open
+47,825,Missing Item,Closed
+48,850,Poor Packaging,Resolved
+49,897,Poor Packaging,Open
+50,906,Poor Packaging,Closed
+51,933,Refund,Open
+52,950,Missing Item,Closed
+53,962,Missing Item,Open
+54,972,Refund,Open
+55,988,Payment Issue,Closed
+56,1060,Refund,Resolved
+57,1070,Poor Packaging,Open
+58,1081,Late Delivery,Closed
+59,1094,Poor Packaging,Open
+60,1095,Refund,Open
+61,1148,Missing Item,Resolved
+62,1214,Refund,Closed
+63,1245,Refund,Resolved
+64,1288,Payment Issue,Open
+65,1293,Late Delivery,Closed
+66,1298,Late Delivery,Resolved
+67,1308,Late Delivery,Open
+68,1317,Payment Issue,Resolved
+69,1323,Poor Packaging,Resolved
+70,1343,Missing Item,Open
+71,1350,Poor Packaging,Closed
+72,1362,Wrong Item,Open
+73,1368,Food Quality,Open
+74,1371,Food Quality,Closed
+75,1372,Missing Item,Closed
+76,1409,Missing Item,Resolved
+77,1417,Wrong Item,Resolved
+78,1427,Wrong Item,Closed
+79,1459,Payment Issue,Open
+80,1495,Wrong Item,Resolved
+81,1509,Missing Item,Open
+82,1517,Food Quality,Resolved
+83,1518,Refund,Closed
+84,1561,Refund,Closed
+85,1566,Late Delivery,Closed
+86,1571,Late Delivery,Resolved
+87,1590,Late Delivery,Open
+88,1608,Refund,Resolved
+89,1678,Food Quality,Open
+90,1699,Poor Packaging,Open
+91,1726,Poor Packaging,Resolved
+92,1763,Food Quality,Closed
+93,1820,Refund,Resolved
+94,1826,Payment Issue,Open
+95,1847,Late Delivery,Closed
+96,1858,Food Quality,Closed
+97,1869,Payment Issue,Open
+98,1893,Refund,Resolved
+99,1931,Wrong Item,Resolved
+100,1947,Food Quality,Closed
+101,1952,Missing Item,Open
+102,1954,Poor Packaging,Resolved
+103,1978,Missing Item,Open
+104,1986,Poor Packaging,Closed
+105,1993,Poor Packaging,Closed
+106,1994,Poor Packaging,Resolved
+107,1997,Missing Item,Resolved
+108,2023,Wrong Item,Open
+109,2031,Wrong Item,Resolved
+110,2034,Late Delivery,Resolved
+111,2038,Missing Item,Closed
+112,2039,Wrong Item,Resolved
+113,2059,Poor Packaging,Resolved
+114,2063,Refund,Closed
+115,2081,Refund,Closed
+116,2089,Refund,Resolved
+117,2138,Payment Issue,Closed
+118,2141,Poor Packaging,Open
+119,2179,Food Quality,Resolved
+120,2212,Food Quality,Open
+121,2213,Refund,Resolved
+122,2232,Wrong Item,Open
+123,2291,Wrong Item,Resolved
+124,2312,Refund,Closed
+125,2339,Missing Item,Closed
+126,2364,Missing Item,Resolved
+127,2383,Food Quality,Closed
+128,2384,Missing Item,Open
+129,2386,Payment Issue,Open
+130,2410,Refund,Open
+131,2427,Food Quality,Open
+132,2476,Late Delivery,Open
+133,2478,Late Delivery,Closed
+134,2523,Missing Item,Closed
+135,2540,Missing Item,Open
+136,2569,Wrong Item,Closed
+137,2581,Payment Issue,Open
+138,2587,Food Quality,Closed
+139,2590,Poor Packaging,Open
+140,2596,Wrong Item,Resolved
+141,2630,Missing Item,Resolved
+142,2640,Refund,Closed
+143,2694,Missing Item,Resolved
+144,2733,Food Quality,Closed
+145,2747,Poor Packaging,Open
+146,2783,Food Quality,Resolved
+147,2787,Poor Packaging,Closed
+148,2809,Payment Issue,Closed
+149,2837,Food Quality,Open
+150,2854,Late Delivery,Closed
+151,2858,Wrong Item,Open
+152,2871,Late Delivery,Closed
+153,2895,Poor Packaging,Resolved
+154,2919,Payment Issue,Open
+155,2939,Refund,Closed
+156,2943,Refund,Resolved
+157,2948,Missing Item,Closed
+158,2980,Late Delivery,Closed
+159,2987,Refund,Closed
+160,3007,Missing Item,Resolved
+161,3008,Wrong Item,Resolved
+162,3025,Food Quality,Closed
+163,3047,Payment Issue,Closed
+164,3051,Food Quality,Resolved
+165,3119,Poor Packaging,Open
+166,3125,Late Delivery,Resolved
+167,3134,Refund,Closed
+168,3155,Food Quality,Closed
+169,3159,Late Delivery,Resolved
+170,3161,Late Delivery,Closed
+171,3168,Payment Issue,Resolved
+172,3192,Late Delivery,Open
+173,3207,Refund,Closed
+174,3213,Missing Item,Open
+175,3243,Food Quality,Resolved
+176,3249,Refund,Resolved
+177,3296,Late Delivery,Resolved
+178,3315,Refund,Resolved
+179,3320,Wrong Item,Closed
+180,3344,Payment Issue,Resolved
+181,3397,Wrong Item,Open
+182,3408,Missing Item,Closed
+183,3426,Refund,Open
+184,3439,Wrong Item,Resolved
+185,3444,Refund,Resolved
+186,3448,Payment Issue,Resolved
+187,3450,Refund,Resolved
+188,3466,Wrong Item,Open
+189,3482,Refund,Closed
+190,3493,Food Quality,Open
+191,3514,Food Quality,Closed
+192,3515,Late Delivery,Open
+193,3527,Food Quality,Resolved
+194,3530,Missing Item,Open
+195,3540,Wrong Item,Resolved
+196,3553,Missing Item,Resolved
+197,3555,Poor Packaging,Resolved
+198,3569,Food Quality,Resolved
+199,3596,Wrong Item,Open
+200,3613,Food Quality,Resolved
+201,3616,Poor Packaging,Resolved
+202,3617,Poor Packaging,Resolved
+203,3653,Wrong Item,Resolved
+204,3658,Food Quality,Closed
+205,3679,Wrong Item,Closed
+206,3684,Refund,Resolved
+207,3695,Late Delivery,Open
+208,3699,Poor Packaging,Open
+209,3706,Food Quality,Resolved
+210,3720,Food Quality,Resolved
+211,3735,Missing Item,Resolved
+212,3747,Poor Packaging,Closed
+213,3769,Food Quality,Open
+214,3806,Late Delivery,Open
+215,3823,Missing Item,Resolved
+216,3841,Food Quality,Open
+217,3853,Wrong Item,Closed
+218,3908,Food Quality,Closed
+219,3912,Payment Issue,Closed
+220,3922,Poor Packaging,Open
+221,3935,Wrong Item,Closed
+222,3951,Wrong Item,Resolved
+223,3962,Payment Issue,Closed
+224,3971,Late Delivery,Resolved
+225,3978,Refund,Resolved
+226,4046,Refund,Closed
+227,4069,Poor Packaging,Open
+228,4072,Payment Issue,Closed
+229,4108,Late Delivery,Closed
+230,4138,Payment Issue,Resolved
+231,4147,Poor Packaging,Resolved
+232,4157,Missing Item,Closed
+233,4173,Refund,Resolved
+234,4184,Payment Issue,Closed
+235,4187,Food Quality,Closed
+236,4224,Wrong Item,Open
+237,4252,Late Delivery,Closed
+238,4295,Late Delivery,Closed
+239,4303,Missing Item,Resolved
+240,4329,Missing Item,Resolved
+241,4376,Refund,Closed
+242,4385,Refund,Open
+243,4391,Missing Item,Open
+244,4402,Food Quality,Open
+245,4431,Food Quality,Closed
+246,4443,Wrong Item,Resolved
+247,4447,Food Quality,Closed
+248,4496,Refund,Closed
+249,4506,Poor Packaging,Resolved
+250,4523,Missing Item,Open
+251,4548,Late Delivery,Closed
+252,4555,Payment Issue,Resolved
+253,4563,Refund,Resolved
+254,4577,Payment Issue,Resolved
+255,4597,Wrong Item,Closed
+256,4617,Payment Issue,Open
+257,4623,Poor Packaging,Closed
+258,4627,Wrong Item,Open
+259,4629,Missing Item,Open
+260,4634,Payment Issue,Open
+261,4644,Missing Item,Closed
+262,4689,Refund,Resolved
+263,4710,Wrong Item,Closed
+264,4723,Poor Packaging,Resolved
+265,4750,Wrong Item,Open
+266,4752,Payment Issue,Resolved
+267,4765,Payment Issue,Resolved
+268,4769,Missing Item,Resolved
+269,4776,Missing Item,Closed
+270,4801,Food Quality,Open
+271,4838,Payment Issue,Open
+272,4845,Missing Item,Resolved
+273,4864,Food Quality,Resolved
+274,4887,Wrong Item,Resolved
+275,4903,Poor Packaging,Closed
+276,4906,Poor Packaging,Open
+277,4907,Poor Packaging,Closed
+278,4910,Payment Issue,Resolved
+279,4926,Food Quality,Open
+280,4945,Payment Issue,Resolved
+281,4983,Late Delivery,Resolved
+282,4988,Payment Issue,Resolved
+283,5002,Late Delivery,Resolved
+284,5041,Missing Item,Closed
+285,5066,Late Delivery,Open
+286,5067,Late Delivery,Resolved
+287,5071,Wrong Item,Open
+288,5072,Late Delivery,Open
+289,5121,Payment Issue,Open
+290,5139,Food Quality,Closed
+291,5166,Late Delivery,Resolved
+292,5176,Refund,Open
+293,5191,Poor Packaging,Open
+294,5194,Food Quality,Open
+295,5217,Wrong Item,Closed
+296,5218,Refund,Open
+297,5232,Late Delivery,Resolved
+298,5245,Wrong Item,Resolved
+299,5251,Wrong Item,Open
+300,5269,Food Quality,Closed
+301,5275,Food Quality,Open
+302,5290,Food Quality,Closed
+303,5338,Late Delivery,Open
+304,5356,Food Quality,Closed
+305,5369,Food Quality,Open
+306,5389,Refund,Open
+307,5429,Wrong Item,Closed
+308,5435,Payment Issue,Resolved
+309,5441,Late Delivery,Open
+310,5462,Refund,Closed
+311,5474,Refund,Resolved
+312,5479,Refund,Closed
+313,5485,Payment Issue,Open
+314,5505,Food Quality,Resolved
+315,5507,Poor Packaging,Open
+316,5516,Poor Packaging,Closed
+317,5530,Refund,Closed
+318,5554,Food Quality,Closed
+319,5563,Missing Item,Closed
+320,5568,Late Delivery,Open
+321,5622,Poor Packaging,Closed
+322,5652,Missing Item,Open
+323,5665,Late Delivery,Open
+324,5676,Wrong Item,Open
+325,5678,Wrong Item,Resolved
+326,5689,Wrong Item,Resolved
+327,5716,Refund,Closed
+328,5792,Payment Issue,Open
+329,5797,Poor Packaging,Resolved
+330,5820,Late Delivery,Open
+331,5824,Food Quality,Closed
+332,5831,Refund,Resolved
+333,5838,Food Quality,Closed
+334,5864,Poor Packaging,Closed
+335,5903,Payment Issue,Open
+336,5920,Missing Item,Closed
+337,5925,Wrong Item,Closed
+338,5934,Missing Item,Open
+339,5975,Refund,Open
+340,5979,Poor Packaging,Open
+341,6009,Missing Item,Open
+342,6026,Late Delivery,Resolved
+343,6101,Wrong Item,Closed
+344,6119,Poor Packaging,Resolved
+345,6125,Wrong Item,Closed
+346,6181,Missing Item,Resolved
+347,6195,Payment Issue,Resolved
+348,6200,Late Delivery,Resolved
+349,6220,Wrong Item,Open
+350,6276,Food Quality,Resolved
+351,6280,Payment Issue,Resolved
+352,6296,Late Delivery,Open
+353,6312,Late Delivery,Open
+354,6315,Payment Issue,Resolved
+355,6330,Payment Issue,Resolved
+356,6344,Payment Issue,Closed
+357,6352,Poor Packaging,Closed
+358,6446,Missing Item,Closed
+359,6457,Missing Item,Closed
+360,6464,Wrong Item,Open
+361,6473,Food Quality,Open
+362,6487,Refund,Resolved
+363,6513,Missing Item,Resolved
+364,6524,Food Quality,Open
+365,6527,Refund,Open
+366,6585,Wrong Item,Open
+367,6593,Refund,Closed
+368,6644,Missing Item,Open
+369,6652,Missing Item,Open
+370,6655,Poor Packaging,Closed
+371,6663,Payment Issue,Resolved
+372,6667,Late Delivery,Closed
+373,6708,Payment Issue,Resolved
+374,6711,Payment Issue,Closed
+375,6719,Food Quality,Resolved
+376,6736,Refund,Closed
+377,6744,Late Delivery,Resolved
+378,6768,Food Quality,Open
+379,6779,Payment Issue,Resolved
+380,6826,Wrong Item,Closed
+381,6829,Food Quality,Open
+382,6858,Refund,Resolved
+383,6868,Payment Issue,Closed
+384,6874,Payment Issue,Closed
+385,6909,Poor Packaging,Resolved
+386,6933,Wrong Item,Open
+387,6945,Late Delivery,Open
+388,6964,Missing Item,Resolved
+389,6965,Food Quality,Open
+390,7009,Food Quality,Closed
+391,7033,Poor Packaging,Resolved
+392,7040,Payment Issue,Open
+393,7073,Food Quality,Resolved
+394,7086,Missing Item,Open
+395,7092,Wrong Item,Resolved
+396,7104,Poor Packaging,Open
+397,7106,Wrong Item,Open
+398,7128,Wrong Item,Open
+399,7136,Refund,Closed
+400,7165,Late Delivery,Closed
+401,7183,Missing Item,Open
+402,7210,Late Delivery,Resolved
+403,7223,Late Delivery,Open
+404,7233,Food Quality,Resolved
+405,7244,Missing Item,Closed
+406,7277,Missing Item,Closed
+407,7323,Food Quality,Resolved
+408,7330,Missing Item,Closed
+409,7333,Missing Item,Resolved
+410,7346,Missing Item,Closed
+411,7379,Payment Issue,Closed
+412,7396,Poor Packaging,Resolved
+413,7407,Late Delivery,Closed
+414,7426,Food Quality,Resolved
+415,7444,Payment Issue,Closed
+416,7462,Wrong Item,Closed
+417,7463,Late Delivery,Resolved
+418,7490,Wrong Item,Closed
+419,7493,Refund,Open
+420,7496,Wrong Item,Resolved
+421,7516,Missing Item,Resolved
+422,7520,Late Delivery,Resolved
+423,7533,Refund,Open
+424,7555,Payment Issue,Open
+425,7600,Late Delivery,Closed
+426,7609,Late Delivery,Resolved
+427,7687,Food Quality,Resolved
+428,7721,Late Delivery,Open
+429,7722,Food Quality,Resolved
+430,7746,Missing Item,Resolved
+431,7756,Payment Issue,Closed
+432,7763,Late Delivery,Resolved
+433,7770,Poor Packaging,Closed
+434,7784,Missing Item,Open
+435,7814,Poor Packaging,Open
+436,7826,Payment Issue,Open
+437,7852,Poor Packaging,Resolved
+438,7868,Payment Issue,Resolved
+439,7939,Payment Issue,Resolved
+440,7942,Payment Issue,Closed
+441,7948,Payment Issue,Closed
+442,7954,Missing Item,Resolved
+443,7967,Missing Item,Resolved
+444,7968,Wrong Item,Closed
+445,7969,Payment Issue,Closed
+446,7990,Wrong Item,Closed
+447,8022,Wrong Item,Open
+448,8041,Late Delivery,Open
+449,8053,Poor Packaging,Open
+450,8080,Wrong Item,Closed
+451,8095,Poor Packaging,Closed
+452,8097,Late Delivery,Resolved
+453,8112,Poor Packaging,Open
+454,8114,Missing Item,Resolved
+455,8119,Food Quality,Closed
+456,8122,Wrong Item,Closed
+457,8123,Wrong Item,Closed
+458,8131,Refund,Resolved
+459,8178,Wrong Item,Open
+460,8190,Late Delivery,Closed
+461,8193,Missing Item,Resolved
+462,8201,Missing Item,Open
+463,8216,Late Delivery,Open
+464,8221,Wrong Item,Open
+465,8241,Wrong Item,Open
+466,8261,Wrong Item,Closed
+467,8293,Late Delivery,Open
+468,8329,Missing Item,Closed
+469,8343,Missing Item,Open
+470,8345,Missing Item,Closed
+471,8375,Late Delivery,Closed
+472,8378,Refund,Open
+473,8386,Refund,Open
+474,8391,Refund,Open
+475,8393,Refund,Closed
+476,8406,Missing Item,Closed
+477,8409,Wrong Item,Open
+478,8430,Food Quality,Resolved
+479,8435,Food Quality,Closed
+480,8437,Missing Item,Closed
+481,8453,Payment Issue,Resolved
+482,8472,Food Quality,Open
+483,8476,Missing Item,Open
+484,8501,Wrong Item,Closed
+485,8513,Missing Item,Resolved
+486,8523,Refund,Open
+487,8539,Missing Item,Resolved
+488,8549,Payment Issue,Open
+489,8562,Food Quality,Open
+490,8571,Missing Item,Closed
+491,8572,Refund,Resolved
+492,8600,Payment Issue,Open
+493,8607,Refund,Closed
+494,8630,Payment Issue,Open
+495,8631,Wrong Item,Closed
+496,8643,Poor Packaging,Closed
+497,8666,Food Quality,Resolved
+498,8701,Late Delivery,Closed
+499,8710,Wrong Item,Resolved
+500,8713,Refund,Closed
+501,8721,Late Delivery,Resolved
+502,8765,Poor Packaging,Closed
+503,8772,Wrong Item,Closed
+504,8780,Food Quality,Open
+505,8801,Payment Issue,Closed
+506,8802,Refund,Closed
+507,8808,Late Delivery,Resolved
+508,8811,Payment Issue,Closed
+509,8814,Poor Packaging,Resolved
+510,8815,Food Quality,Open
+511,8834,Late Delivery,Open
+512,8845,Food Quality,Open
+513,8884,Wrong Item,Closed
+514,8898,Refund,Closed
+515,8915,Food Quality,Resolved
+516,8941,Refund,Open
+517,8970,Payment Issue,Closed
+518,8999,Refund,Closed
+519,9009,Payment Issue,Open
+520,9035,Poor Packaging,Resolved
+521,9054,Late Delivery,Open
+522,9061,Refund,Open
+523,9090,Wrong Item,Closed
+524,9109,Poor Packaging,Open
+525,9124,Missing Item,Resolved
+526,9144,Food Quality,Resolved
+527,9149,Payment Issue,Resolved
+528,9152,Poor Packaging,Open
+529,9156,Poor Packaging,Closed
+530,9159,Payment Issue,Open
+531,9186,Payment Issue,Open
+532,9188,Refund,Open
+533,9192,Refund,Open
+534,9229,Missing Item,Resolved
+535,9297,Wrong Item,Open
+536,9320,Refund,Closed
+537,9336,Late Delivery,Closed
+538,9343,Late Delivery,Closed
+539,9350,Late Delivery,Open
+540,9379,Food Quality,Open
+541,9384,Refund,Resolved
+542,9428,Refund,Resolved
+543,9437,Wrong Item,Closed
+544,9444,Poor Packaging,Closed
+545,9472,Missing Item,Resolved
+546,9511,Late Delivery,Resolved
+547,9512,Food Quality,Resolved
+548,9515,Food Quality,Open
+549,9546,Wrong Item,Resolved
+550,9547,Poor Packaging,Open
+551,9556,Food Quality,Open
+552,9562,Poor Packaging,Resolved
+553,9621,Wrong Item,Open
+554,9636,Food Quality,Closed
+555,9650,Poor Packaging,Closed
+556,9660,Poor Packaging,Resolved
+557,9681,Refund,Resolved
+558,9689,Late Delivery,Resolved
+559,9724,Late Delivery,Resolved
+560,9730,Food Quality,Resolved
+561,9731,Wrong Item,Resolved
+562,9745,Late Delivery,Closed
+563,9759,Payment Issue,Closed
+564,9810,Food Quality,Open
+565,9831,Late Delivery,Resolved
+566,9852,Missing Item,Resolved
+567,9862,Refund,Closed
+568,9875,Payment Issue,Resolved
+569,9909,Food Quality,Open
+570,9930,Payment Issue,Closed
+571,9961,Payment Issue,Open
+572,10043,Refund,Closed
+573,10062,Refund,Open
+574,10071,Food Quality,Closed
+575,10079,Late Delivery,Resolved
+576,10095,Missing Item,Resolved
+577,10119,Refund,Resolved
+578,10164,Missing Item,Resolved
+579,10177,Missing Item,Open
+580,10180,Late Delivery,Resolved
+581,10188,Food Quality,Open
+582,10191,Payment Issue,Closed
+583,10199,Missing Item,Resolved
+584,10219,Poor Packaging,Open
+585,10236,Wrong Item,Open
+586,10243,Food Quality,Resolved
+587,10256,Wrong Item,Closed
+588,10289,Payment Issue,Open
+589,10299,Refund,Open
+590,10331,Refund,Open
+591,10344,Refund,Closed
+592,10348,Food Quality,Closed
+593,10376,Food Quality,Closed
+594,10389,Poor Packaging,Closed
+595,10396,Payment Issue,Open
+596,10400,Payment Issue,Resolved
+597,10407,Refund,Open
+598,10417,Refund,Closed
+599,10426,Missing Item,Resolved
+600,10437,Poor Packaging,Resolved
+601,10442,Refund,Resolved
+602,10479,Missing Item,Closed
+603,10488,Wrong Item,Open
+604,10494,Poor Packaging,Open
+605,10499,Poor Packaging,Resolved
+606,10512,Poor Packaging,Closed
+607,10543,Missing Item,Closed
+608,10546,Payment Issue,Resolved
+609,10575,Wrong Item,Open
+610,10577,Refund,Resolved
+611,10592,Wrong Item,Resolved
+612,10611,Payment Issue,Open
+613,10624,Food Quality,Resolved
+614,10628,Food Quality,Open
+615,10672,Payment Issue,Open
+616,10697,Poor Packaging,Closed
+617,10742,Payment Issue,Open
+618,10748,Food Quality,Open
+619,10768,Food Quality,Closed
+620,10787,Refund,Resolved
+621,10796,Missing Item,Open
+622,10808,Food Quality,Closed
+623,10811,Late Delivery,Resolved
+624,10815,Poor Packaging,Open
+625,10818,Payment Issue,Open
+626,10856,Refund,Closed
+627,10875,Wrong Item,Resolved
+628,10887,Payment Issue,Open
+629,10917,Missing Item,Closed
+630,10967,Missing Item,Open
+631,10969,Payment Issue,Resolved
+632,10984,Payment Issue,Closed
+633,11025,Food Quality,Open
+634,11029,Payment Issue,Closed
+635,11037,Payment Issue,Open
+636,11054,Poor Packaging,Open
+637,11080,Poor Packaging,Closed
+638,11084,Wrong Item,Open
+639,11095,Payment Issue,Closed
+640,11150,Missing Item,Closed
+641,11180,Missing Item,Closed
+642,11217,Poor Packaging,Open
+643,11218,Refund,Open
+644,11221,Payment Issue,Closed
+645,11239,Payment Issue,Open
+646,11280,Food Quality,Closed
+647,11289,Wrong Item,Resolved
+648,11295,Wrong Item,Open
+649,11344,Payment Issue,Resolved
+650,11355,Poor Packaging,Closed
+651,11386,Payment Issue,Resolved
+652,11410,Poor Packaging,Open
+653,11417,Payment Issue,Closed
+654,11418,Poor Packaging,Resolved
+655,11459,Wrong Item,Closed
+656,11464,Late Delivery,Closed
+657,11486,Late Delivery,Closed
+658,11495,Late Delivery,Closed
+659,11501,Late Delivery,Open
+660,11513,Wrong Item,Open
+661,11522,Payment Issue,Open
+662,11548,Missing Item,Closed
+663,11554,Food Quality,Closed
+664,11555,Missing Item,Closed
+665,11559,Wrong Item,Closed
+666,11579,Payment Issue,Open
+667,11580,Late Delivery,Closed
+668,11589,Poor Packaging,Open
+669,11592,Late Delivery,Open
+670,11604,Food Quality,Resolved
+671,11657,Missing Item,Closed
+672,11679,Missing Item,Resolved
+673,11701,Payment Issue,Open
+674,11715,Payment Issue,Closed
+675,11720,Late Delivery,Open
+676,11722,Missing Item,Open
+677,11755,Payment Issue,Closed
+678,11758,Food Quality,Closed
+679,11784,Poor Packaging,Closed
+680,11791,Refund,Open
+681,11797,Food Quality,Resolved
+682,11805,Payment Issue,Open
+683,11808,Food Quality,Closed
+684,11823,Food Quality,Closed
+685,11826,Wrong Item,Open
+686,11875,Late Delivery,Resolved
+687,11890,Food Quality,Closed
+688,11920,Wrong Item,Open
+689,11946,Payment Issue,Open
+690,11985,Refund,Closed
+691,12028,Refund,Resolved
+692,12049,Refund,Open
+693,12051,Food Quality,Resolved
+694,12081,Refund,Closed
+695,12117,Wrong Item,Open
+696,12127,Food Quality,Resolved
+697,12131,Wrong Item,Resolved
+698,12140,Food Quality,Resolved
+699,12176,Late Delivery,Open
+700,12210,Missing Item,Open
+701,12221,Payment Issue,Open
+702,12222,Late Delivery,Resolved
+703,12234,Payment Issue,Closed
+704,12239,Late Delivery,Closed
+705,12250,Poor Packaging,Closed
+706,12329,Missing Item,Resolved
+707,12341,Refund,Open
+708,12350,Poor Packaging,Closed
+709,12396,Poor Packaging,Closed
+710,12410,Poor Packaging,Closed
+711,12423,Missing Item,Resolved
+712,12434,Payment Issue,Closed
+713,12442,Payment Issue,Resolved
+714,12453,Late Delivery,Resolved
+715,12464,Wrong Item,Open
+716,12470,Poor Packaging,Resolved
+717,12502,Refund,Closed
+718,12503,Food Quality,Resolved
+719,12520,Late Delivery,Resolved
+720,12578,Food Quality,Resolved
+721,12598,Wrong Item,Closed
+722,12627,Refund,Resolved
+723,12637,Poor Packaging,Closed
+724,12643,Wrong Item,Open
+725,12656,Food Quality,Closed
+726,12669,Missing Item,Closed
+727,12675,Poor Packaging,Resolved
+728,12698,Poor Packaging,Closed
+729,12700,Payment Issue,Resolved
+730,12714,Payment Issue,Closed
+731,12715,Wrong Item,Open
+732,12729,Late Delivery,Open
+733,12741,Wrong Item,Resolved
+734,12754,Missing Item,Open
+735,12757,Poor Packaging,Open
+736,12772,Payment Issue,Open
+737,12773,Payment Issue,Resolved
+738,12802,Payment Issue,Resolved
+739,12833,Missing Item,Closed
+740,12838,Late Delivery,Open
+741,12862,Missing Item,Closed
+742,12873,Late Delivery,Open
+743,12882,Late Delivery,Open
+744,12947,Refund,Open
+745,12953,Payment Issue,Open
+746,12963,Poor Packaging,Closed
+747,12970,Wrong Item,Open
+748,12978,Refund,Closed
+749,12982,Late Delivery,Open
+750,13018,Late Delivery,Resolved
+751,13041,Missing Item,Closed
+752,13063,Wrong Item,Open
+753,13069,Late Delivery,Resolved
+754,13090,Food Quality,Resolved
+755,13094,Refund,Open
+756,13109,Wrong Item,Resolved
+757,13114,Missing Item,Closed
+758,13115,Late Delivery,Closed
+759,13116,Late Delivery,Closed
+760,13120,Missing Item,Resolved
+761,13141,Wrong Item,Resolved
+762,13180,Poor Packaging,Open
+763,13211,Payment Issue,Open
+764,13212,Refund,Open
+765,13231,Missing Item,Resolved
+766,13246,Poor Packaging,Closed
+767,13250,Refund,Closed
+768,13265,Refund,Resolved
+769,13284,Poor Packaging,Open
+770,13300,Wrong Item,Resolved
+771,13307,Poor Packaging,Closed
+772,13328,Late Delivery,Closed
+773,13340,Late Delivery,Resolved
+774,13345,Wrong Item,Resolved
+775,13369,Late Delivery,Closed
+776,13381,Missing Item,Resolved
+777,13393,Missing Item,Open
+778,13400,Refund,Resolved
+779,13412,Food Quality,Resolved
+780,13419,Late Delivery,Closed
+781,13431,Payment Issue,Resolved
+782,13437,Wrong Item,Closed
+783,13438,Refund,Closed
+784,13440,Refund,Closed
+785,13443,Late Delivery,Open
+786,13447,Payment Issue,Closed
+787,13457,Late Delivery,Resolved
+788,13486,Food Quality,Closed
+789,13498,Wrong Item,Open
+790,13502,Payment Issue,Open
+791,13504,Food Quality,Resolved
+792,13514,Refund,Open
+793,13548,Payment Issue,Closed
+794,13597,Missing Item,Open
+795,13617,Wrong Item,Closed
+796,13636,Payment Issue,Closed
+797,13637,Payment Issue,Closed
+798,13638,Poor Packaging,Open
+799,13639,Refund,Open
+800,13653,Refund,Open
+801,13656,Food Quality,Open
+802,13665,Poor Packaging,Resolved
+803,13703,Payment Issue,Resolved
+804,13712,Payment Issue,Closed
+805,13738,Wrong Item,Resolved
+806,13739,Wrong Item,Resolved
+807,13772,Wrong Item,Open
+808,13796,Wrong Item,Open
+809,13799,Late Delivery,Closed
+810,13815,Poor Packaging,Resolved
+811,13840,Payment Issue,Closed
+812,13859,Food Quality,Open
+813,13863,Late Delivery,Open
+814,13890,Wrong Item,Resolved
+815,13914,Missing Item,Open
+816,13924,Missing Item,Open
+817,13969,Poor Packaging,Closed
+818,13990,Missing Item,Closed
+819,14014,Payment Issue,Closed
+820,14037,Food Quality,Resolved
+821,14052,Late Delivery,Closed
+822,14084,Missing Item,Open
+823,14090,Wrong Item,Resolved
+824,14112,Missing Item,Open
+825,14135,Missing Item,Closed
+826,14137,Missing Item,Open
+827,14179,Wrong Item,Resolved
+828,14182,Missing Item,Resolved
+829,14198,Poor Packaging,Open
+830,14208,Refund,Resolved
+831,14223,Poor Packaging,Resolved
+832,14230,Wrong Item,Open
+833,14232,Refund,Open
+834,14255,Food Quality,Closed
+835,14264,Poor Packaging,Closed
+836,14288,Food Quality,Open
+837,14301,Food Quality,Open
+838,14308,Poor Packaging,Closed
+839,14347,Missing Item,Resolved
+840,14351,Food Quality,Closed
+841,14356,Refund,Closed
+842,14360,Refund,Resolved
+843,14394,Poor Packaging,Closed
+844,14413,Refund,Open
+845,14450,Late Delivery,Resolved
+846,14456,Missing Item,Closed
+847,14468,Late Delivery,Closed
+848,14470,Wrong Item,Resolved
+849,14492,Refund,Resolved
+850,14537,Wrong Item,Resolved
+851,14561,Wrong Item,Open
+852,14594,Refund,Closed
+853,14605,Poor Packaging,Open
+854,14622,Food Quality,Open
+855,14629,Late Delivery,Closed
+856,14651,Late Delivery,Closed
+857,14707,Poor Packaging,Resolved
+858,14708,Wrong Item,Resolved
+859,14720,Late Delivery,Resolved
+860,14729,Late Delivery,Resolved
+861,14734,Food Quality,Closed
+862,14756,Late Delivery,Open
+863,14767,Late Delivery,Resolved
+864,14769,Payment Issue,Open
+865,14782,Wrong Item,Open
+866,14825,Late Delivery,Resolved
+867,14840,Food Quality,Open
+868,14844,Late Delivery,Closed
+869,14850,Missing Item,Closed
+870,14853,Refund,Open
+871,14857,Poor Packaging,Closed
+872,14864,Late Delivery,Open
+873,14866,Wrong Item,Resolved
+874,14883,Late Delivery,Closed
+875,14896,Food Quality,Closed
+876,14906,Wrong Item,Resolved
+877,14910,Poor Packaging,Resolved
+878,14934,Payment Issue,Resolved
+879,14948,Food Quality,Closed
+880,14953,Payment Issue,Open
+881,14962,Missing Item,Resolved
+882,15004,Wrong Item,Open
+883,15007,Payment Issue,Closed
+884,15034,Refund,Open
+885,15041,Poor Packaging,Resolved
+886,15057,Poor Packaging,Closed
+887,15065,Payment Issue,Resolved
+888,15068,Poor Packaging,Closed
+889,15116,Refund,Closed
+890,15121,Wrong Item,Closed
+891,15129,Wrong Item,Resolved
+892,15131,Poor Packaging,Closed
+893,15209,Poor Packaging,Resolved
+894,15228,Missing Item,Closed
+895,15234,Payment Issue,Closed
+896,15256,Food Quality,Closed
+897,15285,Payment Issue,Resolved
+898,15297,Missing Item,Closed
+899,15317,Poor Packaging,Closed
+900,15324,Poor Packaging,Resolved
+901,15331,Food Quality,Closed
+902,15368,Poor Packaging,Open
+903,15388,Missing Item,Resolved
+904,15414,Food Quality,Resolved
+905,15444,Late Delivery,Resolved
+906,15462,Missing Item,Open
+907,15468,Poor Packaging,Resolved
+908,15473,Wrong Item,Open
+909,15475,Food Quality,Resolved
+910,15487,Late Delivery,Closed
+911,15512,Food Quality,Open
+912,15516,Missing Item,Closed
+913,15521,Late Delivery,Resolved
+914,15522,Payment Issue,Resolved
+915,15535,Payment Issue,Resolved
+916,15540,Poor Packaging,Closed
+917,15541,Poor Packaging,Open
+918,15554,Wrong Item,Resolved
+919,15574,Late Delivery,Open
+920,15619,Food Quality,Closed
+921,15628,Payment Issue,Resolved
+922,15636,Food Quality,Open
+923,15654,Late Delivery,Closed
+924,15694,Late Delivery,Closed
+925,15697,Payment Issue,Closed
+926,15731,Refund,Open
+927,15785,Late Delivery,Resolved
+928,15789,Food Quality,Resolved
+929,15791,Poor Packaging,Open
+930,15800,Refund,Closed
+931,15824,Missing Item,Closed
+932,15841,Missing Item,Closed
+933,15847,Refund,Resolved
+934,15854,Payment Issue,Closed
+935,15859,Food Quality,Resolved
+936,15863,Wrong Item,Closed
+937,15864,Poor Packaging,Resolved
+938,15882,Payment Issue,Open
+939,15883,Payment Issue,Closed
+940,15895,Food Quality,Open
+941,15908,Payment Issue,Closed
+942,15913,Wrong Item,Resolved
+943,15915,Payment Issue,Open
+944,15932,Missing Item,Open
+945,15937,Wrong Item,Open
+946,15943,Late Delivery,Open
+947,15948,Food Quality,Closed
+948,15964,Missing Item,Open
+949,15968,Food Quality,Open
+950,15983,Wrong Item,Closed
+951,15995,Refund,Resolved
+952,16036,Wrong Item,Resolved
+953,16053,Refund,Resolved
+954,16056,Wrong Item,Resolved
+955,16058,Late Delivery,Resolved
+956,16072,Missing Item,Open
+957,16078,Missing Item,Open
+958,16090,Wrong Item,Resolved
+959,16098,Wrong Item,Resolved
+960,16145,Food Quality,Resolved
+961,16149,Wrong Item,Closed
+962,16156,Missing Item,Resolved
+963,16181,Refund,Open
+964,16195,Food Quality,Open
+965,16201,Food Quality,Closed
+966,16282,Poor Packaging,Resolved
+967,16289,Refund,Resolved
+968,16306,Payment Issue,Open
+969,16311,Poor Packaging,Closed
+970,16326,Missing Item,Resolved
+971,16336,Late Delivery,Open
+972,16357,Late Delivery,Open
+973,16364,Food Quality,Open
+974,16396,Payment Issue,Open
+975,16408,Late Delivery,Closed
+976,16440,Late Delivery,Resolved
+977,16481,Food Quality,Open
+978,16495,Refund,Closed
+979,16508,Food Quality,Open
+980,16519,Wrong Item,Closed
+981,16537,Poor Packaging,Closed
+982,16542,Poor Packaging,Open
+983,16546,Refund,Resolved
+984,16564,Poor Packaging,Resolved
+985,16573,Refund,Closed
+986,16580,Late Delivery,Open
+987,16600,Wrong Item,Closed
+988,16617,Refund,Resolved
+989,16619,Refund,Closed
+990,16661,Missing Item,Resolved
+991,16665,Poor Packaging,Closed
+992,16670,Poor Packaging,Resolved
+993,16697,Late Delivery,Open
+994,16706,Food Quality,Closed
+995,16720,Payment Issue,Open
+996,16747,Wrong Item,Resolved
+997,16756,Missing Item,Resolved
+998,16772,Wrong Item,Closed
+999,16809,Missing Item,Closed
+1000,16827,Refund,Resolved
+1001,16830,Poor Packaging,Closed
+1002,16837,Payment Issue,Resolved
+1003,16862,Refund,Resolved
+1004,16880,Poor Packaging,Resolved
+1005,16891,Poor Packaging,Closed
+1006,16893,Food Quality,Closed
+1007,16898,Late Delivery,Closed
+1008,16923,Missing Item,Closed
+1009,16935,Poor Packaging,Open
+1010,16937,Refund,Closed
+1011,16945,Payment Issue,Open
+1012,16947,Refund,Resolved
+1013,16961,Poor Packaging,Resolved
+1014,17001,Payment Issue,Open
+1015,17012,Refund,Resolved
+1016,17034,Missing Item,Resolved
+1017,17043,Missing Item,Closed
+1018,17055,Missing Item,Closed
+1019,17099,Food Quality,Resolved
+1020,17101,Late Delivery,Closed
+1021,17108,Food Quality,Open
+1022,17111,Poor Packaging,Open
+1023,17113,Refund,Resolved
+1024,17153,Late Delivery,Open
+1025,17176,Late Delivery,Closed
+1026,17203,Food Quality,Resolved
+1027,17224,Payment Issue,Resolved
+1028,17228,Refund,Resolved
+1029,17290,Poor Packaging,Resolved
+1030,17306,Payment Issue,Closed
+1031,17308,Wrong Item,Open
+1032,17317,Refund,Closed
+1033,17331,Late Delivery,Resolved
+1034,17335,Late Delivery,Resolved
+1035,17346,Payment Issue,Closed
+1036,17354,Wrong Item,Open
+1037,17364,Poor Packaging,Open
+1038,17370,Payment Issue,Closed
+1039,17383,Missing Item,Open
+1040,17391,Food Quality,Open
+1041,17428,Refund,Resolved
+1042,17455,Late Delivery,Resolved
+1043,17465,Payment Issue,Resolved
+1044,17473,Missing Item,Resolved
+1045,17554,Wrong Item,Open
+1046,17569,Refund,Resolved
+1047,17585,Poor Packaging,Resolved
+1048,17597,Missing Item,Open
+1049,17607,Refund,Open
+1050,17618,Food Quality,Closed
+1051,17620,Missing Item,Resolved
+1052,17648,Wrong Item,Resolved
+1053,17667,Refund,Resolved
+1054,17694,Wrong Item,Resolved
+1055,17719,Refund,Open
+1056,17720,Food Quality,Resolved
+1057,17724,Wrong Item,Closed
+1058,17740,Payment Issue,Closed
+1059,17747,Wrong Item,Open
+1060,17766,Payment Issue,Resolved
+1061,17775,Refund,Open
+1062,17789,Refund,Open
+1063,17791,Late Delivery,Resolved
+1064,17798,Poor Packaging,Open
+1065,17809,Food Quality,Closed
+1066,17814,Food Quality,Resolved
+1067,17833,Food Quality,Resolved
+1068,17846,Missing Item,Resolved
+1069,17865,Poor Packaging,Closed
+1070,17875,Payment Issue,Closed
+1071,17877,Late Delivery,Closed
+1072,17882,Payment Issue,Open
+1073,17886,Payment Issue,Open
+1074,17891,Poor Packaging,Closed
+1075,17896,Missing Item,Closed
+1076,17908,Refund,Closed
+1077,17920,Refund,Open
+1078,17921,Poor Packaging,Closed
+1079,17945,Food Quality,Open
+1080,17976,Poor Packaging,Closed
+1081,18028,Late Delivery,Open
+1082,18037,Poor Packaging,Resolved
+1083,18043,Poor Packaging,Open
+1084,18097,Refund,Open
+1085,18101,Refund,Closed
+1086,18111,Wrong Item,Closed
+1087,18142,Refund,Open
+1088,18156,Food Quality,Closed
+1089,18158,Payment Issue,Resolved
+1090,18162,Late Delivery,Open
+1091,18166,Food Quality,Resolved
+1092,18174,Late Delivery,Resolved
+1093,18178,Food Quality,Closed
+1094,18187,Refund,Resolved
+1095,18195,Poor Packaging,Open
+1096,18197,Payment Issue,Resolved
+1097,18243,Late Delivery,Resolved
+1098,18267,Payment Issue,Resolved
+1099,18293,Payment Issue,Closed
+1100,18299,Late Delivery,Open
+1101,18307,Food Quality,Closed
+1102,18318,Late Delivery,Open
+1103,18329,Late Delivery,Open
+1104,18340,Food Quality,Open
+1105,18353,Food Quality,Closed
+1106,18357,Late Delivery,Open
+1107,18360,Poor Packaging,Open
+1108,18362,Wrong Item,Resolved
+1109,18391,Payment Issue,Resolved
+1110,18394,Missing Item,Closed
+1111,18402,Food Quality,Closed
+1112,18412,Payment Issue,Resolved
+1113,18422,Poor Packaging,Resolved
+1114,18438,Wrong Item,Closed
+1115,18439,Missing Item,Resolved
+1116,18453,Refund,Open
+1117,18470,Food Quality,Resolved
+1118,18523,Wrong Item,Open
+1119,18538,Wrong Item,Closed
+1120,18539,Late Delivery,Closed
+1121,18544,Poor Packaging,Open
+1122,18554,Payment Issue,Closed
+1123,18556,Food Quality,Closed
+1124,18587,Missing Item,Open
+1125,18650,Poor Packaging,Open
+1126,18657,Refund,Open
+1127,18691,Wrong Item,Resolved
+1128,18692,Payment Issue,Closed
+1129,18702,Payment Issue,Resolved
+1130,18731,Missing Item,Resolved
+1131,18746,Wrong Item,Open
+1132,18752,Refund,Resolved
+1133,18754,Wrong Item,Open
+1134,18759,Wrong Item,Open
+1135,18761,Missing Item,Closed
+1136,18788,Poor Packaging,Open
+1137,18847,Poor Packaging,Resolved
+1138,18925,Poor Packaging,Closed
+1139,18981,Wrong Item,Resolved
+1140,18995,Late Delivery,Closed
+1141,19000,Payment Issue,Closed
+1142,19012,Poor Packaging,Closed
+1143,19021,Missing Item,Open
+1144,19058,Late Delivery,Closed
+1145,19063,Wrong Item,Closed
+1146,19078,Refund,Closed
+1147,19085,Food Quality,Closed
+1148,19092,Refund,Open
+1149,19103,Missing Item,Open
+1150,19142,Late Delivery,Open
+1151,19147,Poor Packaging,Closed
+1152,19157,Late Delivery,Open
+1153,19163,Payment Issue,Resolved
+1154,19165,Missing Item,Closed
+1155,19178,Poor Packaging,Closed
+1156,19197,Missing Item,Closed
+1157,19244,Payment Issue,Closed
+1158,19314,Payment Issue,Open
+1159,19320,Late Delivery,Resolved
+1160,19322,Food Quality,Open
+1161,19334,Missing Item,Open
+1162,19345,Poor Packaging,Resolved
+1163,19353,Late Delivery,Resolved
+1164,19355,Poor Packaging,Open
+1165,19373,Wrong Item,Open
+1166,19382,Late Delivery,Open
+1167,19395,Missing Item,Closed
+1168,19411,Wrong Item,Closed
+1169,19428,Payment Issue,Closed
+1170,19477,Late Delivery,Open
+1171,19492,Late Delivery,Open
+1172,19494,Food Quality,Resolved
+1173,19504,Refund,Resolved
+1174,19508,Poor Packaging,Resolved
+1175,19522,Late Delivery,Closed
+1176,19529,Payment Issue,Closed
+1177,19547,Payment Issue,Resolved
+1178,19550,Poor Packaging,Closed
+1179,19585,Food Quality,Closed
+1180,19604,Food Quality,Resolved
+1181,19628,Payment Issue,Open
+1182,19630,Missing Item,Open
+1183,19633,Refund,Resolved
+1184,19646,Payment Issue,Closed
+1185,19647,Refund,Open
+1186,19661,Poor Packaging,Open
+1187,19673,Food Quality,Resolved
+1188,19674,Payment Issue,Resolved
+1189,19699,Food Quality,Resolved
+1190,19702,Wrong Item,Open
+1191,19728,Payment Issue,Resolved
+1192,19731,Wrong Item,Resolved
+1193,19764,Wrong Item,Open
+1194,19773,Payment Issue,Resolved
+1195,19778,Payment Issue,Open
+1196,19780,Late Delivery,Open
+1197,19786,Poor Packaging,Resolved
+1198,19810,Food Quality,Resolved
+1199,19831,Poor Packaging,Open
+1200,19850,Missing Item,Closed
+1201,19855,Late Delivery,Closed
+1202,19934,Refund,Closed
+1203,19963,Poor Packaging,Closed
+1204,19965,Wrong Item,Resolved
+1205,19982,Food Quality,Closed
+1206,19985,Missing Item,Closed
+1207,19997,Missing Item,Closed
+1208,20014,Payment Issue,Closed
+1209,20017,Missing Item,Closed
+1210,20018,Poor Packaging,Closed
+1211,20021,Poor Packaging,Closed
+1212,20045,Missing Item,Open
+1213,20106,Food Quality,Open
+1214,20139,Food Quality,Open
+1215,20151,Food Quality,Closed
+1216,20160,Poor Packaging,Closed
+1217,20186,Payment Issue,Closed
+1218,20187,Late Delivery,Closed
+1219,20213,Missing Item,Open
+1220,20221,Poor Packaging,Closed
+1221,20230,Poor Packaging,Resolved
+1222,20232,Poor Packaging,Closed
+1223,20236,Missing Item,Closed
+1224,20252,Refund,Open
+1225,20260,Refund,Closed
+1226,20271,Food Quality,Resolved
+1227,20292,Payment Issue,Closed
+1228,20319,Food Quality,Closed
+1229,20331,Payment Issue,Open
+1230,20361,Wrong Item,Open
+1231,20365,Missing Item,Closed
+1232,20371,Poor Packaging,Closed
+1233,20386,Payment Issue,Resolved
+1234,20437,Late Delivery,Open
+1235,20453,Food Quality,Closed
+1236,20454,Payment Issue,Closed
+1237,20486,Late Delivery,Closed
+1238,20501,Payment Issue,Resolved
+1239,20509,Food Quality,Closed
+1240,20553,Poor Packaging,Open
+1241,20590,Late Delivery,Open
+1242,20611,Wrong Item,Resolved
+1243,20625,Food Quality,Resolved
+1244,20644,Missing Item,Open
+1245,20658,Payment Issue,Closed
+1246,20665,Wrong Item,Open
+1247,20696,Wrong Item,Resolved
+1248,20714,Payment Issue,Open
+1249,20726,Food Quality,Resolved
+1250,20733,Late Delivery,Resolved
+1251,20752,Payment Issue,Resolved
+1252,20756,Missing Item,Resolved
+1253,20759,Food Quality,Closed
+1254,20768,Missing Item,Closed
+1255,20777,Late Delivery,Open
+1256,20786,Refund,Open
+1257,20791,Payment Issue,Closed
+1258,20792,Refund,Open
+1259,20796,Missing Item,Closed
+1260,20803,Late Delivery,Closed
+1261,20806,Food Quality,Open
+1262,20807,Payment Issue,Open
+1263,20812,Late Delivery,Open
+1264,20837,Refund,Resolved
+1265,20856,Payment Issue,Open
+1266,20922,Missing Item,Open
+1267,20942,Late Delivery,Closed
+1268,20949,Late Delivery,Closed
+1269,20985,Payment Issue,Resolved
+1270,20998,Food Quality,Resolved
+1271,21002,Payment Issue,Open
+1272,21011,Missing Item,Open
+1273,21032,Refund,Resolved
+1274,21040,Missing Item,Closed
+1275,21044,Poor Packaging,Resolved
+1276,21054,Refund,Open
+1277,21116,Food Quality,Closed
+1278,21127,Food Quality,Open
+1279,21144,Food Quality,Closed
+1280,21181,Payment Issue,Open
+1281,21189,Missing Item,Closed
+1282,21194,Food Quality,Resolved
+1283,21198,Food Quality,Closed
+1284,21226,Refund,Open
+1285,21227,Missing Item,Resolved
+1286,21230,Refund,Open
+1287,21234,Missing Item,Closed
+1288,21243,Payment Issue,Closed
+1289,21249,Missing Item,Closed
+1290,21251,Poor Packaging,Open
+1291,21253,Refund,Open
+1292,21272,Late Delivery,Resolved
+1293,21276,Wrong Item,Closed
+1294,21286,Missing Item,Resolved
+1295,21303,Missing Item,Closed
+1296,21306,Payment Issue,Resolved
+1297,21309,Refund,Closed
+1298,21322,Payment Issue,Closed
+1299,21337,Poor Packaging,Closed
+1300,21345,Refund,Resolved
+1301,21349,Refund,Resolved
+1302,21350,Late Delivery,Closed
+1303,21374,Missing Item,Closed
+1304,21384,Late Delivery,Open
+1305,21408,Wrong Item,Open
+1306,21415,Poor Packaging,Closed
+1307,21416,Wrong Item,Open
+1308,21419,Poor Packaging,Open
+1309,21426,Food Quality,Open
+1310,21435,Payment Issue,Open
+1311,21497,Food Quality,Closed
+1312,21518,Food Quality,Open
+1313,21549,Late Delivery,Closed
+1314,21551,Payment Issue,Closed
+1315,21583,Payment Issue,Resolved
+1316,21585,Payment Issue,Resolved
+1317,21602,Payment Issue,Resolved
+1318,21613,Missing Item,Open
+1319,21621,Refund,Closed
+1320,21651,Wrong Item,Closed
+1321,21658,Late Delivery,Open
+1322,21661,Missing Item,Open
+1323,21668,Missing Item,Resolved
+1324,21683,Late Delivery,Closed
+1325,21690,Refund,Closed
+1326,21701,Food Quality,Open
+1327,21702,Refund,Closed
+1328,21716,Refund,Resolved
+1329,21736,Payment Issue,Resolved
+1330,21743,Poor Packaging,Open
+1331,21771,Refund,Open
+1332,21774,Wrong Item,Closed
+1333,21795,Food Quality,Closed
+1334,21804,Missing Item,Resolved
+1335,21855,Late Delivery,Open
+1336,21891,Poor Packaging,Resolved
+1337,21909,Late Delivery,Closed
+1338,21926,Late Delivery,Open
+1339,21974,Missing Item,Open
+1340,21978,Payment Issue,Resolved
+1341,21979,Refund,Resolved
+1342,22003,Late Delivery,Open
+1343,22028,Refund,Resolved
+1344,22029,Payment Issue,Closed
+1345,22035,Missing Item,Open
+1346,22048,Refund,Resolved
+1347,22058,Poor Packaging,Closed
+1348,22087,Poor Packaging,Resolved
+1349,22090,Food Quality,Resolved
+1350,22109,Food Quality,Resolved
+1351,22113,Refund,Resolved
+1352,22125,Poor Packaging,Open
+1353,22129,Late Delivery,Open
+1354,22152,Missing Item,Resolved
+1355,22154,Food Quality,Resolved
+1356,22164,Wrong Item,Resolved
+1357,22165,Wrong Item,Resolved
+1358,22174,Refund,Open
+1359,22189,Payment Issue,Resolved
+1360,22197,Missing Item,Resolved
+1361,22203,Missing Item,Closed
+1362,22251,Food Quality,Closed
+1363,22254,Poor Packaging,Resolved
+1364,22269,Late Delivery,Resolved
+1365,22274,Wrong Item,Resolved
+1366,22278,Payment Issue,Open
+1367,22295,Poor Packaging,Open
+1368,22328,Missing Item,Open
+1369,22336,Food Quality,Closed
+1370,22340,Wrong Item,Resolved
+1371,22361,Missing Item,Closed
+1372,22366,Payment Issue,Closed
+1373,22381,Refund,Resolved
+1374,22386,Poor Packaging,Open
+1375,22391,Missing Item,Open
+1376,22417,Poor Packaging,Closed
+1377,22426,Food Quality,Open
+1378,22459,Wrong Item,Resolved
+1379,22511,Wrong Item,Resolved
+1380,22519,Food Quality,Open
+1381,22539,Missing Item,Closed
+1382,22551,Poor Packaging,Resolved
+1383,22561,Poor Packaging,Resolved
+1384,22568,Food Quality,Resolved
+1385,22573,Late Delivery,Closed
+1386,22592,Late Delivery,Resolved
+1387,22607,Payment Issue,Resolved
+1388,22623,Refund,Closed
+1389,22645,Food Quality,Open
+1390,22661,Refund,Closed
+1391,22672,Poor Packaging,Open
+1392,22694,Food Quality,Resolved
+1393,22737,Late Delivery,Closed
+1394,22771,Missing Item,Open
+1395,22773,Late Delivery,Closed
+1396,22790,Food Quality,Resolved
+1397,22812,Refund,Closed
+1398,22833,Food Quality,Resolved
+1399,22846,Missing Item,Closed
+1400,22879,Food Quality,Open
+1401,22902,Poor Packaging,Open
+1402,22916,Poor Packaging,Closed
+1403,22931,Poor Packaging,Resolved
+1404,22948,Wrong Item,Closed
+1405,22954,Wrong Item,Open
+1406,22972,Poor Packaging,Open
+1407,22978,Payment Issue,Resolved
+1408,22995,Payment Issue,Closed
+1409,23004,Refund,Open
+1410,23030,Payment Issue,Open
+1411,23033,Missing Item,Resolved
+1412,23050,Food Quality,Open
+1413,23078,Late Delivery,Closed
+1414,23091,Refund,Closed
+1415,23093,Refund,Closed
+1416,23099,Missing Item,Resolved
+1417,23102,Poor Packaging,Closed
+1418,23110,Wrong Item,Closed
+1419,23135,Missing Item,Open
+1420,23136,Late Delivery,Open
+1421,23143,Refund,Resolved
+1422,23152,Wrong Item,Closed
+1423,23161,Poor Packaging,Resolved
+1424,23174,Wrong Item,Open
+1425,23231,Food Quality,Open
+1426,23234,Payment Issue,Closed
+1427,23237,Food Quality,Closed
+1428,23251,Food Quality,Resolved
+1429,23254,Payment Issue,Open
+1430,23258,Wrong Item,Closed
+1431,23296,Refund,Resolved
+1432,23301,Food Quality,Resolved
+1433,23306,Wrong Item,Resolved
+1434,23339,Food Quality,Resolved
+1435,23360,Refund,Resolved
+1436,23440,Late Delivery,Closed
+1437,23446,Food Quality,Closed
+1438,23473,Late Delivery,Resolved
+1439,23478,Missing Item,Resolved
+1440,23499,Wrong Item,Resolved
+1441,23504,Refund,Resolved
+1442,23514,Wrong Item,Open
+1443,23516,Food Quality,Resolved
+1444,23535,Wrong Item,Resolved
+1445,23539,Poor Packaging,Open
+1446,23543,Missing Item,Closed
+1447,23551,Poor Packaging,Open
+1448,23560,Payment Issue,Closed
+1449,23579,Wrong Item,Resolved
+1450,23580,Late Delivery,Open
+1451,23584,Refund,Closed
+1452,23591,Poor Packaging,Open
+1453,23609,Refund,Open
+1454,23623,Poor Packaging,Closed
+1455,23643,Missing Item,Open
+1456,23647,Poor Packaging,Resolved
+1457,23710,Wrong Item,Closed
+1458,23732,Food Quality,Resolved
+1459,23744,Missing Item,Closed
+1460,23756,Wrong Item,Resolved
+1461,23767,Refund,Resolved
+1462,23783,Late Delivery,Closed
+1463,23906,Missing Item,Resolved
+1464,23954,Payment Issue,Open
+1465,23958,Refund,Resolved
+1466,23961,Late Delivery,Closed
+1467,23967,Poor Packaging,Closed
+1468,24102,Poor Packaging,Open
+1469,24113,Late Delivery,Open
+1470,24124,Late Delivery,Resolved
+1471,24131,Payment Issue,Resolved
+1472,24139,Payment Issue,Resolved
+1473,24154,Missing Item,Resolved
+1474,24164,Food Quality,Resolved
+1475,24167,Missing Item,Closed
+1476,24185,Payment Issue,Resolved
+1477,24205,Food Quality,Resolved
+1478,24220,Refund,Closed
+1479,24253,Late Delivery,Closed
+1480,24279,Refund,Open
+1481,24292,Wrong Item,Open
+1482,24301,Missing Item,Closed
+1483,24303,Poor Packaging,Closed
+1484,24314,Refund,Closed
+1485,24365,Missing Item,Closed
+1486,24370,Food Quality,Open
+1487,24390,Poor Packaging,Resolved
+1488,24402,Payment Issue,Resolved
+1489,24423,Missing Item,Closed
+1490,24437,Wrong Item,Closed
+1491,24457,Food Quality,Resolved
+1492,24498,Late Delivery,Resolved
+1493,24499,Poor Packaging,Closed
+1494,24503,Food Quality,Open
+1495,24506,Food Quality,Closed
+1496,24521,Late Delivery,Closed
+1497,24545,Late Delivery,Open
+1498,24558,Late Delivery,Resolved
+1499,24568,Missing Item,Resolved
+1500,24576,Refund,Resolved
+1501,24595,Missing Item,Closed
+1502,24603,Missing Item,Closed
+1503,24658,Late Delivery,Closed
+1504,24669,Wrong Item,Open
+1505,24693,Late Delivery,Resolved
+1506,24727,Wrong Item,Open
+1507,24729,Late Delivery,Resolved
+1508,24762,Refund,Open
+1509,24777,Payment Issue,Open
+1510,24799,Wrong Item,Open
+1511,24835,Food Quality,Resolved
+1512,24857,Missing Item,Closed
+1513,24868,Missing Item,Open
+1514,24885,Poor Packaging,Open
+1515,24901,Missing Item,Closed
+1516,24925,Wrong Item,Resolved
+1517,24960,Payment Issue,Closed
+1518,24983,Late Delivery,Open
+1519,24993,Wrong Item,Open
+1520,25003,Late Delivery,Open
+1521,25016,Poor Packaging,Resolved
+1522,25027,Missing Item,Closed
+1523,25031,Poor Packaging,Open
+1524,25037,Food Quality,Resolved
+1525,25071,Refund,Open
+1526,25077,Late Delivery,Closed
+1527,25079,Poor Packaging,Open
+1528,25082,Poor Packaging,Resolved
+1529,25086,Poor Packaging,Closed
+1530,25097,Wrong Item,Closed
+1531,25105,Late Delivery,Closed
+1532,25123,Payment Issue,Open
+1533,25141,Late Delivery,Open
+1534,25142,Refund,Open
+1535,25150,Refund,Open
+1536,25163,Payment Issue,Closed
+1537,25183,Wrong Item,Closed
+1538,25189,Wrong Item,Open
+1539,25199,Payment Issue,Open
+1540,25220,Refund,Open
+1541,25234,Food Quality,Open
+1542,25252,Poor Packaging,Open
+1543,25261,Late Delivery,Closed
+1544,25281,Wrong Item,Resolved
+1545,25284,Missing Item,Open
+1546,25341,Wrong Item,Closed
+1547,25342,Food Quality,Resolved
+1548,25352,Refund,Resolved
+1549,25356,Missing Item,Open
+1550,25372,Wrong Item,Closed
+1551,25374,Food Quality,Open
+1552,25390,Late Delivery,Open
+1553,25391,Food Quality,Resolved
+1554,25428,Payment Issue,Open
+1555,25469,Poor Packaging,Closed
+1556,25495,Food Quality,Resolved
+1557,25496,Poor Packaging,Closed
+1558,25514,Food Quality,Closed
+1559,25554,Food Quality,Resolved
+1560,25566,Late Delivery,Resolved
+1561,25567,Payment Issue,Open
+1562,25568,Poor Packaging,Resolved
+1563,25579,Payment Issue,Resolved
+1564,25590,Wrong Item,Open
+1565,25593,Refund,Open
+1566,25610,Refund,Open
+1567,25611,Late Delivery,Resolved
+1568,25619,Payment Issue,Open
+1569,25622,Late Delivery,Open
+1570,25625,Wrong Item,Resolved
+1571,25649,Wrong Item,Open
+1572,25658,Poor Packaging,Closed
+1573,25670,Wrong Item,Closed
+1574,25674,Poor Packaging,Closed
+1575,25689,Poor Packaging,Resolved
+1576,25705,Late Delivery,Open
+1577,25722,Refund,Resolved
+1578,25743,Food Quality,Closed
+1579,25771,Missing Item,Open
+1580,25777,Food Quality,Resolved
+1581,25780,Poor Packaging,Open
+1582,25792,Late Delivery,Resolved
+1583,25794,Missing Item,Resolved
+1584,25847,Payment Issue,Resolved
+1585,25860,Missing Item,Resolved
+1586,25889,Missing Item,Resolved
+1587,25903,Poor Packaging,Resolved
+1588,25910,Wrong Item,Closed
+1589,25916,Wrong Item,Open
+1590,25928,Payment Issue,Open
+1591,25947,Late Delivery,Closed
+1592,25963,Food Quality,Resolved
+1593,25965,Payment Issue,Closed
+1594,25966,Food Quality,Closed
+1595,25974,Payment Issue,Closed
+1596,25988,Payment Issue,Closed
+1597,25999,Food Quality,Closed
+1598,26000,Poor Packaging,Open
+1599,26017,Late Delivery,Closed
+1600,26019,Food Quality,Closed
+1601,26020,Food Quality,Open
+1602,26028,Payment Issue,Resolved
+1603,26052,Late Delivery,Resolved
+1604,26055,Payment Issue,Closed
+1605,26087,Poor Packaging,Closed
+1606,26105,Late Delivery,Resolved
+1607,26124,Payment Issue,Resolved
+1608,26130,Wrong Item,Closed
+1609,26161,Poor Packaging,Resolved
+1610,26167,Food Quality,Open
+1611,26175,Payment Issue,Resolved
+1612,26193,Missing Item,Resolved
+1613,26200,Wrong Item,Open
+1614,26210,Late Delivery,Resolved
+1615,26236,Refund,Open
+1616,26263,Poor Packaging,Closed
+1617,26269,Refund,Resolved
+1618,26282,Refund,Closed
+1619,26315,Missing Item,Resolved
+1620,26321,Missing Item,Open
+1621,26330,Missing Item,Closed
+1622,26349,Wrong Item,Resolved
+1623,26405,Wrong Item,Closed
+1624,26425,Payment Issue,Closed
+1625,26430,Late Delivery,Open
+1626,26455,Poor Packaging,Open
+1627,26459,Payment Issue,Closed
+1628,26460,Food Quality,Closed
+1629,26470,Food Quality,Resolved
+1630,26479,Refund,Resolved
+1631,26491,Wrong Item,Open
+1632,26499,Food Quality,Open
+1633,26500,Wrong Item,Open
+1634,26510,Poor Packaging,Resolved
+1635,26526,Wrong Item,Resolved
+1636,26545,Refund,Closed
+1637,26560,Food Quality,Open
+1638,26562,Food Quality,Open
+1639,26574,Late Delivery,Open
+1640,26590,Refund,Resolved
+1641,26606,Food Quality,Closed
+1642,26616,Payment Issue,Open
+1643,26622,Missing Item,Open
+1644,26624,Late Delivery,Open
+1645,26637,Food Quality,Open
+1646,26645,Food Quality,Resolved
+1647,26694,Late Delivery,Resolved
+1648,26696,Refund,Closed
+1649,26730,Refund,Open
+1650,26748,Wrong Item,Closed
+1651,26750,Poor Packaging,Resolved
+1652,26780,Refund,Resolved
+1653,26826,Missing Item,Open
+1654,26830,Wrong Item,Closed
+1655,26834,Payment Issue,Open
+1656,26873,Poor Packaging,Resolved
+1657,26885,Late Delivery,Resolved
+1658,26888,Late Delivery,Resolved
+1659,26892,Payment Issue,Open
+1660,26896,Missing Item,Closed
+1661,26911,Missing Item,Closed
+1662,26925,Wrong Item,Closed
+1663,26939,Refund,Resolved
+1664,26953,Wrong Item,Open
+1665,26956,Payment Issue,Closed
+1666,26983,Refund,Closed
+1667,27011,Late Delivery,Open
+1668,27038,Missing Item,Resolved
+1669,27040,Food Quality,Resolved
+1670,27052,Refund,Resolved
+1671,27059,Payment Issue,Open
+1672,27124,Refund,Resolved
+1673,27171,Food Quality,Resolved
+1674,27206,Poor Packaging,Resolved
+1675,27216,Wrong Item,Open
+1676,27223,Poor Packaging,Closed
+1677,27245,Late Delivery,Open
+1678,27260,Poor Packaging,Open
+1679,27310,Food Quality,Open
+1680,27327,Missing Item,Resolved
+1681,27357,Missing Item,Open
+1682,27366,Late Delivery,Open
+1683,27368,Wrong Item,Open
+1684,27396,Food Quality,Resolved
+1685,27410,Wrong Item,Resolved
+1686,27445,Refund,Open
+1687,27452,Food Quality,Closed
+1688,27484,Poor Packaging,Resolved
+1689,27520,Late Delivery,Resolved
+1690,27527,Payment Issue,Open
+1691,27556,Refund,Closed
+1692,27566,Payment Issue,Resolved
+1693,27595,Wrong Item,Resolved
+1694,27598,Missing Item,Resolved
+1695,27616,Wrong Item,Resolved
+1696,27618,Poor Packaging,Open
+1697,27622,Payment Issue,Open
+1698,27637,Missing Item,Open
+1699,27649,Missing Item,Closed
+1700,27658,Missing Item,Open
+1701,27661,Missing Item,Open
+1702,27669,Wrong Item,Closed
+1703,27686,Refund,Closed
+1704,27712,Food Quality,Open
+1705,27738,Late Delivery,Closed
+1706,27747,Wrong Item,Open
+1707,27757,Food Quality,Open
+1708,27799,Wrong Item,Closed
+1709,27800,Late Delivery,Closed
+1710,27815,Missing Item,Resolved
+1711,27823,Food Quality,Resolved
+1712,27838,Refund,Open
+1713,27860,Missing Item,Closed
+1714,27870,Missing Item,Resolved
+1715,27880,Wrong Item,Closed
+1716,27890,Payment Issue,Closed
+1717,27910,Refund,Resolved
+1718,27928,Payment Issue,Open
+1719,27937,Late Delivery,Open
+1720,27963,Wrong Item,Open
+1721,27975,Late Delivery,Resolved
+1722,27997,Food Quality,Closed
+1723,28010,Late Delivery,Open
+1724,28017,Refund,Closed
+1725,28051,Missing Item,Open
+1726,28052,Payment Issue,Open
+1727,28077,Late Delivery,Open
+1728,28109,Wrong Item,Open
+1729,28111,Wrong Item,Resolved
+1730,28129,Late Delivery,Open
+1731,28135,Payment Issue,Closed
+1732,28140,Missing Item,Open
+1733,28158,Refund,Resolved
+1734,28168,Refund,Resolved
+1735,28188,Payment Issue,Resolved
+1736,28189,Poor Packaging,Resolved
+1737,28192,Poor Packaging,Resolved
+1738,28244,Missing Item,Closed
+1739,28248,Late Delivery,Open
+1740,28272,Missing Item,Resolved
+1741,28290,Wrong Item,Open
+1742,28303,Missing Item,Resolved
+1743,28310,Late Delivery,Resolved
+1744,28320,Poor Packaging,Closed
+1745,28328,Missing Item,Resolved
+1746,28375,Refund,Open
+1747,28395,Wrong Item,Resolved
+1748,28421,Late Delivery,Open
+1749,28456,Food Quality,Closed
+1750,28472,Late Delivery,Closed
+1751,28507,Payment Issue,Closed
+1752,28523,Poor Packaging,Open
+1753,28550,Refund,Closed
+1754,28563,Late Delivery,Closed
+1755,28571,Poor Packaging,Resolved
+1756,28591,Wrong Item,Resolved
+1757,28596,Poor Packaging,Open
+1758,28603,Poor Packaging,Resolved
+1759,28608,Wrong Item,Resolved
+1760,28611,Wrong Item,Resolved
+1761,28616,Refund,Open
+1762,28686,Food Quality,Closed
+1763,28735,Late Delivery,Resolved
+1764,28763,Refund,Open
+1765,28806,Missing Item,Resolved
+1766,28808,Payment Issue,Resolved
+1767,28835,Late Delivery,Open
+1768,28843,Payment Issue,Closed
+1769,28844,Poor Packaging,Resolved
+1770,28853,Food Quality,Open
+1771,28925,Poor Packaging,Resolved
+1772,28979,Refund,Closed
+1773,28980,Food Quality,Open
+1774,28991,Payment Issue,Open
+1775,28997,Refund,Open
+1776,29045,Wrong Item,Open
+1777,29056,Missing Item,Open
+1778,29062,Refund,Open
+1779,29066,Missing Item,Open
+1780,29072,Late Delivery,Open
+1781,29086,Refund,Open
+1782,29115,Refund,Resolved
+1783,29120,Poor Packaging,Open
+1784,29138,Missing Item,Closed
+1785,29152,Wrong Item,Closed
+1786,29161,Food Quality,Open
+1787,29168,Refund,Open
+1788,29169,Wrong Item,Open
+1789,29176,Payment Issue,Resolved
+1790,29189,Food Quality,Open
+1791,29221,Food Quality,Open
+1792,29252,Payment Issue,Closed
+1793,29254,Refund,Closed
+1794,29256,Poor Packaging,Resolved
+1795,29264,Wrong Item,Resolved
+1796,29273,Poor Packaging,Open
+1797,29275,Food Quality,Open
+1798,29278,Poor Packaging,Open
+1799,29280,Missing Item,Open
+1800,29285,Missing Item,Resolved
+1801,29291,Refund,Resolved
+1802,29314,Missing Item,Open
+1803,29327,Refund,Open
+1804,29358,Late Delivery,Resolved
+1805,29359,Food Quality,Closed
+1806,29383,Refund,Closed
+1807,29384,Food Quality,Open
+1808,29387,Poor Packaging,Closed
+1809,29467,Wrong Item,Closed
+1810,29498,Wrong Item,Closed
+1811,29513,Wrong Item,Open
+1812,29519,Food Quality,Open
+1813,29521,Missing Item,Open
+1814,29533,Food Quality,Open
+1815,29545,Food Quality,Resolved
+1816,29554,Poor Packaging,Closed
+1817,29596,Late Delivery,Open
+1818,29610,Payment Issue,Closed
+1819,29658,Wrong Item,Open
+1820,29668,Wrong Item,Closed
+1821,29678,Missing Item,Open
+1822,29697,Food Quality,Closed
+1823,29701,Missing Item,Open
+1824,29712,Payment Issue,Open
+1825,29744,Food Quality,Open
+1826,29745,Food Quality,Open
+1827,29767,Payment Issue,Closed
+1828,29768,Poor Packaging,Resolved
+1829,29799,Refund,Resolved
+1830,29821,Late Delivery,Closed
+1831,29833,Food Quality,Open
+1832,29840,Late Delivery,Resolved
+1833,29857,Missing Item,Closed
+1834,29876,Wrong Item,Resolved
+1835,29884,Late Delivery,Open
+1836,29907,Wrong Item,Resolved
+1837,29916,Late Delivery,Closed
+1838,29918,Late Delivery,Resolved
+1839,29926,Payment Issue,Open
+1840,29965,Refund,Open
+1841,29984,Food Quality,Resolved
+1842,29997,Refund,Closed
+1843,30004,Payment Issue,Open
+1844,30008,Late Delivery,Resolved
+1845,30042,Late Delivery,Closed
+1846,30045,Refund,Open
+1847,30057,Refund,Open
+1848,30059,Food Quality,Closed
+1849,30079,Wrong Item,Open
+1850,30113,Missing Item,Resolved
+1851,30133,Refund,Open
+1852,30157,Wrong Item,Open
+1853,30163,Late Delivery,Closed
+1854,30208,Missing Item,Open
+1855,30221,Late Delivery,Closed
+1856,30231,Missing Item,Closed
+1857,30243,Payment Issue,Closed
+1858,30245,Late Delivery,Closed
+1859,30267,Missing Item,Closed
+1860,30268,Wrong Item,Closed
+1861,30273,Missing Item,Closed
+1862,30329,Food Quality,Resolved
+1863,30337,Wrong Item,Resolved
+1864,30346,Food Quality,Closed
+1865,30357,Late Delivery,Open
+1866,30362,Missing Item,Resolved
+1867,30393,Wrong Item,Closed
+1868,30394,Payment Issue,Open
+1869,30395,Wrong Item,Resolved
+1870,30412,Poor Packaging,Resolved
+1871,30441,Wrong Item,Closed
+1872,30443,Poor Packaging,Open
+1873,30472,Wrong Item,Open
+1874,30487,Poor Packaging,Resolved
+1875,30496,Refund,Resolved
+1876,30499,Poor Packaging,Closed
+1877,30501,Payment Issue,Resolved
+1878,30511,Missing Item,Open
+1879,30534,Poor Packaging,Resolved
+1880,30576,Payment Issue,Open
+1881,30607,Missing Item,Closed
+1882,30618,Poor Packaging,Resolved
+1883,30650,Refund,Closed
+1884,30655,Late Delivery,Closed
+1885,30677,Refund,Closed
+1886,30690,Late Delivery,Resolved
+1887,30709,Food Quality,Open
+1888,30713,Food Quality,Closed
+1889,30791,Wrong Item,Open
+1890,30805,Refund,Closed
+1891,30844,Payment Issue,Resolved
+1892,30849,Late Delivery,Resolved
+1893,30876,Missing Item,Open
+1894,30889,Poor Packaging,Resolved
+1895,30906,Payment Issue,Closed
+1896,30935,Refund,Closed
+1897,30936,Food Quality,Resolved
+1898,30952,Payment Issue,Open
+1899,31031,Food Quality,Closed
+1900,31036,Refund,Closed
+1901,31051,Late Delivery,Closed
+1902,31068,Poor Packaging,Closed
+1903,31070,Poor Packaging,Open
+1904,31081,Refund,Resolved
+1905,31087,Refund,Closed
+1906,31122,Food Quality,Open
+1907,31168,Food Quality,Resolved
+1908,31174,Missing Item,Closed
+1909,31179,Poor Packaging,Closed
+1910,31198,Poor Packaging,Resolved
+1911,31205,Refund,Closed
+1912,31239,Late Delivery,Closed
+1913,31243,Payment Issue,Resolved
+1914,31270,Missing Item,Resolved
+1915,31296,Payment Issue,Open
+1916,31300,Wrong Item,Open
+1917,31311,Poor Packaging,Open
+1918,31318,Missing Item,Open
+1919,31321,Missing Item,Open
+1920,31328,Food Quality,Open
+1921,31358,Payment Issue,Open
+1922,31361,Refund,Open
+1923,31362,Wrong Item,Resolved
+1924,31365,Missing Item,Resolved
+1925,31370,Missing Item,Open
+1926,31374,Missing Item,Resolved
+1927,31420,Poor Packaging,Closed
+1928,31426,Food Quality,Open
+1929,31433,Refund,Closed
+1930,31434,Refund,Resolved
+1931,31444,Late Delivery,Resolved
+1932,31447,Payment Issue,Closed
+1933,31450,Poor Packaging,Open
+1934,31453,Payment Issue,Open
+1935,31461,Missing Item,Resolved
+1936,31464,Late Delivery,Open
+1937,31468,Wrong Item,Closed
+1938,31472,Late Delivery,Open
+1939,31483,Payment Issue,Closed
+1940,31523,Wrong Item,Open
+1941,31534,Food Quality,Closed
+1942,31563,Food Quality,Closed
+1943,31564,Missing Item,Resolved
+1944,31595,Payment Issue,Resolved
+1945,31612,Missing Item,Resolved
+1946,31617,Refund,Closed
+1947,31669,Payment Issue,Closed
+1948,31700,Missing Item,Resolved
+1949,31708,Missing Item,Resolved
+1950,31722,Late Delivery,Closed
+1951,31725,Late Delivery,Open
+1952,31730,Refund,Open
+1953,31749,Payment Issue,Resolved
+1954,31757,Late Delivery,Resolved
+1955,31804,Late Delivery,Closed
+1956,31811,Wrong Item,Resolved
+1957,31854,Payment Issue,Resolved
+1958,31902,Late Delivery,Open
+1959,31927,Late Delivery,Resolved
+1960,31929,Missing Item,Open
+1961,31951,Wrong Item,Open
+1962,31958,Food Quality,Closed
+1963,31964,Poor Packaging,Open
+1964,31968,Wrong Item,Resolved
+1965,31970,Wrong Item,Closed
+1966,32085,Refund,Open
+1967,32096,Late Delivery,Resolved
+1968,32101,Food Quality,Closed
+1969,32111,Wrong Item,Resolved
+1970,32118,Food Quality,Closed
+1971,32124,Food Quality,Closed
+1972,32125,Payment Issue,Resolved
+1973,32168,Poor Packaging,Closed
+1974,32202,Payment Issue,Open
+1975,32216,Late Delivery,Open
+1976,32235,Missing Item,Open
+1977,32237,Wrong Item,Closed
+1978,32248,Refund,Open
+1979,32254,Missing Item,Open
+1980,32270,Wrong Item,Resolved
+1981,32271,Missing Item,Closed
+1982,32301,Payment Issue,Closed
+1983,32304,Wrong Item,Resolved
+1984,32306,Wrong Item,Resolved
+1985,32318,Refund,Open
+1986,32346,Poor Packaging,Open
+1987,32414,Late Delivery,Resolved
+1988,32418,Payment Issue,Open
+1989,32421,Late Delivery,Resolved
+1990,32426,Wrong Item,Open
+1991,32442,Food Quality,Closed
+1992,32449,Food Quality,Open
+1993,32460,Refund,Closed
+1994,32466,Food Quality,Closed
+1995,32490,Late Delivery,Resolved
+1996,32493,Late Delivery,Closed
+1997,32499,Late Delivery,Resolved
+1998,32517,Poor Packaging,Closed
+1999,32560,Food Quality,Closed
+2000,32570,Wrong Item,Resolved
+2001,32575,Food Quality,Resolved
+2002,32577,Late Delivery,Resolved
+2003,32586,Payment Issue,Closed
+2004,32589,Late Delivery,Closed
+2005,32610,Wrong Item,Open
+2006,32623,Payment Issue,Closed
+2007,32675,Refund,Open
+2008,32697,Wrong Item,Open
+2009,32740,Food Quality,Resolved
+2010,32782,Wrong Item,Closed
+2011,32784,Wrong Item,Resolved
+2012,32818,Wrong Item,Closed
+2013,32832,Payment Issue,Open
+2014,32841,Missing Item,Closed
+2015,32845,Late Delivery,Closed
+2016,32859,Missing Item,Open
+2017,32875,Refund,Resolved
+2018,32877,Food Quality,Closed
+2019,32883,Payment Issue,Resolved
+2020,32884,Late Delivery,Closed
+2021,32896,Payment Issue,Resolved
+2022,32915,Late Delivery,Open
+2023,32917,Payment Issue,Open
+2024,32922,Refund,Resolved
+2025,32924,Payment Issue,Closed
+2026,32964,Refund,Open
+2027,32977,Missing Item,Open
+2028,33037,Food Quality,Closed
+2029,33053,Payment Issue,Resolved
+2030,33059,Late Delivery,Resolved
+2031,33060,Payment Issue,Resolved
+2032,33069,Wrong Item,Resolved
+2033,33092,Refund,Open
+2034,33100,Poor Packaging,Closed
+2035,33141,Late Delivery,Resolved
+2036,33144,Payment Issue,Open
+2037,33152,Missing Item,Open
+2038,33159,Missing Item,Resolved
+2039,33175,Missing Item,Open
+2040,33205,Poor Packaging,Closed
+2041,33213,Food Quality,Closed
+2042,33216,Poor Packaging,Closed
+2043,33229,Food Quality,Resolved
+2044,33233,Wrong Item,Open
+2045,33237,Missing Item,Resolved
+2046,33290,Food Quality,Open
+2047,33299,Late Delivery,Open
+2048,33324,Refund,Open
+2049,33355,Food Quality,Open
+2050,33363,Poor Packaging,Closed
+2051,33391,Poor Packaging,Open
+2052,33394,Refund,Closed
+2053,33408,Late Delivery,Resolved
+2054,33435,Payment Issue,Resolved
+2055,33480,Food Quality,Resolved
+2056,33490,Missing Item,Resolved
+2057,33510,Poor Packaging,Resolved
+2058,33513,Missing Item,Resolved
+2059,33522,Missing Item,Resolved
+2060,33525,Payment Issue,Resolved
+2061,33569,Poor Packaging,Open
+2062,33570,Wrong Item,Open
+2063,33605,Wrong Item,Closed
+2064,33628,Wrong Item,Closed
+2065,33639,Poor Packaging,Closed
+2066,33690,Wrong Item,Resolved
+2067,33702,Payment Issue,Closed
+2068,33713,Wrong Item,Resolved
+2069,33714,Food Quality,Closed
+2070,33717,Late Delivery,Resolved
+2071,33740,Late Delivery,Resolved
+2072,33840,Poor Packaging,Resolved
+2073,33842,Late Delivery,Open
+2074,33856,Food Quality,Closed
+2075,33861,Poor Packaging,Open
+2076,33862,Refund,Resolved
+2077,33906,Food Quality,Open
+2078,33907,Food Quality,Resolved
+2079,33923,Payment Issue,Closed
+2080,33956,Poor Packaging,Open
+2081,33986,Refund,Open
+2082,33992,Food Quality,Closed
+2083,34048,Wrong Item,Resolved
+2084,34087,Payment Issue,Open
+2085,34088,Food Quality,Open
+2086,34117,Late Delivery,Open
+2087,34121,Poor Packaging,Open
+2088,34128,Food Quality,Closed
+2089,34132,Late Delivery,Resolved
+2090,34180,Food Quality,Open
+2091,34225,Payment Issue,Open
+2092,34255,Late Delivery,Closed
+2093,34263,Food Quality,Resolved
+2094,34282,Food Quality,Closed
+2095,34288,Payment Issue,Open
+2096,34293,Payment Issue,Resolved
+2097,34305,Payment Issue,Closed
+2098,34312,Payment Issue,Resolved
+2099,34333,Payment Issue,Resolved
+2100,34342,Poor Packaging,Closed
+2101,34378,Payment Issue,Resolved
+2102,34380,Late Delivery,Open
+2103,34392,Missing Item,Resolved
+2104,34405,Payment Issue,Resolved
+2105,34407,Poor Packaging,Closed
+2106,34409,Poor Packaging,Closed
+2107,34440,Late Delivery,Open
+2108,34447,Poor Packaging,Closed
+2109,34456,Late Delivery,Open
+2110,34472,Food Quality,Closed
+2111,34477,Refund,Closed
+2112,34480,Missing Item,Closed
+2113,34487,Missing Item,Resolved
+2114,34489,Food Quality,Closed
+2115,34499,Food Quality,Open
+2116,34526,Late Delivery,Resolved
+2117,34527,Refund,Open
+2118,34541,Poor Packaging,Closed
+2119,34542,Payment Issue,Open
+2120,34556,Missing Item,Resolved
+2121,34561,Late Delivery,Open
+2122,34599,Missing Item,Open
+2123,34603,Payment Issue,Closed
+2124,34604,Refund,Closed
+2125,34648,Wrong Item,Closed
+2126,34650,Wrong Item,Closed
+2127,34681,Wrong Item,Closed
+2128,34685,Food Quality,Open
+2129,34737,Late Delivery,Closed
+2130,34759,Wrong Item,Closed
+2131,34785,Payment Issue,Open
+2132,34798,Refund,Open
+2133,34808,Payment Issue,Open
+2134,34811,Refund,Closed
+2135,34836,Wrong Item,Closed
+2136,34845,Wrong Item,Open
+2137,34909,Missing Item,Closed
+2138,34913,Food Quality,Closed
+2139,34934,Late Delivery,Closed
+2140,34960,Late Delivery,Closed
+2141,34972,Late Delivery,Resolved
+2142,34974,Missing Item,Closed
+2143,34989,Food Quality,Open
+2144,34998,Refund,Resolved
+2145,35063,Refund,Open
+2146,35082,Wrong Item,Open
+2147,35089,Late Delivery,Resolved
+2148,35121,Missing Item,Open
+2149,35152,Late Delivery,Closed
+2150,35171,Payment Issue,Resolved
+2151,35210,Poor Packaging,Open
+2152,35219,Poor Packaging,Closed
+2153,35221,Food Quality,Resolved
+2154,35223,Refund,Closed
+2155,35274,Food Quality,Resolved
+2156,35299,Refund,Open
+2157,35300,Poor Packaging,Open
+2158,35348,Refund,Open
+2159,35351,Missing Item,Closed
+2160,35416,Late Delivery,Resolved
+2161,35422,Missing Item,Closed
+2162,35424,Refund,Open
+2163,35461,Payment Issue,Closed
+2164,35478,Wrong Item,Closed
+2165,35481,Food Quality,Open
+2166,35490,Late Delivery,Resolved
+2167,35497,Wrong Item,Open
+2168,35514,Food Quality,Open
+2169,35524,Refund,Closed
+2170,35573,Late Delivery,Open
+2171,35578,Food Quality,Resolved
+2172,35590,Refund,Open
+2173,35591,Food Quality,Closed
+2174,35602,Poor Packaging,Resolved
+2175,35616,Late Delivery,Closed
+2176,35643,Wrong Item,Open
+2177,35690,Late Delivery,Resolved
+2178,35716,Wrong Item,Closed
+2179,35751,Refund,Resolved
+2180,35759,Refund,Closed
+2181,35765,Missing Item,Closed
+2182,35772,Late Delivery,Closed
+2183,35776,Missing Item,Resolved
+2184,35800,Refund,Open
+2185,35842,Payment Issue,Resolved
+2186,35860,Missing Item,Resolved
+2187,35874,Poor Packaging,Open
+2188,35890,Late Delivery,Open
+2189,35901,Late Delivery,Open
+2190,35948,Missing Item,Open
+2191,35988,Payment Issue,Resolved
+2192,36002,Late Delivery,Closed
+2193,36021,Poor Packaging,Open
+2194,36025,Late Delivery,Resolved
+2195,36034,Food Quality,Resolved
+2196,36045,Late Delivery,Resolved
+2197,36057,Food Quality,Closed
+2198,36068,Late Delivery,Closed
+2199,36082,Refund,Closed
+2200,36086,Missing Item,Open
+2201,36144,Late Delivery,Resolved
+2202,36149,Wrong Item,Closed
+2203,36154,Refund,Resolved
+2204,36165,Poor Packaging,Open
+2205,36179,Wrong Item,Closed
+2206,36186,Payment Issue,Resolved
+2207,36189,Payment Issue,Resolved
+2208,36190,Refund,Open
+2209,36199,Late Delivery,Closed
+2210,36204,Payment Issue,Closed
+2211,36205,Food Quality,Closed
+2212,36210,Payment Issue,Closed
+2213,36220,Payment Issue,Closed
+2214,36230,Food Quality,Resolved
+2215,36258,Wrong Item,Resolved
+2216,36275,Food Quality,Closed
+2217,36309,Poor Packaging,Open
+2218,36328,Payment Issue,Closed
+2219,36365,Payment Issue,Resolved
+2220,36367,Missing Item,Closed
+2221,36371,Missing Item,Open
+2222,36374,Missing Item,Open
+2223,36383,Refund,Open
+2224,36385,Wrong Item,Resolved
+2225,36388,Wrong Item,Closed
+2226,36399,Late Delivery,Open
+2227,36405,Refund,Open
+2228,36419,Refund,Resolved
+2229,36440,Wrong Item,Resolved
+2230,36448,Late Delivery,Open
+2231,36462,Wrong Item,Closed
+2232,36467,Refund,Resolved
+2233,36491,Wrong Item,Open
+2234,36499,Poor Packaging,Closed
+2235,36500,Wrong Item,Closed
+2236,36501,Food Quality,Resolved
+2237,36505,Refund,Open
+2238,36522,Wrong Item,Closed
+2239,36530,Payment Issue,Open
+2240,36542,Poor Packaging,Resolved
+2241,36556,Payment Issue,Closed
+2242,36563,Food Quality,Open
+2243,36579,Late Delivery,Open
+2244,36609,Food Quality,Closed
+2245,36612,Food Quality,Resolved
+2246,36617,Payment Issue,Resolved
+2247,36632,Late Delivery,Closed
+2248,36643,Payment Issue,Resolved
+2249,36656,Food Quality,Resolved
+2250,36659,Refund,Open
+2251,36665,Late Delivery,Closed
+2252,36691,Food Quality,Open
+2253,36718,Payment Issue,Closed
+2254,36733,Food Quality,Open
+2255,36739,Missing Item,Closed
+2256,36740,Poor Packaging,Open
+2257,36743,Poor Packaging,Open
+2258,36777,Payment Issue,Closed
+2259,36792,Wrong Item,Closed
+2260,36793,Late Delivery,Closed
+2261,36841,Missing Item,Open
+2262,36845,Food Quality,Open
+2263,36853,Missing Item,Resolved
+2264,36877,Missing Item,Closed
+2265,36884,Poor Packaging,Resolved
+2266,36905,Food Quality,Closed
+2267,36921,Late Delivery,Resolved
+2268,36925,Missing Item,Resolved
+2269,36961,Late Delivery,Resolved
+2270,36964,Payment Issue,Open
+2271,37013,Payment Issue,Closed
+2272,37059,Late Delivery,Resolved
+2273,37068,Wrong Item,Closed
+2274,37117,Poor Packaging,Resolved
+2275,37158,Late Delivery,Open
+2276,37180,Missing Item,Resolved
+2277,37190,Payment Issue,Open
+2278,37198,Wrong Item,Closed
+2279,37222,Late Delivery,Closed
+2280,37265,Missing Item,Open
+2281,37321,Refund,Closed
+2282,37345,Poor Packaging,Closed
+2283,37347,Payment Issue,Resolved
+2284,37379,Late Delivery,Open
+2285,37405,Wrong Item,Closed
+2286,37429,Late Delivery,Closed
+2287,37446,Missing Item,Open
+2288,37466,Wrong Item,Open
+2289,37468,Food Quality,Closed
+2290,37514,Missing Item,Open
+2291,37563,Food Quality,Open
+2292,37595,Food Quality,Open
+2293,37620,Poor Packaging,Resolved
+2294,37624,Late Delivery,Open
+2295,37626,Late Delivery,Closed
+2296,37631,Missing Item,Closed
+2297,37661,Poor Packaging,Closed
+2298,37671,Missing Item,Resolved
+2299,37684,Late Delivery,Open
+2300,37701,Wrong Item,Open
+2301,37710,Refund,Open
+2302,37711,Late Delivery,Open
+2303,37718,Missing Item,Resolved
+2304,37739,Payment Issue,Closed
+2305,37740,Payment Issue,Open
+2306,37741,Food Quality,Closed
+2307,37759,Missing Item,Resolved
+2308,37763,Refund,Resolved
+2309,37769,Payment Issue,Closed
+2310,37770,Missing Item,Resolved
+2311,37773,Late Delivery,Closed
+2312,37792,Late Delivery,Open
+2313,37798,Food Quality,Closed
+2314,37803,Missing Item,Open
+2315,37805,Food Quality,Closed
+2316,37818,Wrong Item,Open
+2317,37819,Payment Issue,Closed
+2318,37823,Food Quality,Open
+2319,37837,Payment Issue,Open
+2320,37855,Late Delivery,Closed
+2321,37859,Late Delivery,Open
+2322,37879,Poor Packaging,Open
+2323,37880,Food Quality,Resolved
+2324,37894,Missing Item,Resolved
+2325,37895,Poor Packaging,Open
+2326,37902,Missing Item,Open
+2327,37919,Poor Packaging,Closed
+2328,37939,Missing Item,Resolved
+2329,37972,Poor Packaging,Resolved
+2330,37985,Wrong Item,Resolved
+2331,38004,Payment Issue,Closed
+2332,38006,Food Quality,Resolved
+2333,38011,Food Quality,Closed
+2334,38020,Late Delivery,Closed
+2335,38023,Refund,Closed
+2336,38051,Food Quality,Closed
+2337,38056,Food Quality,Resolved
+2338,38067,Wrong Item,Open
+2339,38079,Refund,Resolved
+2340,38083,Food Quality,Closed
+2341,38091,Wrong Item,Open
+2342,38107,Wrong Item,Closed
+2343,38130,Missing Item,Resolved
+2344,38150,Food Quality,Open
+2345,38160,Missing Item,Resolved
+2346,38176,Wrong Item,Open
+2347,38212,Wrong Item,Open
+2348,38218,Poor Packaging,Closed
+2349,38226,Food Quality,Open
+2350,38258,Wrong Item,Resolved
+2351,38272,Food Quality,Resolved
+2352,38377,Missing Item,Resolved
+2353,38380,Wrong Item,Closed
+2354,38386,Food Quality,Closed
+2355,38389,Payment Issue,Open
+2356,38393,Payment Issue,Resolved
+2357,38400,Food Quality,Closed
+2358,38428,Poor Packaging,Closed
+2359,38429,Late Delivery,Resolved
+2360,38440,Food Quality,Open
+2361,38458,Poor Packaging,Open
+2362,38482,Payment Issue,Open
+2363,38542,Poor Packaging,Closed
+2364,38551,Poor Packaging,Closed
+2365,38559,Food Quality,Resolved
+2366,38574,Missing Item,Closed
+2367,38608,Refund,Closed
+2368,38614,Refund,Closed
+2369,38619,Food Quality,Resolved
+2370,38625,Wrong Item,Resolved
+2371,38658,Wrong Item,Open
+2372,38683,Poor Packaging,Resolved
+2373,38684,Late Delivery,Resolved
+2374,38703,Late Delivery,Resolved
+2375,38721,Missing Item,Open
+2376,38734,Poor Packaging,Closed
+2377,38749,Late Delivery,Resolved
+2378,38799,Food Quality,Resolved
+2379,38852,Poor Packaging,Open
+2380,38858,Payment Issue,Resolved
+2381,38860,Missing Item,Closed
+2382,38872,Refund,Resolved
+2383,38893,Food Quality,Closed
+2384,38903,Missing Item,Resolved
+2385,38910,Missing Item,Open
+2386,38921,Payment Issue,Closed
+2387,38939,Wrong Item,Open
+2388,38947,Payment Issue,Closed
+2389,38949,Payment Issue,Closed
+2390,38955,Food Quality,Closed
+2391,38958,Payment Issue,Open
+2392,38992,Wrong Item,Open
+2393,39014,Payment Issue,Open
+2394,39027,Late Delivery,Closed
+2395,39046,Late Delivery,Resolved
+2396,39084,Late Delivery,Closed
+2397,39094,Wrong Item,Closed
+2398,39122,Missing Item,Open
+2399,39134,Wrong Item,Closed
+2400,39166,Payment Issue,Resolved
+2401,39196,Food Quality,Open
+2402,39201,Refund,Resolved
+2403,39241,Wrong Item,Resolved
+2404,39250,Poor Packaging,Resolved
+2405,39312,Missing Item,Open
+2406,39340,Late Delivery,Closed
+2407,39399,Late Delivery,Open
+2408,39417,Poor Packaging,Open
+2409,39419,Missing Item,Resolved
+2410,39423,Payment Issue,Closed
+2411,39429,Food Quality,Resolved
+2412,39452,Food Quality,Open
+2413,39453,Refund,Open
+2414,39486,Missing Item,Resolved
+2415,39530,Refund,Resolved
+2416,39569,Late Delivery,Resolved
+2417,39577,Payment Issue,Resolved
+2418,39579,Late Delivery,Resolved
+2419,39581,Payment Issue,Open
+2420,39603,Late Delivery,Closed
+2421,39609,Wrong Item,Closed
+2422,39614,Wrong Item,Closed
+2423,39651,Refund,Open
+2424,39652,Wrong Item,Open
+2425,39670,Poor Packaging,Closed
+2426,39685,Late Delivery,Open
+2427,39699,Missing Item,Open
+2428,39702,Food Quality,Resolved
+2429,39719,Wrong Item,Resolved
+2430,39732,Late Delivery,Resolved
+2431,39779,Missing Item,Open
+2432,39784,Refund,Resolved
+2433,39803,Poor Packaging,Open
+2434,39825,Payment Issue,Open
+2435,39843,Payment Issue,Open
+2436,39851,Food Quality,Resolved
+2437,39862,Wrong Item,Closed
+2438,39896,Payment Issue,Open
+2439,39900,Refund,Resolved
+2440,39908,Refund,Closed
+2441,39918,Missing Item,Open
+2442,39926,Missing Item,Closed
+2443,39933,Poor Packaging,Resolved
+2444,39942,Payment Issue,Closed
+2445,39943,Payment Issue,Resolved
+2446,39950,Payment Issue,Closed
+2447,39961,Payment Issue,Open
+2448,39979,Missing Item,Open
+2449,40002,Wrong Item,Open
+2450,40005,Food Quality,Resolved
+2451,40039,Payment Issue,Open
+2452,40076,Food Quality,Open
+2453,40083,Wrong Item,Closed
+2454,40109,Payment Issue,Open
+2455,40146,Payment Issue,Open
+2456,40165,Food Quality,Closed
+2457,40201,Wrong Item,Closed
+2458,40228,Late Delivery,Closed
+2459,40233,Food Quality,Closed
+2460,40256,Poor Packaging,Open
+2461,40273,Refund,Closed
+2462,40288,Payment Issue,Closed
+2463,40293,Missing Item,Closed
+2464,40296,Refund,Closed
+2465,40304,Payment Issue,Closed
+2466,40334,Late Delivery,Resolved
+2467,40337,Refund,Resolved
+2468,40343,Wrong Item,Closed
+2469,40346,Wrong Item,Closed
+2470,40365,Poor Packaging,Resolved
+2471,40375,Poor Packaging,Resolved
+2472,40412,Late Delivery,Open
+2473,40426,Late Delivery,Resolved
+2474,40467,Wrong Item,Resolved
+2475,40468,Poor Packaging,Open
+2476,40475,Poor Packaging,Closed
+2477,40486,Food Quality,Closed
+2478,40489,Late Delivery,Closed
+2479,40491,Poor Packaging,Open
+2480,40493,Food Quality,Resolved
+2481,40495,Food Quality,Resolved
+2482,40528,Wrong Item,Open
+2483,40537,Food Quality,Resolved
+2484,40544,Missing Item,Closed
+2485,40578,Missing Item,Resolved
+2486,40579,Payment Issue,Resolved
+2487,40581,Late Delivery,Open
+2488,40584,Wrong Item,Open
+2489,40588,Food Quality,Resolved
+2490,40589,Payment Issue,Closed
+2491,40601,Wrong Item,Resolved
+2492,40602,Food Quality,Resolved
+2493,40658,Missing Item,Open
+2494,40671,Refund,Resolved
+2495,40687,Poor Packaging,Resolved
+2496,40721,Late Delivery,Closed
+2497,40735,Late Delivery,Closed
+2498,40739,Refund,Resolved
+2499,40743,Refund,Open
+2500,40767,Missing Item,Closed
+2501,40770,Wrong Item,Resolved
+2502,40779,Missing Item,Closed
+2503,40823,Payment Issue,Resolved
+2504,40827,Food Quality,Open
+2505,40872,Missing Item,Closed
+2506,40885,Poor Packaging,Closed
+2507,40897,Poor Packaging,Resolved
+2508,40933,Food Quality,Closed
+2509,41000,Food Quality,Closed
+2510,41016,Poor Packaging,Open
+2511,41038,Missing Item,Open
+2512,41055,Wrong Item,Closed
+2513,41062,Wrong Item,Closed
+2514,41083,Refund,Open
+2515,41112,Missing Item,Resolved
+2516,41138,Poor Packaging,Open
+2517,41141,Missing Item,Resolved
+2518,41160,Food Quality,Open
+2519,41161,Refund,Resolved
+2520,41165,Missing Item,Resolved
+2521,41179,Refund,Resolved
+2522,41192,Missing Item,Open
+2523,41199,Missing Item,Closed
+2524,41204,Poor Packaging,Open
+2525,41215,Payment Issue,Closed
+2526,41224,Poor Packaging,Closed
+2527,41225,Late Delivery,Closed
+2528,41226,Wrong Item,Resolved
+2529,41242,Missing Item,Closed
+2530,41255,Refund,Resolved
+2531,41273,Missing Item,Resolved
+2532,41287,Missing Item,Resolved
+2533,41301,Payment Issue,Closed
+2534,41316,Late Delivery,Resolved
+2535,41328,Late Delivery,Closed
+2536,41339,Food Quality,Resolved
+2537,41349,Wrong Item,Resolved
+2538,41390,Payment Issue,Closed
+2539,41409,Payment Issue,Closed
+2540,41420,Missing Item,Resolved
+2541,41425,Wrong Item,Closed
+2542,41465,Wrong Item,Resolved
+2543,41474,Food Quality,Closed
+2544,41489,Late Delivery,Open
+2545,41499,Missing Item,Closed
+2546,41529,Payment Issue,Resolved
+2547,41533,Late Delivery,Closed
+2548,41538,Missing Item,Closed
+2549,41578,Payment Issue,Resolved
+2550,41605,Food Quality,Open
+2551,41624,Payment Issue,Closed
+2552,41666,Payment Issue,Resolved
+2553,41675,Late Delivery,Open
+2554,41677,Refund,Open
+2555,41678,Wrong Item,Closed
+2556,41690,Missing Item,Open
+2557,41705,Wrong Item,Open
+2558,41707,Refund,Resolved
+2559,41722,Poor Packaging,Open
+2560,41732,Food Quality,Closed
+2561,41733,Poor Packaging,Closed
+2562,41747,Late Delivery,Resolved
+2563,41752,Late Delivery,Closed
+2564,41774,Refund,Open
+2565,41791,Payment Issue,Closed
+2566,41803,Refund,Open
+2567,41823,Missing Item,Open
+2568,41854,Missing Item,Closed
+2569,41857,Poor Packaging,Resolved
+2570,41860,Late Delivery,Open
+2571,41887,Missing Item,Closed
+2572,41904,Payment Issue,Closed
+2573,41925,Wrong Item,Resolved
+2574,41939,Poor Packaging,Closed
+2575,41941,Late Delivery,Open
+2576,41945,Wrong Item,Resolved
+2577,41948,Missing Item,Open
+2578,42000,Wrong Item,Open
+2579,42036,Payment Issue,Open
+2580,42045,Food Quality,Closed
+2581,42056,Wrong Item,Resolved
+2582,42057,Wrong Item,Open
+2583,42059,Food Quality,Open
+2584,42109,Wrong Item,Open
+2585,42133,Food Quality,Open
+2586,42136,Refund,Open
+2587,42196,Refund,Closed
+2588,42213,Missing Item,Resolved
+2589,42217,Payment Issue,Resolved
+2590,42219,Poor Packaging,Closed
+2591,42227,Food Quality,Closed
+2592,42250,Missing Item,Open
+2593,42258,Payment Issue,Open
+2594,42274,Refund,Open
+2595,42330,Food Quality,Resolved
+2596,42353,Late Delivery,Closed
+2597,42357,Payment Issue,Closed
+2598,42364,Late Delivery,Closed
+2599,42377,Payment Issue,Resolved
+2600,42383,Late Delivery,Closed
+2601,42400,Wrong Item,Resolved
+2602,42407,Wrong Item,Resolved
+2603,42409,Missing Item,Resolved
+2604,42450,Payment Issue,Open
+2605,42453,Missing Item,Resolved
+2606,42454,Poor Packaging,Open
+2607,42505,Food Quality,Open
+2608,42539,Wrong Item,Resolved
+2609,42587,Refund,Open
+2610,42593,Wrong Item,Resolved
+2611,42606,Wrong Item,Open
+2612,42607,Refund,Open
+2613,42632,Wrong Item,Open
+2614,42658,Food Quality,Resolved
+2615,42702,Missing Item,Open
+2616,42707,Food Quality,Resolved
+2617,42708,Missing Item,Closed
+2618,42711,Food Quality,Closed
+2619,42718,Wrong Item,Closed
+2620,42779,Food Quality,Open
+2621,42791,Poor Packaging,Resolved
+2622,42816,Refund,Open
+2623,42817,Poor Packaging,Closed
+2624,42877,Late Delivery,Resolved
+2625,42881,Food Quality,Open
+2626,42906,Food Quality,Resolved
+2627,42924,Wrong Item,Open
+2628,42939,Poor Packaging,Resolved
+2629,42967,Food Quality,Resolved
+2630,42970,Missing Item,Open
+2631,43011,Late Delivery,Closed
+2632,43028,Food Quality,Closed
+2633,43029,Missing Item,Open
+2634,43038,Wrong Item,Resolved
+2635,43111,Refund,Open
+2636,43128,Food Quality,Open
+2637,43131,Poor Packaging,Resolved
+2638,43139,Refund,Resolved
+2639,43174,Refund,Open
+2640,43188,Late Delivery,Resolved
+2641,43238,Payment Issue,Resolved
+2642,43269,Payment Issue,Closed
+2643,43289,Wrong Item,Open
+2644,43326,Late Delivery,Closed
+2645,43352,Missing Item,Closed
+2646,43359,Poor Packaging,Closed
+2647,43371,Food Quality,Open
+2648,43392,Refund,Open
+2649,43401,Missing Item,Resolved
+2650,43423,Missing Item,Closed
+2651,43445,Missing Item,Closed
+2652,43451,Missing Item,Resolved
+2653,43484,Refund,Closed
+2654,43510,Wrong Item,Resolved
+2655,43531,Payment Issue,Resolved
+2656,43536,Food Quality,Closed
+2657,43545,Late Delivery,Open
+2658,43550,Late Delivery,Open
+2659,43563,Missing Item,Open
+2660,43601,Missing Item,Open
+2661,43647,Late Delivery,Resolved
+2662,43657,Wrong Item,Resolved
+2663,43670,Wrong Item,Resolved
+2664,43726,Late Delivery,Open
+2665,43763,Wrong Item,Open
+2666,43807,Food Quality,Resolved
+2667,43810,Wrong Item,Closed
+2668,43813,Payment Issue,Closed
+2669,43819,Food Quality,Resolved
+2670,43828,Wrong Item,Open
+2671,43889,Late Delivery,Closed
+2672,43915,Food Quality,Resolved
+2673,43935,Wrong Item,Open
+2674,44000,Payment Issue,Closed
+2675,44022,Payment Issue,Resolved
+2676,44025,Food Quality,Resolved
+2677,44027,Wrong Item,Closed
+2678,44052,Payment Issue,Resolved
+2679,44087,Food Quality,Closed
+2680,44089,Payment Issue,Resolved
+2681,44095,Late Delivery,Closed
+2682,44118,Late Delivery,Resolved
+2683,44131,Late Delivery,Resolved
+2684,44141,Missing Item,Resolved
+2685,44146,Poor Packaging,Open
+2686,44210,Payment Issue,Closed
+2687,44236,Missing Item,Closed
+2688,44302,Food Quality,Closed
+2689,44303,Food Quality,Open
+2690,44316,Payment Issue,Closed
+2691,44354,Missing Item,Resolved
+2692,44369,Wrong Item,Open
+2693,44380,Payment Issue,Closed
+2694,44395,Refund,Resolved
+2695,44441,Wrong Item,Closed
+2696,44444,Payment Issue,Resolved
+2697,44483,Payment Issue,Resolved
+2698,44518,Poor Packaging,Resolved
+2699,44530,Wrong Item,Open
+2700,44542,Poor Packaging,Resolved
+2701,44545,Missing Item,Closed
+2702,44562,Food Quality,Resolved
+2703,44585,Poor Packaging,Open
+2704,44590,Late Delivery,Open
+2705,44676,Wrong Item,Open
+2706,44735,Wrong Item,Closed
+2707,44737,Payment Issue,Closed
+2708,44745,Payment Issue,Open
+2709,44754,Poor Packaging,Resolved
+2710,44766,Refund,Open
+2711,44798,Wrong Item,Closed
+2712,44799,Payment Issue,Closed
+2713,44818,Payment Issue,Resolved
+2714,44870,Payment Issue,Open
+2715,44877,Missing Item,Resolved
+2716,44888,Payment Issue,Resolved
+2717,44920,Missing Item,Open
+2718,44935,Payment Issue,Closed
+2719,44937,Missing Item,Resolved
+2720,44938,Refund,Closed
+2721,44945,Late Delivery,Open
+2722,44958,Refund,Resolved
+2723,44959,Poor Packaging,Closed
+2724,44976,Wrong Item,Closed
+2725,44984,Late Delivery,Open
+2726,45009,Poor Packaging,Open
+2727,45016,Refund,Closed
+2728,45029,Food Quality,Closed
+2729,45031,Late Delivery,Resolved
+2730,45075,Late Delivery,Closed
+2731,45095,Food Quality,Open
+2732,45129,Payment Issue,Resolved
+2733,45136,Wrong Item,Open
+2734,45159,Payment Issue,Closed
+2735,45161,Payment Issue,Open
+2736,45178,Refund,Closed
+2737,45189,Payment Issue,Open
+2738,45191,Missing Item,Resolved
+2739,45201,Missing Item,Closed
+2740,45220,Late Delivery,Closed
+2741,45237,Missing Item,Closed
+2742,45254,Poor Packaging,Resolved
+2743,45255,Late Delivery,Closed
+2744,45259,Late Delivery,Resolved
+2745,45260,Food Quality,Open
+2746,45265,Late Delivery,Resolved
+2747,45268,Payment Issue,Resolved
+2748,45285,Payment Issue,Open
+2749,45330,Food Quality,Open
+2750,45335,Payment Issue,Open
+2751,45375,Wrong Item,Open
+2752,45377,Food Quality,Resolved
+2753,45470,Missing Item,Open
+2754,45490,Missing Item,Closed
+2755,45505,Wrong Item,Open
+2756,45510,Poor Packaging,Resolved
+2757,45527,Food Quality,Resolved
+2758,45537,Wrong Item,Closed
+2759,45550,Poor Packaging,Resolved
+2760,45581,Wrong Item,Resolved
+2761,45599,Poor Packaging,Closed
+2762,45613,Refund,Open
+2763,45650,Refund,Open
+2764,45670,Late Delivery,Resolved
+2765,45687,Payment Issue,Resolved
+2766,45703,Payment Issue,Open
+2767,45717,Wrong Item,Open
+2768,45741,Missing Item,Resolved
+2769,45742,Wrong Item,Resolved
+2770,45785,Food Quality,Closed
+2771,45789,Food Quality,Resolved
+2772,45792,Refund,Closed
+2773,45795,Payment Issue,Closed
+2774,45796,Payment Issue,Open
+2775,45833,Missing Item,Open
+2776,45844,Food Quality,Closed
+2777,45859,Wrong Item,Resolved
+2778,45864,Payment Issue,Resolved
+2779,45873,Payment Issue,Closed
+2780,45886,Poor Packaging,Open
+2781,45887,Missing Item,Resolved
+2782,45897,Payment Issue,Open
+2783,45898,Missing Item,Resolved
+2784,45914,Wrong Item,Open
+2785,45939,Poor Packaging,Resolved
+2786,45955,Poor Packaging,Open
+2787,45969,Late Delivery,Resolved
+2788,46024,Food Quality,Closed
+2789,46086,Late Delivery,Open
+2790,46093,Payment Issue,Open
+2791,46145,Late Delivery,Open
+2792,46157,Late Delivery,Closed
+2793,46161,Food Quality,Open
+2794,46231,Missing Item,Closed
+2795,46245,Payment Issue,Open
+2796,46250,Poor Packaging,Resolved
+2797,46277,Poor Packaging,Closed
+2798,46296,Food Quality,Open
+2799,46303,Payment Issue,Closed
+2800,46318,Food Quality,Resolved
+2801,46319,Refund,Resolved
+2802,46324,Payment Issue,Open
+2803,46356,Missing Item,Closed
+2804,46363,Food Quality,Open
+2805,46374,Payment Issue,Open
+2806,46389,Wrong Item,Resolved
+2807,46398,Wrong Item,Closed
+2808,46410,Payment Issue,Open
+2809,46422,Food Quality,Resolved
+2810,46423,Refund,Closed
+2811,46460,Poor Packaging,Closed
+2812,46473,Poor Packaging,Open
+2813,46479,Missing Item,Open
+2814,46487,Refund,Resolved
+2815,46494,Late Delivery,Closed
+2816,46500,Wrong Item,Closed
+2817,46501,Food Quality,Open
+2818,46505,Food Quality,Closed
+2819,46534,Payment Issue,Closed
+2820,46552,Food Quality,Resolved
+2821,46578,Late Delivery,Resolved
+2822,46613,Wrong Item,Open
+2823,46622,Food Quality,Resolved
+2824,46643,Refund,Open
+2825,46660,Missing Item,Open
+2826,46671,Missing Item,Resolved
+2827,46697,Refund,Closed
+2828,46719,Late Delivery,Closed
+2829,46751,Poor Packaging,Open
+2830,46754,Missing Item,Open
+2831,46762,Refund,Open
+2832,46767,Missing Item,Resolved
+2833,46773,Wrong Item,Open
+2834,46824,Poor Packaging,Open
+2835,46829,Payment Issue,Closed
+2836,46869,Poor Packaging,Open
+2837,46879,Wrong Item,Closed
+2838,46885,Poor Packaging,Closed
+2839,46890,Wrong Item,Closed
+2840,46897,Food Quality,Resolved
+2841,46922,Missing Item,Open
+2842,47002,Missing Item,Open
+2843,47011,Payment Issue,Open
+2844,47037,Food Quality,Open
+2845,47038,Refund,Resolved
+2846,47083,Food Quality,Open
+2847,47105,Late Delivery,Closed
+2848,47115,Wrong Item,Closed
+2849,47124,Food Quality,Open
+2850,47139,Payment Issue,Closed
+2851,47144,Payment Issue,Closed
+2852,47145,Wrong Item,Resolved
+2853,47147,Refund,Resolved
+2854,47167,Missing Item,Resolved
+2855,47174,Missing Item,Closed
+2856,47186,Poor Packaging,Closed
+2857,47215,Late Delivery,Open
+2858,47228,Poor Packaging,Open
+2859,47229,Late Delivery,Open
+2860,47241,Late Delivery,Resolved
+2861,47276,Food Quality,Resolved
+2862,47284,Poor Packaging,Open
+2863,47329,Payment Issue,Closed
+2864,47330,Missing Item,Closed
+2865,47353,Food Quality,Closed
+2866,47360,Refund,Resolved
+2867,47382,Poor Packaging,Resolved
+2868,47417,Poor Packaging,Closed
+2869,47425,Poor Packaging,Closed
+2870,47428,Food Quality,Open
+2871,47439,Missing Item,Closed
+2872,47444,Missing Item,Open
+2873,47449,Wrong Item,Open
+2874,47459,Wrong Item,Closed
+2875,47482,Wrong Item,Closed
+2876,47500,Payment Issue,Resolved
+2877,47539,Refund,Resolved
+2878,47555,Late Delivery,Resolved
+2879,47558,Poor Packaging,Resolved
+2880,47597,Poor Packaging,Open
+2881,47619,Refund,Resolved
+2882,47622,Refund,Open
+2883,47631,Food Quality,Open
+2884,47639,Poor Packaging,Closed
+2885,47654,Missing Item,Resolved
+2886,47673,Late Delivery,Open
+2887,47677,Food Quality,Closed
+2888,47710,Wrong Item,Resolved
+2889,47734,Payment Issue,Resolved
+2890,47736,Poor Packaging,Resolved
+2891,47739,Missing Item,Open
+2892,47742,Food Quality,Resolved
+2893,47743,Wrong Item,Open
+2894,47748,Wrong Item,Closed
+2895,47753,Refund,Open
+2896,47754,Missing Item,Resolved
+2897,47780,Payment Issue,Resolved
+2898,47803,Poor Packaging,Resolved
+2899,47872,Refund,Resolved
+2900,47910,Payment Issue,Closed
+2901,47911,Missing Item,Resolved
+2902,47912,Late Delivery,Resolved
+2903,47916,Payment Issue,Open
+2904,47950,Refund,Open
+2905,47969,Missing Item,Resolved
+2906,47971,Refund,Open
+2907,47977,Late Delivery,Open
+2908,47988,Payment Issue,Closed
+2909,48012,Food Quality,Resolved
+2910,48042,Poor Packaging,Closed
+2911,48048,Refund,Resolved
+2912,48072,Poor Packaging,Open
+2913,48092,Payment Issue,Closed
+2914,48105,Refund,Resolved
+2915,48114,Missing Item,Resolved
+2916,48174,Missing Item,Closed
+2917,48199,Wrong Item,Open
+2918,48204,Late Delivery,Open
+2919,48244,Refund,Closed
+2920,48256,Wrong Item,Open
+2921,48281,Missing Item,Resolved
+2922,48298,Late Delivery,Resolved
+2923,48300,Food Quality,Closed
+2924,48302,Refund,Open
+2925,48304,Poor Packaging,Closed
+2926,48310,Poor Packaging,Resolved
+2927,48327,Missing Item,Closed
+2928,48334,Refund,Resolved
+2929,48407,Payment Issue,Closed
+2930,48414,Missing Item,Resolved
+2931,48443,Late Delivery,Closed
+2932,48482,Wrong Item,Resolved
+2933,48499,Poor Packaging,Resolved
+2934,48503,Food Quality,Closed
+2935,48509,Missing Item,Resolved
+2936,48578,Poor Packaging,Open
+2937,48596,Late Delivery,Closed
+2938,48601,Refund,Closed
+2939,48604,Wrong Item,Resolved
+2940,48608,Missing Item,Open
+2941,48613,Food Quality,Open
+2942,48617,Missing Item,Resolved
+2943,48624,Payment Issue,Resolved
+2944,48631,Refund,Resolved
+2945,48643,Late Delivery,Closed
+2946,48646,Poor Packaging,Resolved
+2947,48669,Poor Packaging,Resolved
+2948,48720,Missing Item,Open
+2949,48721,Food Quality,Resolved
+2950,48753,Late Delivery,Resolved
+2951,48787,Payment Issue,Resolved
+2952,48796,Wrong Item,Resolved
+2953,48798,Wrong Item,Resolved
+2954,48803,Wrong Item,Resolved
+2955,48805,Wrong Item,Closed
+2956,48827,Missing Item,Closed
+2957,48828,Poor Packaging,Open
+2958,48831,Food Quality,Open
+2959,48832,Food Quality,Open
+2960,48842,Wrong Item,Open
+2961,48848,Missing Item,Closed
+2962,48884,Food Quality,Open
+2963,48887,Late Delivery,Open
+2964,48915,Payment Issue,Closed
+2965,48929,Food Quality,Resolved
+2966,48972,Poor Packaging,Resolved
+2967,48975,Poor Packaging,Resolved
+2968,48985,Late Delivery,Closed
+2969,49006,Food Quality,Closed
+2970,49023,Wrong Item,Open
+2971,49031,Missing Item,Open
+2972,49048,Missing Item,Closed
+2973,49065,Poor Packaging,Open
+2974,49074,Wrong Item,Open
+2975,49080,Wrong Item,Resolved
+2976,49087,Food Quality,Closed
+2977,49100,Missing Item,Open
+2978,49173,Wrong Item,Resolved
+2979,49174,Poor Packaging,Open
+2980,49176,Late Delivery,Closed
+2981,49190,Wrong Item,Open
+2982,49258,Payment Issue,Open
+2983,49259,Refund,Resolved
+2984,49278,Wrong Item,Open
+2985,49279,Late Delivery,Resolved
+2986,49290,Late Delivery,Closed
+2987,49334,Payment Issue,Closed
+2988,49346,Wrong Item,Closed
+2989,49360,Food Quality,Open
+2990,49372,Payment Issue,Closed
+2991,49384,Wrong Item,Closed
+2992,49391,Late Delivery,Closed
+2993,49395,Food Quality,Open
+2994,49400,Missing Item,Closed
+2995,49405,Wrong Item,Open
+2996,49409,Wrong Item,Open
+2997,49466,Payment Issue,Closed
+2998,49522,Refund,Closed
+2999,49559,Poor Packaging,Closed
+3000,49562,Late Delivery,Open
+3001,49566,Wrong Item,Open
+3002,49571,Food Quality,Resolved
+3003,49588,Late Delivery,Open
+3004,49608,Late Delivery,Open
+3005,49610,Missing Item,Closed
+3006,49612,Payment Issue,Closed
+3007,49616,Wrong Item,Closed
+3008,49622,Poor Packaging,Open
+3009,49651,Food Quality,Open
+3010,49664,Wrong Item,Open
+3011,49677,Missing Item,Resolved
+3012,49681,Missing Item,Resolved
+3013,49687,Wrong Item,Open
+3014,49688,Late Delivery,Resolved
+3015,49692,Payment Issue,Open
+3016,49702,Payment Issue,Resolved
+3017,49706,Late Delivery,Resolved
+3018,49735,Payment Issue,Closed
+3019,49755,Poor Packaging,Open
+3020,49789,Poor Packaging,Open
+3021,49807,Poor Packaging,Open
+3022,49812,Poor Packaging,Closed
+3023,49857,Food Quality,Open
+3024,49921,Refund,Open
+3025,49957,Food Quality,Open
+3026,49980,Missing Item,Resolved
+3027,49989,Wrong Item,Closed
+3028,49993,Payment Issue,Resolved
+3029,50017,Refund,Closed
+3030,50026,Poor Packaging,Resolved
+3031,50032,Refund,Closed
+3032,50053,Payment Issue,Open
+3033,50098,Food Quality,Resolved
+3034,50104,Wrong Item,Closed
+3035,50130,Wrong Item,Resolved
+3036,50135,Poor Packaging,Closed
+3037,50146,Food Quality,Closed
+3038,50147,Wrong Item,Open
+3039,50235,Refund,Open
+3040,50325,Missing Item,Closed
+3041,50343,Refund,Open
+3042,50355,Wrong Item,Closed
+3043,50361,Refund,Resolved
+3044,50365,Missing Item,Open
+3045,50390,Wrong Item,Closed
+3046,50392,Missing Item,Closed
+3047,50415,Poor Packaging,Resolved
+3048,50494,Wrong Item,Closed
+3049,50504,Missing Item,Closed
+3050,50531,Food Quality,Resolved
+3051,50536,Missing Item,Open
+3052,50554,Wrong Item,Open
+3053,50560,Poor Packaging,Closed
+3054,50561,Food Quality,Closed
+3055,50578,Late Delivery,Resolved
+3056,50579,Food Quality,Open
+3057,50603,Food Quality,Resolved
+3058,50621,Missing Item,Open
+3059,50638,Poor Packaging,Closed
+3060,50640,Poor Packaging,Open
+3061,50658,Poor Packaging,Open
+3062,50672,Food Quality,Open
+3063,50700,Wrong Item,Resolved
+3064,50715,Refund,Open
+3065,50725,Late Delivery,Closed
+3066,50728,Refund,Closed
+3067,50730,Missing Item,Open
+3068,50740,Refund,Closed
+3069,50742,Poor Packaging,Closed
+3070,50761,Wrong Item,Open
+3071,50767,Wrong Item,Closed
+3072,50780,Late Delivery,Closed
+3073,50813,Missing Item,Closed
+3074,50818,Food Quality,Resolved
+3075,50839,Wrong Item,Open
+3076,50840,Poor Packaging,Open
+3077,50862,Food Quality,Closed
+3078,50863,Payment Issue,Resolved
+3079,50867,Missing Item,Closed
+3080,50873,Food Quality,Resolved
+3081,50899,Food Quality,Resolved
+3082,50900,Wrong Item,Closed
+3083,50907,Late Delivery,Open
+3084,50911,Food Quality,Resolved
+3085,50959,Wrong Item,Closed
+3086,50975,Poor Packaging,Open
+3087,50977,Poor Packaging,Open
+3088,51018,Wrong Item,Open
+3089,51045,Wrong Item,Closed
+3090,51051,Wrong Item,Resolved
+3091,51070,Poor Packaging,Closed
+3092,51073,Missing Item,Resolved
+3093,51080,Wrong Item,Open
+3094,51104,Payment Issue,Closed
+3095,51122,Food Quality,Closed
+3096,51156,Wrong Item,Closed
+3097,51168,Wrong Item,Closed
+3098,51169,Missing Item,Resolved
+3099,51220,Refund,Closed
+3100,51233,Payment Issue,Resolved
+3101,51237,Payment Issue,Resolved
+3102,51264,Late Delivery,Closed
+3103,51274,Refund,Closed
+3104,51291,Payment Issue,Resolved
+3105,51308,Missing Item,Closed
+3106,51310,Late Delivery,Resolved
+3107,51322,Food Quality,Closed
+3108,51331,Poor Packaging,Open
+3109,51338,Poor Packaging,Open
+3110,51357,Missing Item,Resolved
+3111,51364,Poor Packaging,Resolved
+3112,51383,Missing Item,Closed
+3113,51402,Wrong Item,Resolved
+3114,51405,Late Delivery,Closed
+3115,51412,Wrong Item,Resolved
+3116,51420,Refund,Open
+3117,51429,Refund,Closed
+3118,51432,Refund,Open
+3119,51434,Missing Item,Closed
+3120,51462,Late Delivery,Closed
+3121,51502,Wrong Item,Resolved
+3122,51520,Poor Packaging,Open
+3123,51535,Refund,Open
+3124,51539,Food Quality,Resolved
+3125,51582,Missing Item,Closed
+3126,51598,Missing Item,Resolved
+3127,51607,Poor Packaging,Open
+3128,51608,Wrong Item,Open
+3129,51612,Food Quality,Closed
+3130,51614,Food Quality,Resolved
+3131,51616,Wrong Item,Resolved
+3132,51618,Wrong Item,Resolved
+3133,51683,Poor Packaging,Closed
+3134,51698,Poor Packaging,Open
+3135,51711,Late Delivery,Open
+3136,51723,Late Delivery,Closed
+3137,51730,Poor Packaging,Open
+3138,51772,Food Quality,Closed
+3139,51775,Food Quality,Open
+3140,51785,Poor Packaging,Resolved
+3141,51791,Wrong Item,Closed
+3142,51813,Wrong Item,Resolved
+3143,51814,Wrong Item,Open
+3144,51828,Wrong Item,Open
+3145,51841,Missing Item,Closed
+3146,51860,Missing Item,Resolved
+3147,51874,Payment Issue,Open
+3148,51883,Payment Issue,Open
+3149,51911,Refund,Closed
+3150,51914,Payment Issue,Open
+3151,51929,Wrong Item,Closed
+3152,51986,Late Delivery,Resolved
+3153,51995,Missing Item,Open
+3154,52008,Refund,Closed
+3155,52017,Payment Issue,Resolved
+3156,52020,Food Quality,Open
+3157,52040,Refund,Resolved
+3158,52049,Missing Item,Open
+3159,52050,Missing Item,Closed
+3160,52057,Poor Packaging,Resolved
+3161,52058,Refund,Resolved
+3162,52076,Missing Item,Resolved
+3163,52091,Missing Item,Closed
+3164,52145,Refund,Resolved
+3165,52204,Payment Issue,Closed
+3166,52244,Late Delivery,Closed
+3167,52271,Payment Issue,Resolved
+3168,52282,Wrong Item,Resolved
+3169,52293,Food Quality,Open
+3170,52295,Food Quality,Resolved
+3171,52301,Refund,Closed
+3172,52312,Payment Issue,Closed
+3173,52338,Food Quality,Resolved
+3174,52355,Food Quality,Resolved
+3175,52369,Payment Issue,Open
+3176,52373,Food Quality,Closed
+3177,52374,Poor Packaging,Closed
+3178,52383,Food Quality,Resolved
+3179,52407,Food Quality,Resolved
+3180,52410,Wrong Item,Open
+3181,52415,Poor Packaging,Closed
+3182,52439,Poor Packaging,Closed
+3183,52459,Food Quality,Resolved
+3184,52478,Late Delivery,Resolved
+3185,52502,Payment Issue,Open
+3186,52525,Food Quality,Open
+3187,52561,Wrong Item,Open
+3188,52562,Missing Item,Resolved
+3189,52567,Missing Item,Closed
+3190,52572,Late Delivery,Resolved
+3191,52588,Wrong Item,Open
+3192,52592,Poor Packaging,Open
+3193,52593,Payment Issue,Resolved
+3194,52626,Refund,Resolved
+3195,52637,Poor Packaging,Resolved
+3196,52692,Late Delivery,Resolved
+3197,52718,Payment Issue,Resolved
+3198,52725,Poor Packaging,Closed
+3199,52775,Poor Packaging,Open
+3200,52777,Wrong Item,Closed
+3201,52796,Late Delivery,Resolved
+3202,52805,Late Delivery,Closed
+3203,52817,Late Delivery,Open
+3204,52855,Missing Item,Open
+3205,52871,Payment Issue,Open
+3206,52884,Refund,Closed
+3207,52905,Food Quality,Open
+3208,52910,Refund,Resolved
+3209,52914,Late Delivery,Open
+3210,52919,Late Delivery,Open
+3211,52933,Late Delivery,Resolved
+3212,52994,Late Delivery,Resolved
+3213,52997,Refund,Open
+3214,53001,Food Quality,Closed
+3215,53007,Refund,Open
+3216,53008,Wrong Item,Open
+3217,53023,Food Quality,Closed
+3218,53054,Poor Packaging,Resolved
+3219,53066,Missing Item,Resolved
+3220,53077,Payment Issue,Open
+3221,53089,Missing Item,Closed
+3222,53117,Late Delivery,Open
+3223,53118,Refund,Closed
+3224,53125,Refund,Open
+3225,53158,Poor Packaging,Closed
+3226,53163,Late Delivery,Closed
+3227,53219,Wrong Item,Open
+3228,53220,Late Delivery,Open
+3229,53267,Refund,Open
+3230,53287,Missing Item,Open
+3231,53313,Food Quality,Open
+3232,53346,Payment Issue,Open
+3233,53352,Missing Item,Resolved
+3234,53375,Missing Item,Closed
+3235,53405,Late Delivery,Closed
+3236,53481,Poor Packaging,Closed
+3237,53485,Food Quality,Resolved
+3238,53494,Food Quality,Resolved
+3239,53567,Wrong Item,Open
+3240,53585,Payment Issue,Resolved
+3241,53605,Payment Issue,Resolved
+3242,53635,Payment Issue,Closed
+3243,53645,Payment Issue,Resolved
+3244,53667,Refund,Closed
+3245,53678,Poor Packaging,Closed
+3246,53686,Late Delivery,Open
+3247,53697,Wrong Item,Resolved
+3248,53702,Poor Packaging,Resolved
+3249,53710,Payment Issue,Open
+3250,53715,Refund,Resolved
+3251,53738,Poor Packaging,Closed
+3252,53742,Payment Issue,Closed
+3253,53760,Late Delivery,Closed
+3254,53773,Missing Item,Closed
+3255,53815,Refund,Closed
+3256,53862,Missing Item,Open
+3257,53880,Late Delivery,Open
+3258,53882,Wrong Item,Open
+3259,53908,Wrong Item,Closed
+3260,53914,Wrong Item,Resolved
+3261,53921,Poor Packaging,Resolved
+3262,53924,Late Delivery,Closed
+3263,53941,Payment Issue,Resolved
+3264,53944,Late Delivery,Closed
+3265,53954,Payment Issue,Closed
+3266,53955,Food Quality,Resolved
+3267,53964,Wrong Item,Open
+3268,53983,Poor Packaging,Open
+3269,53986,Wrong Item,Resolved
+3270,53987,Wrong Item,Open
+3271,54019,Wrong Item,Closed
+3272,54044,Refund,Closed
+3273,54045,Payment Issue,Open
+3274,54060,Refund,Resolved
+3275,54087,Food Quality,Closed
+3276,54090,Refund,Open
+3277,54115,Food Quality,Open
+3278,54132,Refund,Closed
+3279,54136,Late Delivery,Open
+3280,54141,Refund,Resolved
+3281,54154,Poor Packaging,Resolved
+3282,54157,Missing Item,Open
+3283,54219,Missing Item,Open
+3284,54267,Wrong Item,Open
+3285,54272,Missing Item,Resolved
+3286,54299,Missing Item,Closed
+3287,54322,Refund,Resolved
+3288,54339,Food Quality,Closed
+3289,54374,Payment Issue,Resolved
+3290,54381,Wrong Item,Open
+3291,54396,Refund,Resolved
+3292,54409,Late Delivery,Resolved
+3293,54423,Missing Item,Closed
+3294,54457,Missing Item,Closed
+3295,54465,Missing Item,Resolved
+3296,54468,Late Delivery,Closed
+3297,54472,Late Delivery,Open
+3298,54476,Food Quality,Resolved
+3299,54481,Wrong Item,Resolved
+3300,54486,Wrong Item,Resolved
+3301,54543,Food Quality,Resolved
+3302,54572,Late Delivery,Resolved
+3303,54581,Food Quality,Resolved
+3304,54613,Late Delivery,Open
+3305,54638,Payment Issue,Open
+3306,54646,Payment Issue,Closed
+3307,54649,Wrong Item,Closed
+3308,54669,Poor Packaging,Closed
+3309,54680,Payment Issue,Resolved
+3310,54681,Food Quality,Resolved
+3311,54688,Wrong Item,Closed
+3312,54750,Refund,Closed
+3313,54760,Refund,Closed
+3314,54762,Missing Item,Closed
+3315,54778,Poor Packaging,Open
+3316,54785,Missing Item,Resolved
+3317,54794,Wrong Item,Resolved
+3318,54806,Missing Item,Resolved
+3319,54824,Poor Packaging,Closed
+3320,54829,Payment Issue,Closed
+3321,54850,Late Delivery,Closed
+3322,54864,Late Delivery,Closed
+3323,54878,Poor Packaging,Open
+3324,54883,Payment Issue,Closed
+3325,54886,Food Quality,Resolved
+3326,54934,Food Quality,Closed
+3327,54935,Wrong Item,Resolved
+3328,54955,Wrong Item,Closed
+3329,54958,Payment Issue,Closed
+3330,54984,Refund,Resolved
+3331,55017,Poor Packaging,Resolved
+3332,55024,Food Quality,Open
+3333,55033,Late Delivery,Resolved
+3334,55052,Poor Packaging,Resolved
+3335,55058,Payment Issue,Resolved
+3336,55088,Refund,Closed
+3337,55116,Payment Issue,Open
+3338,55134,Food Quality,Resolved
+3339,55138,Late Delivery,Closed
+3340,55141,Wrong Item,Open
+3341,55147,Refund,Resolved
+3342,55154,Food Quality,Closed
+3343,55176,Late Delivery,Resolved
+3344,55186,Payment Issue,Closed
+3345,55218,Wrong Item,Closed
+3346,55221,Refund,Resolved
+3347,55241,Food Quality,Open
+3348,55247,Refund,Open
+3349,55248,Poor Packaging,Resolved
+3350,55272,Poor Packaging,Closed
+3351,55285,Payment Issue,Open
+3352,55314,Food Quality,Open
+3353,55322,Wrong Item,Closed
+3354,55334,Late Delivery,Closed
+3355,55354,Poor Packaging,Resolved
+3356,55381,Late Delivery,Resolved
+3357,55383,Refund,Resolved
+3358,55398,Refund,Resolved
+3359,55412,Wrong Item,Resolved
+3360,55455,Payment Issue,Open
+3361,55471,Food Quality,Closed
+3362,55484,Food Quality,Resolved
+3363,55492,Payment Issue,Open
+3364,55493,Refund,Closed
+3365,55499,Missing Item,Closed
+3366,55513,Wrong Item,Open
+3367,55531,Refund,Resolved
+3368,55541,Poor Packaging,Closed
+3369,55580,Refund,Resolved
+3370,55623,Poor Packaging,Closed
+3371,55631,Food Quality,Open
+3372,55632,Poor Packaging,Closed
+3373,55647,Late Delivery,Open
+3374,55663,Late Delivery,Closed
+3375,55689,Food Quality,Open
+3376,55698,Refund,Resolved
+3377,55718,Refund,Resolved
+3378,55726,Food Quality,Open
+3379,55740,Refund,Open
+3380,55760,Missing Item,Closed
+3381,55771,Food Quality,Closed
+3382,55792,Food Quality,Closed
+3383,55834,Wrong Item,Open
+3384,55875,Wrong Item,Closed
+3385,55898,Poor Packaging,Resolved
+3386,55904,Missing Item,Closed
+3387,55926,Payment Issue,Open
+3388,55943,Wrong Item,Open
+3389,55965,Poor Packaging,Closed
+3390,55974,Food Quality,Open
+3391,55979,Wrong Item,Open
+3392,55982,Missing Item,Closed
+3393,55997,Poor Packaging,Resolved
+3394,56003,Refund,Open
+3395,56024,Poor Packaging,Open
+3396,56055,Missing Item,Resolved
+3397,56068,Refund,Closed
+3398,56082,Missing Item,Open
+3399,56107,Refund,Closed
+3400,56110,Refund,Closed
+3401,56135,Missing Item,Resolved
+3402,56137,Poor Packaging,Closed
+3403,56158,Food Quality,Resolved
+3404,56170,Late Delivery,Closed
+3405,56172,Refund,Open
+3406,56176,Wrong Item,Resolved
+3407,56180,Wrong Item,Closed
+3408,56207,Wrong Item,Open
+3409,56211,Poor Packaging,Closed
+3410,56218,Poor Packaging,Open
+3411,56232,Refund,Open
+3412,56234,Missing Item,Closed
+3413,56242,Late Delivery,Resolved
+3414,56245,Poor Packaging,Open
+3415,56259,Late Delivery,Resolved
+3416,56277,Food Quality,Closed
+3417,56304,Payment Issue,Closed
+3418,56309,Food Quality,Open
+3419,56385,Poor Packaging,Closed
+3420,56386,Wrong Item,Open
+3421,56389,Payment Issue,Resolved
+3422,56437,Wrong Item,Closed
+3423,56483,Missing Item,Open
+3424,56494,Refund,Open
+3425,56516,Late Delivery,Resolved
+3426,56517,Wrong Item,Closed
+3427,56544,Late Delivery,Open
+3428,56582,Poor Packaging,Resolved
+3429,56598,Late Delivery,Open
+3430,56604,Food Quality,Closed
+3431,56608,Late Delivery,Open
+3432,56619,Missing Item,Closed
+3433,56631,Late Delivery,Open
+3434,56633,Refund,Closed
+3435,56651,Food Quality,Resolved
+3436,56655,Poor Packaging,Open
+3437,56698,Refund,Resolved
+3438,56702,Late Delivery,Open
+3439,56705,Payment Issue,Open
+3440,56723,Missing Item,Closed
+3441,56772,Wrong Item,Closed
+3442,56783,Food Quality,Resolved
+3443,56792,Late Delivery,Resolved
+3444,56808,Missing Item,Resolved
+3445,56819,Poor Packaging,Resolved
+3446,56841,Payment Issue,Closed
+3447,56872,Food Quality,Resolved
+3448,56875,Refund,Closed
+3449,56925,Late Delivery,Resolved
+3450,56931,Wrong Item,Resolved
+3451,56953,Refund,Resolved
+3452,56961,Missing Item,Closed
+3453,56968,Food Quality,Closed
+3454,57028,Missing Item,Resolved
+3455,57060,Wrong Item,Open
+3456,57067,Poor Packaging,Open
+3457,57071,Food Quality,Closed
+3458,57078,Missing Item,Resolved
+3459,57080,Payment Issue,Closed
+3460,57123,Late Delivery,Open
+3461,57153,Missing Item,Closed
+3462,57159,Poor Packaging,Resolved
+3463,57160,Missing Item,Open
+3464,57170,Food Quality,Open
+3465,57173,Refund,Open
+3466,57183,Missing Item,Open
+3467,57188,Poor Packaging,Open
+3468,57197,Wrong Item,Open
+3469,57213,Refund,Resolved
+3470,57220,Food Quality,Open
+3471,57225,Food Quality,Resolved
+3472,57238,Late Delivery,Closed
+3473,57253,Food Quality,Resolved
+3474,57276,Late Delivery,Resolved
+3475,57292,Poor Packaging,Open
+3476,57318,Payment Issue,Resolved
+3477,57324,Late Delivery,Open
+3478,57403,Missing Item,Resolved
+3479,57422,Wrong Item,Closed
+3480,57441,Late Delivery,Resolved
+3481,57458,Late Delivery,Closed
+3482,57469,Wrong Item,Open
+3483,57471,Late Delivery,Closed
+3484,57473,Wrong Item,Open
+3485,57502,Wrong Item,Resolved
+3486,57510,Wrong Item,Resolved
+3487,57515,Food Quality,Closed
+3488,57516,Poor Packaging,Closed
+3489,57517,Wrong Item,Open
+3490,57535,Poor Packaging,Resolved
+3491,57542,Missing Item,Resolved
+3492,57561,Missing Item,Closed
+3493,57571,Food Quality,Resolved
+3494,57575,Refund,Closed
+3495,57604,Payment Issue,Open
+3496,57605,Missing Item,Resolved
+3497,57617,Missing Item,Open
+3498,57626,Poor Packaging,Open
+3499,57630,Late Delivery,Resolved
+3500,57631,Wrong Item,Closed
+3501,57678,Payment Issue,Open
+3502,57692,Wrong Item,Closed
+3503,57707,Payment Issue,Open
+3504,57722,Payment Issue,Open
+3505,57748,Poor Packaging,Open
+3506,57797,Refund,Closed
+3507,57798,Wrong Item,Open
+3508,57830,Late Delivery,Open
+3509,57843,Refund,Open
+3510,57844,Payment Issue,Open
+3511,57850,Food Quality,Resolved
+3512,57852,Payment Issue,Resolved
+3513,57860,Poor Packaging,Closed
+3514,57900,Late Delivery,Closed
+3515,57919,Missing Item,Open
+3516,57923,Poor Packaging,Closed
+3517,57944,Refund,Resolved
+3518,57947,Late Delivery,Closed
+3519,57961,Refund,Open
+3520,57968,Food Quality,Open
+3521,57973,Wrong Item,Closed
+3522,58002,Poor Packaging,Open
+3523,58019,Wrong Item,Closed
+3524,58047,Missing Item,Open
+3525,58056,Late Delivery,Resolved
+3526,58067,Missing Item,Closed
+3527,58072,Poor Packaging,Resolved
+3528,58084,Missing Item,Resolved
+3529,58094,Wrong Item,Resolved
+3530,58104,Poor Packaging,Resolved
+3531,58120,Food Quality,Open
+3532,58128,Payment Issue,Open
+3533,58138,Food Quality,Resolved
+3534,58139,Payment Issue,Resolved
+3535,58141,Refund,Resolved
+3536,58173,Payment Issue,Open
+3537,58176,Food Quality,Open
+3538,58182,Missing Item,Open
+3539,58210,Payment Issue,Resolved
+3540,58217,Late Delivery,Resolved
+3541,58224,Food Quality,Resolved
+3542,58237,Missing Item,Open
+3543,58249,Refund,Resolved
+3544,58266,Payment Issue,Open
+3545,58300,Wrong Item,Resolved
+3546,58301,Refund,Resolved
+3547,58343,Missing Item,Resolved
+3548,58353,Food Quality,Open
+3549,58372,Refund,Resolved
+3550,58411,Payment Issue,Open
+3551,58425,Missing Item,Open
+3552,58454,Refund,Resolved
+3553,58468,Late Delivery,Open
+3554,58513,Poor Packaging,Resolved
+3555,58525,Refund,Resolved
+3556,58526,Payment Issue,Resolved
+3557,58551,Wrong Item,Closed
+3558,58559,Late Delivery,Closed
+3559,58563,Food Quality,Closed
+3560,58580,Wrong Item,Closed
+3561,58586,Refund,Closed
+3562,58623,Poor Packaging,Resolved
+3563,58626,Wrong Item,Resolved
+3564,58660,Missing Item,Open
+3565,58733,Poor Packaging,Closed
+3566,58751,Missing Item,Closed
+3567,58769,Late Delivery,Closed
+3568,58786,Wrong Item,Closed
+3569,58808,Payment Issue,Open
+3570,58822,Missing Item,Closed
+3571,58838,Refund,Resolved
+3572,58842,Late Delivery,Open
+3573,58847,Refund,Closed
+3574,58908,Refund,Open
+3575,58915,Payment Issue,Open
+3576,58926,Refund,Closed
+3577,58947,Poor Packaging,Open
+3578,58948,Payment Issue,Resolved
+3579,58959,Refund,Open
+3580,58966,Wrong Item,Closed
+3581,58987,Refund,Closed
+3582,59052,Poor Packaging,Resolved
+3583,59075,Refund,Closed
+3584,59078,Payment Issue,Resolved
+3585,59083,Late Delivery,Resolved
+3586,59094,Wrong Item,Open
+3587,59117,Missing Item,Resolved
+3588,59118,Wrong Item,Resolved
+3589,59125,Refund,Open
+3590,59147,Missing Item,Resolved
+3591,59148,Food Quality,Closed
+3592,59152,Food Quality,Open
+3593,59198,Poor Packaging,Open
+3594,59215,Payment Issue,Closed
+3595,59221,Payment Issue,Resolved
+3596,59224,Food Quality,Resolved
+3597,59248,Refund,Open
+3598,59272,Wrong Item,Closed
+3599,59281,Refund,Open
+3600,59298,Wrong Item,Closed
+3601,59310,Poor Packaging,Open
+3602,59363,Poor Packaging,Resolved
+3603,59384,Payment Issue,Resolved
+3604,59386,Late Delivery,Resolved
+3605,59388,Wrong Item,Resolved
+3606,59392,Wrong Item,Resolved
+3607,59417,Wrong Item,Open
+3608,59440,Refund,Closed
+3609,59465,Poor Packaging,Resolved
+3610,59470,Payment Issue,Open
+3611,59526,Refund,Open
+3612,59542,Poor Packaging,Resolved
+3613,59574,Missing Item,Resolved
+3614,59582,Poor Packaging,Open
+3615,59583,Late Delivery,Closed
+3616,59591,Refund,Resolved
+3617,59604,Wrong Item,Closed
+3618,59649,Poor Packaging,Closed
+3619,59650,Refund,Resolved
+3620,59672,Wrong Item,Closed
+3621,59680,Payment Issue,Closed
+3622,59688,Wrong Item,Open
+3623,59699,Late Delivery,Closed
+3624,59717,Poor Packaging,Resolved
+3625,59742,Late Delivery,Open
+3626,59815,Food Quality,Closed
+3627,59836,Missing Item,Closed
+3628,59846,Payment Issue,Open
+3629,59866,Refund,Closed
+3630,59928,Wrong Item,Open
+3631,59947,Payment Issue,Open
+3632,59967,Food Quality,Resolved
+3633,59993,Poor Packaging,Resolved
+3634,60017,Late Delivery,Closed
+3635,60032,Food Quality,Open
+3636,60033,Missing Item,Open
+3637,60075,Poor Packaging,Open
+3638,60083,Refund,Resolved
+3639,60085,Missing Item,Closed
+3640,60109,Late Delivery,Open
+3641,60120,Wrong Item,Closed
+3642,60154,Missing Item,Open
+3643,60161,Poor Packaging,Closed
+3644,60180,Poor Packaging,Open
+3645,60201,Late Delivery,Closed
+3646,60218,Missing Item,Closed
+3647,60223,Food Quality,Closed
+3648,60224,Missing Item,Resolved
+3649,60246,Food Quality,Closed
+3650,60277,Poor Packaging,Resolved
+3651,60280,Late Delivery,Resolved
+3652,60292,Refund,Resolved
+3653,60320,Poor Packaging,Closed
+3654,60329,Wrong Item,Closed
+3655,60331,Missing Item,Resolved
+3656,60336,Refund,Resolved
+3657,60350,Refund,Closed
+3658,60363,Refund,Closed
+3659,60367,Poor Packaging,Open
+3660,60379,Wrong Item,Open
+3661,60389,Payment Issue,Open
+3662,60409,Refund,Open
+3663,60431,Payment Issue,Resolved
+3664,60437,Wrong Item,Resolved
+3665,60444,Food Quality,Open
+3666,60488,Refund,Closed
+3667,60498,Payment Issue,Closed
+3668,60501,Refund,Open
+3669,60502,Food Quality,Open
+3670,60503,Poor Packaging,Resolved
+3671,60520,Late Delivery,Open
+3672,60541,Poor Packaging,Open
+3673,60544,Payment Issue,Closed
+3674,60555,Food Quality,Resolved
+3675,60563,Refund,Open
+3676,60572,Food Quality,Open
+3677,60585,Wrong Item,Open
+3678,60586,Poor Packaging,Open
+3679,60599,Poor Packaging,Resolved
+3680,60614,Food Quality,Closed
+3681,60648,Refund,Resolved
+3682,60661,Missing Item,Open
+3683,60682,Missing Item,Open
+3684,60683,Missing Item,Resolved
+3685,60701,Payment Issue,Resolved
+3686,60709,Food Quality,Closed
+3687,60735,Late Delivery,Closed
+3688,60768,Late Delivery,Open
+3689,60794,Late Delivery,Resolved
+3690,60837,Late Delivery,Open
+3691,60844,Poor Packaging,Open
+3692,60854,Payment Issue,Open
+3693,60862,Refund,Closed
+3694,60881,Wrong Item,Closed
+3695,60906,Refund,Open
+3696,60928,Food Quality,Closed
+3697,60941,Payment Issue,Open
+3698,60955,Late Delivery,Open
+3699,60957,Payment Issue,Closed
+3700,60976,Late Delivery,Open
+3701,60981,Payment Issue,Closed
+3702,60994,Payment Issue,Resolved
+3703,60997,Wrong Item,Open
+3704,60998,Payment Issue,Closed
+3705,60999,Refund,Open
+3706,61010,Payment Issue,Open
+3707,61017,Poor Packaging,Resolved
+3708,61028,Late Delivery,Open
+3709,61039,Late Delivery,Resolved
+3710,61040,Late Delivery,Closed
+3711,61047,Missing Item,Resolved
+3712,61064,Refund,Closed
+3713,61103,Poor Packaging,Closed
+3714,61108,Payment Issue,Open
+3715,61118,Late Delivery,Closed
+3716,61137,Poor Packaging,Open
+3717,61150,Wrong Item,Closed
+3718,61153,Food Quality,Closed
+3719,61178,Missing Item,Resolved
+3720,61201,Food Quality,Closed
+3721,61223,Poor Packaging,Resolved
+3722,61228,Missing Item,Open
+3723,61264,Missing Item,Closed
+3724,61273,Late Delivery,Open
+3725,61279,Late Delivery,Closed
+3726,61291,Wrong Item,Resolved
+3727,61303,Payment Issue,Resolved
+3728,61309,Food Quality,Open
+3729,61320,Payment Issue,Resolved
+3730,61339,Missing Item,Resolved
+3731,61356,Payment Issue,Closed
+3732,61376,Late Delivery,Closed
+3733,61382,Late Delivery,Open
+3734,61386,Missing Item,Resolved
+3735,61433,Poor Packaging,Resolved
+3736,61443,Poor Packaging,Open
+3737,61456,Wrong Item,Resolved
+3738,61475,Payment Issue,Open
+3739,61557,Late Delivery,Closed
+3740,61581,Food Quality,Open
+3741,61658,Late Delivery,Closed
+3742,61674,Poor Packaging,Closed
+3743,61717,Refund,Closed
+3744,61727,Wrong Item,Resolved
+3745,61749,Poor Packaging,Closed
+3746,61790,Payment Issue,Closed
+3747,61800,Poor Packaging,Resolved
+3748,61843,Poor Packaging,Closed
+3749,61872,Payment Issue,Resolved
+3750,61885,Wrong Item,Open
+3751,61931,Food Quality,Resolved
+3752,61947,Poor Packaging,Resolved
+3753,61948,Refund,Closed
+3754,61963,Refund,Closed
+3755,61967,Poor Packaging,Resolved
+3756,61988,Payment Issue,Closed
+3757,62008,Late Delivery,Open
+3758,62017,Food Quality,Closed
+3759,62027,Food Quality,Closed
+3760,62039,Payment Issue,Closed
+3761,62048,Payment Issue,Closed
+3762,62054,Food Quality,Open
+3763,62115,Food Quality,Resolved
+3764,62119,Missing Item,Open
+3765,62136,Missing Item,Resolved
+3766,62175,Wrong Item,Closed
+3767,62202,Food Quality,Closed
+3768,62215,Poor Packaging,Closed
+3769,62221,Missing Item,Resolved
+3770,62249,Refund,Resolved
+3771,62263,Payment Issue,Open
+3772,62278,Food Quality,Resolved
+3773,62290,Poor Packaging,Closed
+3774,62306,Food Quality,Resolved
+3775,62315,Food Quality,Resolved
+3776,62320,Missing Item,Closed
+3777,62325,Poor Packaging,Open
+3778,62328,Late Delivery,Open
+3779,62329,Food Quality,Resolved
+3780,62333,Late Delivery,Resolved
+3781,62360,Food Quality,Open
+3782,62376,Food Quality,Resolved
+3783,62379,Food Quality,Closed
+3784,62382,Food Quality,Resolved
+3785,62396,Late Delivery,Resolved
+3786,62407,Late Delivery,Closed
+3787,62448,Food Quality,Closed
+3788,62457,Missing Item,Resolved
+3789,62473,Wrong Item,Resolved
+3790,62510,Food Quality,Open
+3791,62525,Poor Packaging,Closed
+3792,62537,Poor Packaging,Open
+3793,62546,Missing Item,Closed
+3794,62547,Wrong Item,Resolved
+3795,62576,Refund,Resolved
+3796,62593,Poor Packaging,Closed
+3797,62608,Payment Issue,Resolved
+3798,62621,Food Quality,Closed
+3799,62649,Food Quality,Resolved
+3800,62651,Food Quality,Open
+3801,62664,Missing Item,Open
+3802,62673,Missing Item,Resolved
+3803,62692,Missing Item,Resolved
+3804,62731,Payment Issue,Open
+3805,62749,Food Quality,Closed
+3806,62757,Refund,Resolved
+3807,62827,Missing Item,Open
+3808,62841,Wrong Item,Closed
+3809,62844,Late Delivery,Open
+3810,62849,Food Quality,Resolved
+3811,62851,Payment Issue,Open
+3812,62881,Food Quality,Closed
+3813,62933,Poor Packaging,Closed
+3814,62938,Wrong Item,Open
+3815,62945,Poor Packaging,Resolved
+3816,62947,Refund,Closed
+3817,62952,Poor Packaging,Resolved
+3818,62956,Refund,Open
+3819,62966,Wrong Item,Closed
+3820,62975,Missing Item,Open
+3821,62985,Missing Item,Closed
+3822,62987,Refund,Resolved
+3823,63000,Late Delivery,Open
+3824,63007,Poor Packaging,Resolved
+3825,63021,Wrong Item,Resolved
+3826,63035,Poor Packaging,Open
+3827,63062,Late Delivery,Closed
+3828,63077,Food Quality,Open
+3829,63082,Poor Packaging,Open
+3830,63093,Missing Item,Closed
+3831,63113,Missing Item,Resolved
+3832,63140,Poor Packaging,Open
+3833,63177,Food Quality,Closed
+3834,63185,Missing Item,Closed
+3835,63193,Refund,Resolved
+3836,63205,Refund,Closed
+3837,63206,Food Quality,Closed
+3838,63225,Late Delivery,Open
+3839,63248,Wrong Item,Resolved
+3840,63251,Poor Packaging,Open
+3841,63262,Wrong Item,Open
+3842,63268,Missing Item,Closed
+3843,63273,Late Delivery,Closed
+3844,63274,Missing Item,Resolved
+3845,63280,Food Quality,Open
+3846,63301,Missing Item,Closed
+3847,63306,Poor Packaging,Open
+3848,63315,Missing Item,Closed
+3849,63319,Payment Issue,Closed
+3850,63325,Poor Packaging,Open
+3851,63330,Refund,Resolved
+3852,63332,Food Quality,Resolved
+3853,63333,Payment Issue,Open
+3854,63354,Payment Issue,Open
+3855,63362,Refund,Open
+3856,63369,Missing Item,Open
+3857,63393,Wrong Item,Closed
+3858,63401,Late Delivery,Closed
+3859,63422,Poor Packaging,Open
+3860,63428,Wrong Item,Closed
+3861,63463,Refund,Closed
+3862,63465,Refund,Closed
+3863,63482,Refund,Resolved
+3864,63486,Late Delivery,Resolved
+3865,63487,Missing Item,Open
+3866,63524,Food Quality,Closed
+3867,63527,Wrong Item,Closed
+3868,63530,Late Delivery,Closed
+3869,63550,Late Delivery,Open
+3870,63561,Missing Item,Closed
+3871,63579,Late Delivery,Resolved
+3872,63583,Missing Item,Resolved
+3873,63591,Refund,Closed
+3874,63607,Late Delivery,Resolved
+3875,63660,Payment Issue,Open
+3876,63666,Refund,Closed
+3877,63684,Poor Packaging,Open
+3878,63690,Refund,Open
+3879,63723,Payment Issue,Open
+3880,63767,Wrong Item,Resolved
+3881,63778,Refund,Resolved
+3882,63779,Wrong Item,Open
+3883,63782,Late Delivery,Closed
+3884,63845,Late Delivery,Open
+3885,63876,Late Delivery,Closed
+3886,63889,Poor Packaging,Closed
+3887,63907,Late Delivery,Open
+3888,63917,Missing Item,Resolved
+3889,63918,Missing Item,Resolved
+3890,63922,Missing Item,Resolved
+3891,63949,Wrong Item,Closed
+3892,63957,Missing Item,Closed
+3893,63981,Late Delivery,Resolved
+3894,64000,Late Delivery,Open
+3895,64029,Payment Issue,Closed
+3896,64030,Payment Issue,Resolved
+3897,64035,Late Delivery,Resolved
+3898,64065,Missing Item,Closed
+3899,64074,Food Quality,Closed
+3900,64122,Payment Issue,Closed
+3901,64161,Refund,Closed
+3902,64163,Payment Issue,Open
+3903,64192,Wrong Item,Open
+3904,64208,Late Delivery,Resolved
+3905,64229,Refund,Closed
+3906,64259,Wrong Item,Resolved
+3907,64337,Refund,Open
+3908,64347,Missing Item,Open
+3909,64351,Poor Packaging,Resolved
+3910,64359,Wrong Item,Resolved
+3911,64367,Wrong Item,Closed
+3912,64371,Food Quality,Closed
+3913,64377,Poor Packaging,Closed
+3914,64426,Food Quality,Open
+3915,64454,Late Delivery,Resolved
+3916,64457,Poor Packaging,Open
+3917,64459,Late Delivery,Resolved
+3918,64478,Payment Issue,Closed
+3919,64500,Refund,Resolved
+3920,64510,Late Delivery,Open
+3921,64511,Refund,Closed
+3922,64559,Late Delivery,Resolved
+3923,64570,Late Delivery,Open
+3924,64600,Payment Issue,Closed
+3925,64627,Food Quality,Resolved
+3926,64642,Poor Packaging,Open
+3927,64645,Missing Item,Open
+3928,64679,Refund,Closed
+3929,64697,Payment Issue,Resolved
+3930,64712,Food Quality,Open
+3931,64731,Wrong Item,Closed
+3932,64790,Late Delivery,Closed
+3933,64795,Food Quality,Closed
+3934,64844,Food Quality,Resolved
+3935,64859,Food Quality,Open
+3936,64863,Food Quality,Open
+3937,64876,Payment Issue,Open
+3938,64879,Poor Packaging,Closed
+3939,64890,Payment Issue,Resolved
+3940,64898,Food Quality,Closed
+3941,64916,Food Quality,Closed
+3942,64917,Wrong Item,Resolved
+3943,64956,Poor Packaging,Open
+3944,64958,Payment Issue,Closed
+3945,64964,Payment Issue,Open
+3946,64976,Missing Item,Closed
+3947,64987,Food Quality,Closed
+3948,65038,Late Delivery,Closed
+3949,65049,Refund,Resolved
+3950,65053,Late Delivery,Resolved
+3951,65055,Late Delivery,Resolved
+3952,65064,Food Quality,Resolved
+3953,65070,Payment Issue,Open
+3954,65077,Payment Issue,Resolved
+3955,65085,Late Delivery,Open
+3956,65088,Wrong Item,Closed
+3957,65096,Poor Packaging,Closed
+3958,65111,Wrong Item,Closed
+3959,65139,Late Delivery,Open
+3960,65165,Missing Item,Closed
+3961,65167,Refund,Closed
+3962,65176,Missing Item,Closed
+3963,65214,Late Delivery,Closed
+3964,65222,Food Quality,Closed
+3965,65223,Food Quality,Closed
+3966,65225,Food Quality,Resolved
+3967,65228,Late Delivery,Resolved
+3968,65256,Wrong Item,Closed
+3969,65267,Wrong Item,Closed
+3970,65270,Food Quality,Open
+3971,65279,Wrong Item,Resolved
+3972,65294,Food Quality,Closed
+3973,65298,Late Delivery,Open
+3974,65299,Wrong Item,Resolved
+3975,65315,Poor Packaging,Open
+3976,65322,Food Quality,Open
+3977,65345,Late Delivery,Open
+3978,65350,Missing Item,Open
+3979,65352,Food Quality,Open
+3980,65357,Wrong Item,Resolved
+3981,65358,Food Quality,Open
+3982,65391,Missing Item,Resolved
+3983,65397,Late Delivery,Open
+3984,65399,Missing Item,Resolved
+3985,65413,Missing Item,Closed
+3986,65429,Poor Packaging,Resolved
+3987,65456,Wrong Item,Open
+3988,65458,Refund,Open
+3989,65509,Late Delivery,Open
+3990,65511,Missing Item,Resolved
+3991,65513,Food Quality,Closed
+3992,65522,Refund,Resolved
+3993,65524,Wrong Item,Closed
+3994,65557,Wrong Item,Closed
+3995,65564,Late Delivery,Open
+3996,65567,Missing Item,Open
+3997,65573,Poor Packaging,Resolved
+3998,65578,Poor Packaging,Open
+3999,65626,Refund,Open
+4000,65638,Refund,Closed
+4001,65656,Late Delivery,Closed
+4002,65660,Food Quality,Open
+4003,65678,Wrong Item,Resolved
+4004,65704,Wrong Item,Closed
+4005,65705,Payment Issue,Open
+4006,65725,Poor Packaging,Resolved
+4007,65726,Food Quality,Closed
+4008,65756,Poor Packaging,Open
+4009,65760,Payment Issue,Closed
+4010,65775,Poor Packaging,Resolved
+4011,65793,Late Delivery,Open
+4012,65804,Missing Item,Closed
+4013,65815,Refund,Closed
+4014,65832,Poor Packaging,Resolved
+4015,65846,Payment Issue,Resolved
+4016,65877,Payment Issue,Resolved
+4017,65885,Food Quality,Open
+4018,65887,Refund,Closed
+4019,65925,Refund,Open
+4020,65934,Refund,Closed
+4021,65936,Food Quality,Resolved
+4022,65996,Food Quality,Resolved
+4023,66004,Payment Issue,Open
+4024,66063,Food Quality,Closed
+4025,66071,Poor Packaging,Closed
+4026,66072,Missing Item,Resolved
+4027,66073,Late Delivery,Open
+4028,66078,Food Quality,Open
+4029,66102,Payment Issue,Open
+4030,66106,Payment Issue,Resolved
+4031,66121,Food Quality,Closed
+4032,66135,Missing Item,Closed
+4033,66148,Missing Item,Closed
+4034,66183,Late Delivery,Resolved
+4035,66184,Missing Item,Closed
+4036,66185,Refund,Resolved
+4037,66186,Late Delivery,Closed
+4038,66195,Late Delivery,Resolved
+4039,66199,Payment Issue,Open
+4040,66224,Poor Packaging,Resolved
+4041,66258,Wrong Item,Closed
+4042,66262,Refund,Closed
+4043,66269,Late Delivery,Closed
+4044,66270,Poor Packaging,Resolved
+4045,66322,Late Delivery,Resolved
+4046,66334,Wrong Item,Open
+4047,66354,Food Quality,Open
+4048,66370,Poor Packaging,Resolved
+4049,66379,Poor Packaging,Closed
+4050,66388,Wrong Item,Open
+4051,66402,Missing Item,Open
+4052,66414,Late Delivery,Resolved
+4053,66465,Payment Issue,Resolved
+4054,66467,Missing Item,Closed
+4055,66470,Payment Issue,Resolved
+4056,66476,Payment Issue,Open
+4057,66483,Poor Packaging,Resolved
+4058,66490,Refund,Open
+4059,66506,Payment Issue,Closed
+4060,66514,Poor Packaging,Closed
+4061,66535,Wrong Item,Resolved
+4062,66537,Poor Packaging,Closed
+4063,66557,Food Quality,Resolved
+4064,66561,Missing Item,Resolved
+4065,66598,Poor Packaging,Resolved
+4066,66599,Late Delivery,Open
+4067,66605,Late Delivery,Open
+4068,66628,Missing Item,Closed
+4069,66633,Late Delivery,Closed
+4070,66635,Refund,Closed
+4071,66642,Wrong Item,Resolved
+4072,66649,Poor Packaging,Open
+4073,66651,Payment Issue,Resolved
+4074,66698,Food Quality,Open
+4075,66706,Wrong Item,Closed
+4076,66739,Missing Item,Open
+4077,66763,Late Delivery,Closed
+4078,66771,Poor Packaging,Resolved
+4079,66773,Late Delivery,Closed
+4080,66782,Missing Item,Open
+4081,66820,Poor Packaging,Resolved
+4082,66829,Food Quality,Open
+4083,66830,Refund,Closed
+4084,66860,Wrong Item,Resolved
+4085,66871,Poor Packaging,Open
+4086,66895,Food Quality,Closed
+4087,66924,Poor Packaging,Open
+4088,66935,Payment Issue,Closed
+4089,66945,Food Quality,Resolved
+4090,66948,Refund,Resolved
+4091,66955,Poor Packaging,Closed
+4092,66957,Late Delivery,Resolved
+4093,66960,Missing Item,Closed
+4094,66989,Late Delivery,Closed
+4095,67006,Wrong Item,Closed
+4096,67007,Payment Issue,Resolved
+4097,67009,Missing Item,Open
+4098,67014,Missing Item,Closed
+4099,67015,Late Delivery,Closed
+4100,67058,Food Quality,Open
+4101,67076,Food Quality,Resolved
+4102,67104,Poor Packaging,Resolved
+4103,67108,Missing Item,Open
+4104,67115,Missing Item,Closed
+4105,67122,Wrong Item,Open
+4106,67126,Poor Packaging,Open
+4107,67138,Poor Packaging,Open
+4108,67143,Missing Item,Open
+4109,67148,Payment Issue,Open
+4110,67149,Late Delivery,Closed
+4111,67153,Refund,Resolved
+4112,67159,Missing Item,Open
+4113,67169,Poor Packaging,Open
+4114,67170,Food Quality,Open
+4115,67188,Wrong Item,Closed
+4116,67191,Missing Item,Resolved
+4117,67195,Missing Item,Closed
+4118,67206,Food Quality,Closed
+4119,67239,Wrong Item,Closed
+4120,67257,Missing Item,Open
+4121,67259,Wrong Item,Resolved
+4122,67282,Late Delivery,Open
+4123,67284,Poor Packaging,Open
+4124,67289,Missing Item,Resolved
+4125,67343,Poor Packaging,Open
+4126,67344,Food Quality,Closed
+4127,67352,Payment Issue,Closed
+4128,67386,Wrong Item,Closed
+4129,67422,Food Quality,Closed
+4130,67429,Missing Item,Closed
+4131,67437,Missing Item,Closed
+4132,67471,Wrong Item,Resolved
+4133,67498,Refund,Closed
+4134,67514,Late Delivery,Open
+4135,67527,Poor Packaging,Closed
+4136,67533,Missing Item,Open
+4137,67534,Food Quality,Open
+4138,67582,Payment Issue,Resolved
+4139,67592,Late Delivery,Open
+4140,67593,Refund,Resolved
+4141,67597,Missing Item,Open
+4142,67599,Missing Item,Resolved
+4143,67631,Missing Item,Resolved
+4144,67634,Poor Packaging,Open
+4145,67644,Poor Packaging,Closed
+4146,67653,Wrong Item,Closed
+4147,67668,Wrong Item,Closed
+4148,67677,Missing Item,Closed
+4149,67705,Late Delivery,Resolved
+4150,67735,Refund,Closed
+4151,67762,Missing Item,Open
+4152,67774,Wrong Item,Open
+4153,67776,Food Quality,Closed
+4154,67786,Missing Item,Resolved
+4155,67818,Food Quality,Open
+4156,67828,Refund,Open
+4157,67841,Late Delivery,Resolved
+4158,67850,Poor Packaging,Open
+4159,67869,Poor Packaging,Resolved
+4160,67870,Poor Packaging,Open
+4161,67872,Payment Issue,Open
+4162,67885,Food Quality,Open
+4163,67897,Missing Item,Closed
+4164,67914,Wrong Item,Open
+4165,67959,Payment Issue,Resolved
+4166,67973,Food Quality,Resolved
+4167,67987,Late Delivery,Resolved
+4168,67990,Payment Issue,Closed
+4169,68031,Wrong Item,Resolved
+4170,68036,Refund,Resolved
+4171,68054,Missing Item,Resolved
+4172,68070,Wrong Item,Resolved
+4173,68071,Wrong Item,Resolved
+4174,68080,Refund,Resolved
+4175,68095,Wrong Item,Open
+4176,68127,Wrong Item,Resolved
+4177,68146,Payment Issue,Closed
+4178,68147,Poor Packaging,Resolved
+4179,68151,Poor Packaging,Open
+4180,68169,Missing Item,Open
+4181,68172,Food Quality,Open
+4182,68213,Late Delivery,Closed
+4183,68221,Wrong Item,Closed
+4184,68223,Wrong Item,Resolved
+4185,68226,Missing Item,Closed
+4186,68245,Refund,Closed
+4187,68250,Wrong Item,Open
+4188,68258,Refund,Open
+4189,68286,Missing Item,Resolved
+4190,68314,Food Quality,Open
+4191,68346,Wrong Item,Resolved
+4192,68369,Wrong Item,Open
+4193,68371,Late Delivery,Open
+4194,68377,Food Quality,Closed
+4195,68383,Poor Packaging,Closed
+4196,68388,Poor Packaging,Resolved
+4197,68392,Refund,Closed
+4198,68424,Missing Item,Closed
+4199,68455,Wrong Item,Resolved
+4200,68470,Late Delivery,Closed
+4201,68481,Missing Item,Resolved
+4202,68506,Wrong Item,Resolved
+4203,68526,Payment Issue,Open
+4204,68540,Late Delivery,Resolved
+4205,68583,Late Delivery,Closed
+4206,68613,Late Delivery,Resolved
+4207,68623,Late Delivery,Closed
+4208,68637,Refund,Resolved
+4209,68675,Food Quality,Resolved
+4210,68681,Food Quality,Closed
+4211,68696,Payment Issue,Resolved
+4212,68697,Missing Item,Open
+4213,68706,Poor Packaging,Closed
+4214,68707,Poor Packaging,Open
+4215,68709,Late Delivery,Open
+4216,68716,Food Quality,Resolved
+4217,68730,Late Delivery,Open
+4218,68782,Missing Item,Resolved
+4219,68798,Refund,Resolved
+4220,68832,Wrong Item,Open
+4221,68865,Food Quality,Resolved
+4222,68869,Late Delivery,Open
+4223,68871,Wrong Item,Open
+4224,68895,Food Quality,Resolved
+4225,68906,Food Quality,Closed
+4226,68908,Late Delivery,Closed
+4227,68954,Wrong Item,Open
+4228,68961,Missing Item,Open
+4229,68984,Payment Issue,Open
+4230,68990,Poor Packaging,Resolved
+4231,68998,Missing Item,Closed
+4232,69040,Missing Item,Resolved
+4233,69042,Poor Packaging,Open
+4234,69083,Late Delivery,Open
+4235,69087,Missing Item,Closed
+4236,69119,Wrong Item,Open
+4237,69126,Late Delivery,Open
+4238,69176,Missing Item,Resolved
+4239,69180,Refund,Resolved
+4240,69200,Food Quality,Open
+4241,69238,Wrong Item,Open
+4242,69250,Food Quality,Resolved
+4243,69268,Food Quality,Open
+4244,69302,Payment Issue,Open
+4245,69321,Late Delivery,Resolved
+4246,69360,Missing Item,Closed
+4247,69376,Late Delivery,Open
+4248,69383,Refund,Resolved
+4249,69406,Food Quality,Open
+4250,69410,Late Delivery,Resolved
+4251,69418,Food Quality,Closed
+4252,69433,Poor Packaging,Resolved
+4253,69439,Late Delivery,Resolved
+4254,69498,Refund,Closed
+4255,69513,Refund,Closed
+4256,69515,Payment Issue,Closed
+4257,69526,Food Quality,Closed
+4258,69528,Refund,Resolved
+4259,69546,Food Quality,Resolved
+4260,69564,Wrong Item,Resolved
+4261,69570,Wrong Item,Open
+4262,69585,Late Delivery,Closed
+4263,69596,Poor Packaging,Closed
+4264,69640,Wrong Item,Open
+4265,69687,Food Quality,Open
+4266,69704,Late Delivery,Closed
+4267,69717,Food Quality,Open
+4268,69720,Payment Issue,Resolved
+4269,69729,Poor Packaging,Resolved
+4270,69731,Late Delivery,Open
+4271,69738,Payment Issue,Open
+4272,69740,Wrong Item,Closed
+4273,69757,Poor Packaging,Open
+4274,69758,Wrong Item,Open
+4275,69766,Refund,Closed
+4276,69767,Payment Issue,Resolved
+4277,69791,Late Delivery,Open
+4278,69794,Refund,Open
+4279,69833,Payment Issue,Open
+4280,69844,Late Delivery,Closed
+4281,69856,Refund,Closed
+4282,69874,Wrong Item,Resolved
+4283,69878,Poor Packaging,Closed
+4284,69880,Poor Packaging,Closed
+4285,69886,Payment Issue,Open
+4286,69896,Food Quality,Resolved
+4287,69929,Missing Item,Resolved
+4288,70053,Poor Packaging,Resolved
+4289,70094,Wrong Item,Open
+4290,70105,Payment Issue,Resolved
+4291,70126,Refund,Resolved
+4292,70201,Poor Packaging,Closed
+4293,70217,Poor Packaging,Closed
+4294,70244,Refund,Closed
+4295,70246,Refund,Closed
+4296,70272,Food Quality,Open
+4297,70284,Late Delivery,Resolved
+4298,70290,Payment Issue,Closed
+4299,70298,Missing Item,Resolved
+4300,70315,Poor Packaging,Resolved
+4301,70319,Poor Packaging,Open
+4302,70324,Food Quality,Resolved
+4303,70340,Poor Packaging,Closed
+4304,70347,Refund,Resolved
+4305,70356,Poor Packaging,Closed
+4306,70360,Poor Packaging,Open
+4307,70369,Payment Issue,Resolved
+4308,70376,Poor Packaging,Open
+4309,70389,Missing Item,Open
+4310,70398,Wrong Item,Closed
+4311,70400,Payment Issue,Closed
+4312,70436,Poor Packaging,Resolved
+4313,70501,Poor Packaging,Open
+4314,70508,Late Delivery,Closed
+4315,70530,Payment Issue,Open
+4316,70537,Wrong Item,Closed
+4317,70563,Missing Item,Open
+4318,70564,Late Delivery,Closed
+4319,70583,Refund,Closed
+4320,70584,Refund,Closed
+4321,70596,Missing Item,Open
+4322,70601,Refund,Resolved
+4323,70610,Late Delivery,Open
+4324,70621,Missing Item,Resolved
+4325,70708,Payment Issue,Resolved
+4326,70711,Wrong Item,Open
+4327,70716,Late Delivery,Closed
+4328,70734,Missing Item,Open
+4329,70754,Late Delivery,Resolved
+4330,70768,Wrong Item,Resolved
+4331,70778,Wrong Item,Open
+4332,70824,Poor Packaging,Open
+4333,70830,Refund,Open
+4334,70833,Food Quality,Open
+4335,70847,Payment Issue,Resolved
+4336,70889,Food Quality,Open
+4337,70923,Missing Item,Closed
+4338,70974,Late Delivery,Closed
+4339,70978,Late Delivery,Resolved
+4340,71016,Wrong Item,Closed
+4341,71024,Poor Packaging,Resolved
+4342,71092,Missing Item,Closed
+4343,71094,Late Delivery,Closed
+4344,71113,Refund,Closed
+4345,71148,Poor Packaging,Closed
+4346,71182,Wrong Item,Resolved
+4347,71192,Wrong Item,Closed
+4348,71203,Poor Packaging,Open
+4349,71204,Wrong Item,Closed
+4350,71237,Missing Item,Resolved
+4351,71251,Payment Issue,Resolved
+4352,71269,Late Delivery,Open
+4353,71331,Payment Issue,Resolved
+4354,71346,Wrong Item,Resolved
+4355,71380,Late Delivery,Closed
+4356,71391,Late Delivery,Open
+4357,71408,Poor Packaging,Closed
+4358,71418,Wrong Item,Closed
+4359,71424,Payment Issue,Resolved
+4360,71442,Missing Item,Open
+4361,71455,Missing Item,Closed
+4362,71459,Payment Issue,Resolved
+4363,71467,Payment Issue,Closed
+4364,71476,Poor Packaging,Open
+4365,71514,Poor Packaging,Resolved
+4366,71542,Refund,Closed
+4367,71554,Poor Packaging,Resolved
+4368,71565,Poor Packaging,Open
+4369,71576,Missing Item,Open
+4370,71599,Wrong Item,Resolved
+4371,71603,Late Delivery,Open
+4372,71615,Late Delivery,Open
+4373,71627,Food Quality,Resolved
+4374,71643,Missing Item,Resolved
+4375,71654,Late Delivery,Closed
+4376,71699,Wrong Item,Open
+4377,71722,Poor Packaging,Open
+4378,71732,Food Quality,Resolved
+4379,71744,Late Delivery,Open
+4380,71760,Food Quality,Resolved
+4381,71790,Food Quality,Open
+4382,71796,Payment Issue,Closed
+4383,71806,Payment Issue,Closed
+4384,71816,Wrong Item,Resolved
+4385,71858,Food Quality,Open
+4386,71883,Food Quality,Resolved
+4387,71897,Missing Item,Closed
+4388,71917,Wrong Item,Resolved
+4389,71920,Payment Issue,Resolved
+4390,71925,Late Delivery,Open
+4391,71942,Payment Issue,Open
+4392,71954,Food Quality,Closed
+4393,71965,Missing Item,Closed
+4394,71978,Wrong Item,Resolved
+4395,71981,Missing Item,Closed
+4396,71982,Payment Issue,Closed
+4397,71984,Missing Item,Resolved
+4398,72008,Wrong Item,Closed
+4399,72018,Payment Issue,Open
+4400,72020,Late Delivery,Resolved
+4401,72021,Refund,Open
+4402,72022,Wrong Item,Resolved
+4403,72087,Wrong Item,Resolved
+4404,72108,Missing Item,Closed
+4405,72109,Late Delivery,Resolved
+4406,72124,Food Quality,Resolved
+4407,72158,Poor Packaging,Open
+4408,72182,Wrong Item,Open
+4409,72193,Poor Packaging,Closed
+4410,72217,Food Quality,Resolved
+4411,72218,Food Quality,Open
+4412,72231,Refund,Resolved
+4413,72236,Food Quality,Closed
+4414,72274,Late Delivery,Resolved
+4415,72282,Missing Item,Open
+4416,72289,Missing Item,Open
+4417,72292,Refund,Resolved
+4418,72299,Late Delivery,Resolved
+4419,72315,Missing Item,Closed
+4420,72317,Refund,Open
+4421,72337,Payment Issue,Closed
+4422,72349,Missing Item,Open
+4423,72351,Poor Packaging,Closed
+4424,72396,Late Delivery,Closed
+4425,72420,Food Quality,Closed
+4426,72430,Late Delivery,Open
+4427,72470,Late Delivery,Resolved
+4428,72485,Payment Issue,Closed
+4429,72507,Late Delivery,Closed
+4430,72521,Poor Packaging,Resolved
+4431,72535,Food Quality,Resolved
+4432,72608,Missing Item,Open
+4433,72626,Missing Item,Open
+4434,72645,Food Quality,Resolved
+4435,72679,Food Quality,Resolved
+4436,72690,Refund,Open
+4437,72696,Food Quality,Closed
+4438,72728,Late Delivery,Open
+4439,72762,Payment Issue,Closed
+4440,72792,Food Quality,Open
+4441,72823,Food Quality,Closed
+4442,72848,Food Quality,Resolved
+4443,72873,Late Delivery,Open
+4444,72882,Wrong Item,Open
+4445,72884,Poor Packaging,Resolved
+4446,72921,Late Delivery,Open
+4447,72922,Food Quality,Closed
+4448,72941,Wrong Item,Resolved
+4449,72950,Food Quality,Open
+4450,72978,Payment Issue,Closed
+4451,72983,Food Quality,Closed
+4452,73000,Wrong Item,Resolved
+4453,73010,Wrong Item,Resolved
+4454,73052,Food Quality,Resolved
+4455,73065,Payment Issue,Closed
+4456,73073,Payment Issue,Closed
+4457,73090,Poor Packaging,Closed
+4458,73096,Payment Issue,Closed
+4459,73125,Refund,Closed
+4460,73140,Food Quality,Closed
+4461,73157,Food Quality,Resolved
+4462,73171,Refund,Open
+4463,73189,Refund,Resolved
+4464,73209,Food Quality,Open
+4465,73222,Missing Item,Resolved
+4466,73262,Missing Item,Open
+4467,73284,Missing Item,Resolved
+4468,73290,Late Delivery,Open
+4469,73328,Poor Packaging,Open
+4470,73329,Poor Packaging,Open
+4471,73356,Poor Packaging,Closed
+4472,73441,Poor Packaging,Open
+4473,73451,Payment Issue,Closed
+4474,73452,Missing Item,Closed
+4475,73454,Wrong Item,Resolved
+4476,73465,Payment Issue,Closed
+4477,73493,Refund,Closed
+4478,73494,Refund,Closed
+4479,73540,Payment Issue,Resolved
+4480,73554,Late Delivery,Resolved
+4481,73588,Poor Packaging,Resolved
+4482,73595,Food Quality,Closed
+4483,73598,Poor Packaging,Open
+4484,73605,Wrong Item,Resolved
+4485,73606,Missing Item,Open
+4486,73615,Food Quality,Closed
+4487,73628,Payment Issue,Closed
+4488,73643,Refund,Closed
+4489,73658,Food Quality,Resolved
+4490,73667,Poor Packaging,Resolved
+4491,73689,Payment Issue,Resolved
+4492,73702,Payment Issue,Resolved
+4493,73728,Payment Issue,Resolved
+4494,73734,Food Quality,Open
+4495,73766,Wrong Item,Resolved
+4496,73768,Refund,Resolved
+4497,73808,Wrong Item,Closed
+4498,73821,Food Quality,Resolved
+4499,73848,Poor Packaging,Open
+4500,73861,Missing Item,Open
+4501,73879,Food Quality,Closed
+4502,73894,Refund,Resolved
+4503,73906,Late Delivery,Resolved
+4504,73918,Late Delivery,Resolved
+4505,73934,Food Quality,Open
+4506,73952,Food Quality,Open
+4507,74008,Refund,Open
+4508,74041,Late Delivery,Closed
+4509,74050,Poor Packaging,Open
+4510,74054,Refund,Resolved
+4511,74059,Late Delivery,Resolved
+4512,74098,Food Quality,Open
+4513,74127,Refund,Resolved
+4514,74149,Wrong Item,Resolved
+4515,74183,Late Delivery,Resolved
+4516,74184,Food Quality,Resolved
+4517,74192,Food Quality,Resolved
+4518,74243,Late Delivery,Closed
+4519,74248,Wrong Item,Resolved
+4520,74255,Poor Packaging,Open
+4521,74314,Missing Item,Open
+4522,74315,Missing Item,Resolved
+4523,74350,Food Quality,Open
+4524,74363,Poor Packaging,Closed
+4525,74378,Late Delivery,Resolved
+4526,74394,Poor Packaging,Open
+4527,74455,Payment Issue,Open
+4528,74464,Poor Packaging,Open
+4529,74480,Poor Packaging,Open
+4530,74488,Payment Issue,Resolved
+4531,74527,Late Delivery,Open
+4532,74539,Late Delivery,Closed
+4533,74597,Payment Issue,Closed
+4534,74601,Food Quality,Open
+4535,74602,Wrong Item,Resolved
+4536,74619,Late Delivery,Open
+4537,74644,Refund,Closed
+4538,74646,Payment Issue,Resolved
+4539,74708,Late Delivery,Resolved
+4540,74739,Wrong Item,Open
+4541,74755,Food Quality,Open
+4542,74761,Missing Item,Closed
+4543,74765,Poor Packaging,Open
+4544,74780,Missing Item,Closed
+4545,74787,Wrong Item,Open
+4546,74793,Poor Packaging,Open
+4547,74816,Missing Item,Closed
+4548,74858,Missing Item,Open
+4549,74864,Late Delivery,Resolved
+4550,74886,Payment Issue,Resolved
+4551,74903,Refund,Open
+4552,74908,Late Delivery,Closed
+4553,74919,Missing Item,Closed
+4554,74929,Wrong Item,Open
+4555,74935,Payment Issue,Closed
+4556,74986,Late Delivery,Open
+4557,74987,Wrong Item,Closed
+4558,75001,Missing Item,Open
+4559,75017,Late Delivery,Resolved
+4560,75053,Late Delivery,Open
+4561,75086,Late Delivery,Closed
+4562,75094,Refund,Open
+4563,75100,Food Quality,Resolved
+4564,75102,Payment Issue,Open
+4565,75109,Poor Packaging,Closed
+4566,75123,Payment Issue,Open
+4567,75161,Missing Item,Resolved
+4568,75186,Late Delivery,Resolved
+4569,75196,Poor Packaging,Closed
+4570,75208,Missing Item,Resolved
+4571,75212,Missing Item,Open
+4572,75219,Late Delivery,Closed
+4573,75234,Refund,Closed
+4574,75243,Missing Item,Open
+4575,75266,Refund,Resolved
+4576,75273,Refund,Closed
+4577,75281,Payment Issue,Resolved
+4578,75307,Refund,Resolved
+4579,75309,Food Quality,Resolved
+4580,75321,Late Delivery,Closed
+4581,75386,Payment Issue,Open
+4582,75394,Wrong Item,Open
+4583,75399,Wrong Item,Closed
+4584,75471,Food Quality,Closed
+4585,75472,Payment Issue,Closed
+4586,75525,Food Quality,Closed
+4587,75553,Payment Issue,Closed
+4588,75614,Wrong Item,Resolved
+4589,75627,Food Quality,Open
+4590,75646,Refund,Open
+4591,75676,Missing Item,Closed
+4592,75689,Payment Issue,Resolved
+4593,75710,Late Delivery,Resolved
+4594,75737,Late Delivery,Closed
+4595,75746,Missing Item,Closed
+4596,75771,Food Quality,Open
+4597,75804,Payment Issue,Open
+4598,75814,Wrong Item,Closed
+4599,75836,Missing Item,Resolved
+4600,75875,Food Quality,Open
+4601,75922,Food Quality,Resolved
+4602,75940,Food Quality,Open
+4603,75953,Late Delivery,Resolved
+4604,75956,Late Delivery,Resolved
+4605,75982,Wrong Item,Resolved
+4606,75990,Food Quality,Resolved
+4607,75999,Poor Packaging,Resolved
+4608,76010,Missing Item,Closed
+4609,76027,Wrong Item,Resolved
+4610,76046,Wrong Item,Resolved
+4611,76055,Wrong Item,Resolved
+4612,76057,Food Quality,Resolved
+4613,76059,Wrong Item,Closed
+4614,76088,Late Delivery,Closed
+4615,76150,Wrong Item,Closed
+4616,76154,Poor Packaging,Resolved
+4617,76185,Refund,Open
+4618,76194,Refund,Open
+4619,76203,Food Quality,Closed
+4620,76223,Wrong Item,Closed
+4621,76230,Food Quality,Closed
+4622,76232,Wrong Item,Closed
+4623,76242,Payment Issue,Resolved
+4624,76265,Poor Packaging,Open
+4625,76297,Late Delivery,Closed
+4626,76314,Food Quality,Open
+4627,76316,Missing Item,Open
+4628,76345,Late Delivery,Open
+4629,76347,Late Delivery,Resolved
+4630,76360,Poor Packaging,Open
+4631,76376,Food Quality,Open
+4632,76384,Food Quality,Closed
+4633,76395,Payment Issue,Resolved
+4634,76403,Wrong Item,Open
+4635,76415,Food Quality,Resolved
+4636,76421,Missing Item,Resolved
+4637,76437,Late Delivery,Resolved
+4638,76438,Wrong Item,Resolved
+4639,76454,Wrong Item,Open
+4640,76481,Poor Packaging,Closed
+4641,76509,Refund,Open
+4642,76512,Poor Packaging,Closed
+4643,76542,Payment Issue,Resolved
+4644,76553,Missing Item,Resolved
+4645,76583,Food Quality,Closed
+4646,76673,Late Delivery,Closed
+4647,76689,Late Delivery,Closed
+4648,76701,Payment Issue,Open
+4649,76716,Payment Issue,Closed
+4650,76751,Food Quality,Closed
+4651,76754,Refund,Closed
+4652,76771,Wrong Item,Open
+4653,76781,Wrong Item,Closed
+4654,76782,Refund,Resolved
+4655,76804,Refund,Resolved
+4656,76808,Late Delivery,Resolved
+4657,76840,Payment Issue,Open
+4658,76841,Wrong Item,Resolved
+4659,76866,Missing Item,Closed
+4660,76882,Late Delivery,Resolved
+4661,76893,Late Delivery,Open
+4662,76904,Wrong Item,Open
+4663,76920,Late Delivery,Closed
+4664,76923,Refund,Closed
+4665,76959,Wrong Item,Resolved
+4666,76978,Missing Item,Closed
+4667,76980,Wrong Item,Open
+4668,76992,Poor Packaging,Resolved
+4669,76996,Missing Item,Closed
+4670,77000,Wrong Item,Resolved
+4671,77006,Late Delivery,Open
+4672,77024,Late Delivery,Closed
+4673,77106,Wrong Item,Resolved
+4674,77130,Payment Issue,Closed
+4675,77133,Payment Issue,Closed
+4676,77138,Wrong Item,Resolved
+4677,77141,Wrong Item,Open
+4678,77205,Wrong Item,Closed
+4679,77214,Payment Issue,Closed
+4680,77225,Refund,Resolved
+4681,77252,Payment Issue,Open
+4682,77280,Missing Item,Closed
+4683,77292,Food Quality,Closed
+4684,77303,Missing Item,Resolved
+4685,77320,Refund,Resolved
+4686,77332,Refund,Resolved
+4687,77334,Wrong Item,Closed
+4688,77368,Wrong Item,Closed
+4689,77375,Food Quality,Open
+4690,77398,Payment Issue,Closed
+4691,77402,Missing Item,Resolved
+4692,77418,Refund,Closed
+4693,77425,Late Delivery,Closed
+4694,77432,Payment Issue,Resolved
+4695,77503,Poor Packaging,Resolved
+4696,77568,Missing Item,Closed
+4697,77574,Missing Item,Resolved
+4698,77580,Wrong Item,Resolved
+4699,77626,Poor Packaging,Resolved
+4700,77660,Refund,Closed
+4701,77662,Missing Item,Resolved
+4702,77710,Late Delivery,Open
+4703,77719,Missing Item,Resolved
+4704,77723,Food Quality,Resolved
+4705,77749,Late Delivery,Resolved
+4706,77769,Wrong Item,Resolved
+4707,77818,Missing Item,Closed
+4708,77821,Late Delivery,Resolved
+4709,77857,Payment Issue,Resolved
+4710,77862,Refund,Closed
+4711,77879,Wrong Item,Resolved
+4712,77890,Payment Issue,Open
+4713,77914,Poor Packaging,Open
+4714,77921,Food Quality,Closed
+4715,77938,Refund,Open
+4716,77991,Poor Packaging,Open
+4717,77998,Late Delivery,Resolved
+4718,78018,Refund,Resolved
+4719,78023,Food Quality,Closed
+4720,78044,Late Delivery,Resolved
+4721,78046,Food Quality,Closed
+4722,78047,Payment Issue,Closed
+4723,78055,Payment Issue,Open
+4724,78067,Missing Item,Open
+4725,78069,Late Delivery,Closed
+4726,78073,Refund,Closed
+4727,78099,Wrong Item,Closed
+4728,78117,Late Delivery,Resolved
+4729,78146,Wrong Item,Resolved
+4730,78160,Late Delivery,Resolved
+4731,78173,Refund,Closed
+4732,78175,Payment Issue,Open
+4733,78193,Poor Packaging,Open
+4734,78217,Missing Item,Resolved
+4735,78219,Missing Item,Closed
+4736,78246,Late Delivery,Resolved
+4737,78270,Food Quality,Resolved
+4738,78282,Late Delivery,Open
+4739,78283,Refund,Resolved
+4740,78300,Payment Issue,Resolved
+4741,78311,Poor Packaging,Open
+4742,78333,Poor Packaging,Resolved
+4743,78342,Refund,Closed
+4744,78359,Wrong Item,Closed
+4745,78361,Food Quality,Open
+4746,78380,Wrong Item,Closed
+4747,78415,Wrong Item,Closed
+4748,78429,Food Quality,Resolved
+4749,78437,Wrong Item,Closed
+4750,78442,Missing Item,Resolved
+4751,78450,Late Delivery,Open
+4752,78454,Refund,Resolved
+4753,78523,Poor Packaging,Resolved
+4754,78527,Payment Issue,Open
+4755,78533,Payment Issue,Closed
+4756,78542,Payment Issue,Open
+4757,78553,Late Delivery,Closed
+4758,78559,Wrong Item,Resolved
+4759,78599,Refund,Resolved
+4760,78610,Payment Issue,Closed
+4761,78616,Payment Issue,Open
+4762,78639,Missing Item,Open
+4763,78644,Late Delivery,Resolved
+4764,78677,Refund,Open
+4765,78692,Poor Packaging,Closed
+4766,78696,Food Quality,Resolved
+4767,78709,Refund,Closed
+4768,78726,Poor Packaging,Resolved
+4769,78740,Payment Issue,Open
+4770,78779,Food Quality,Open
+4771,78802,Late Delivery,Closed
+4772,78836,Wrong Item,Open
+4773,78840,Refund,Closed
+4774,78865,Wrong Item,Resolved
+4775,78884,Late Delivery,Open
+4776,78895,Wrong Item,Open
+4777,78897,Missing Item,Closed
+4778,78902,Food Quality,Resolved
+4779,78910,Payment Issue,Open
+4780,78933,Poor Packaging,Open
+4781,78935,Food Quality,Open
+4782,78963,Refund,Open
+4783,78976,Wrong Item,Open
+4784,78984,Late Delivery,Closed
+4785,79002,Refund,Resolved
+4786,79005,Poor Packaging,Closed
+4787,79009,Refund,Closed
+4788,79066,Payment Issue,Resolved
+4789,79129,Payment Issue,Open
+4790,79143,Missing Item,Closed
+4791,79145,Payment Issue,Resolved
+4792,79146,Missing Item,Resolved
+4793,79148,Food Quality,Resolved
+4794,79149,Wrong Item,Closed
+4795,79154,Poor Packaging,Resolved
+4796,79230,Wrong Item,Resolved
+4797,79248,Missing Item,Open
+4798,79251,Wrong Item,Open
+4799,79256,Payment Issue,Resolved
+4800,79281,Wrong Item,Resolved
+4801,79309,Payment Issue,Closed
+4802,79324,Food Quality,Closed
+4803,79325,Refund,Resolved
+4804,79340,Late Delivery,Open
+4805,79380,Poor Packaging,Closed
+4806,79393,Food Quality,Open
+4807,79398,Refund,Open
+4808,79421,Refund,Open
+4809,79435,Poor Packaging,Open
+4810,79441,Food Quality,Open
+4811,79470,Poor Packaging,Resolved
+4812,79510,Poor Packaging,Open
+4813,79513,Payment Issue,Resolved
+4814,79527,Payment Issue,Resolved
+4815,79554,Wrong Item,Closed
+4816,79574,Payment Issue,Open
+4817,79614,Payment Issue,Resolved
+4818,79615,Payment Issue,Resolved
+4819,79616,Poor Packaging,Resolved
+4820,79645,Missing Item,Open
+4821,79669,Refund,Resolved
+4822,79670,Food Quality,Resolved
+4823,79675,Wrong Item,Resolved
+4824,79699,Payment Issue,Open
+4825,79707,Poor Packaging,Resolved
+4826,79716,Food Quality,Resolved
+4827,79720,Poor Packaging,Closed
+4828,79743,Wrong Item,Closed
+4829,79744,Late Delivery,Closed
+4830,79762,Food Quality,Resolved
+4831,79769,Late Delivery,Open
+4832,79795,Poor Packaging,Closed
+4833,79814,Refund,Closed
+4834,79819,Wrong Item,Resolved
+4835,79826,Missing Item,Closed
+4836,79828,Late Delivery,Open
+4837,79838,Refund,Resolved
+4838,79842,Poor Packaging,Closed
+4839,79864,Late Delivery,Closed
+4840,79871,Refund,Resolved
+4841,79928,Poor Packaging,Closed
+4842,79941,Food Quality,Closed
+4843,79946,Payment Issue,Closed
+4844,79948,Food Quality,Resolved
+4845,79968,Poor Packaging,Open
+4846,80002,Missing Item,Closed
+4847,80066,Missing Item,Resolved
+4848,80071,Food Quality,Open
+4849,80075,Payment Issue,Open
+4850,80080,Late Delivery,Closed
+4851,80168,Missing Item,Open
+4852,80174,Refund,Open
+4853,80201,Payment Issue,Closed
+4854,80216,Payment Issue,Resolved
+4855,80218,Payment Issue,Resolved
+4856,80237,Missing Item,Open
+4857,80272,Payment Issue,Open
+4858,80275,Poor Packaging,Resolved
+4859,80281,Late Delivery,Closed
+4860,80288,Poor Packaging,Closed
+4861,80290,Refund,Open
+4862,80292,Refund,Open
+4863,80300,Late Delivery,Resolved
+4864,80309,Payment Issue,Closed
+4865,80320,Wrong Item,Resolved
+4866,80328,Wrong Item,Resolved
+4867,80335,Refund,Closed
+4868,80367,Refund,Closed
+4869,80370,Food Quality,Closed
+4870,80381,Late Delivery,Open
+4871,80439,Missing Item,Resolved
+4872,80456,Wrong Item,Closed
+4873,80462,Food Quality,Closed
+4874,80493,Late Delivery,Resolved
+4875,80499,Wrong Item,Open
+4876,80550,Missing Item,Closed
+4877,80583,Poor Packaging,Resolved
+4878,80594,Poor Packaging,Open
+4879,80694,Payment Issue,Resolved
+4880,80721,Missing Item,Closed
+4881,80735,Food Quality,Closed
+4882,80753,Payment Issue,Resolved
+4883,80759,Wrong Item,Open
+4884,80765,Wrong Item,Open
+4885,80772,Poor Packaging,Open
+4886,80780,Refund,Closed
+4887,80800,Poor Packaging,Closed
+4888,80816,Missing Item,Resolved
+4889,80817,Payment Issue,Resolved
+4890,80820,Missing Item,Open
+4891,80836,Food Quality,Open
+4892,80861,Refund,Closed
+4893,80884,Food Quality,Open
+4894,80956,Wrong Item,Closed
+4895,80960,Late Delivery,Closed
+4896,80992,Refund,Open
+4897,81002,Payment Issue,Open
+4898,81010,Late Delivery,Resolved
+4899,81058,Poor Packaging,Resolved
+4900,81078,Late Delivery,Open
+4901,81080,Poor Packaging,Resolved
+4902,81095,Payment Issue,Open
+4903,81106,Wrong Item,Open
+4904,81110,Payment Issue,Resolved
+4905,81124,Poor Packaging,Resolved
+4906,81128,Late Delivery,Open
+4907,81132,Refund,Closed
+4908,81146,Missing Item,Closed
+4909,81160,Refund,Open
+4910,81166,Refund,Closed
+4911,81182,Payment Issue,Closed
+4912,81187,Missing Item,Open
+4913,81193,Food Quality,Closed
+4914,81202,Food Quality,Open
+4915,81205,Payment Issue,Open
+4916,81284,Poor Packaging,Resolved
+4917,81308,Missing Item,Open
+4918,81339,Poor Packaging,Closed
+4919,81348,Food Quality,Resolved
+4920,81374,Payment Issue,Open
+4921,81395,Food Quality,Closed
+4922,81396,Missing Item,Closed
+4923,81411,Late Delivery,Resolved
+4924,81424,Missing Item,Closed
+4925,81431,Wrong Item,Resolved
+4926,81438,Food Quality,Open
+4927,81511,Wrong Item,Open
+4928,81513,Late Delivery,Closed
+4929,81523,Refund,Open
+4930,81537,Food Quality,Resolved
+4931,81552,Refund,Resolved
+4932,81568,Poor Packaging,Closed
+4933,81573,Payment Issue,Closed
+4934,81577,Payment Issue,Resolved
+4935,81595,Food Quality,Closed
+4936,81620,Late Delivery,Open
+4937,81627,Late Delivery,Resolved
+4938,81672,Food Quality,Closed
+4939,81709,Wrong Item,Resolved
+4940,81725,Food Quality,Closed
+4941,81726,Refund,Closed
+4942,81766,Payment Issue,Closed
+4943,81828,Missing Item,Resolved
+4944,81832,Poor Packaging,Closed
+4945,81843,Food Quality,Open
+4946,81858,Refund,Closed
+4947,81893,Wrong Item,Resolved
+4948,81899,Poor Packaging,Open
+4949,81903,Poor Packaging,Open
+4950,81912,Poor Packaging,Open
+4951,81920,Missing Item,Open
+4952,81923,Food Quality,Closed
+4953,81990,Refund,Resolved
+4954,81996,Poor Packaging,Open
+4955,82011,Missing Item,Closed
+4956,82046,Refund,Open
+4957,82068,Food Quality,Open
+4958,82107,Wrong Item,Resolved
+4959,82129,Food Quality,Closed
+4960,82152,Wrong Item,Resolved
+4961,82173,Wrong Item,Open
+4962,82177,Late Delivery,Closed
+4963,82178,Payment Issue,Open
+4964,82180,Refund,Resolved
+4965,82181,Payment Issue,Resolved
+4966,82191,Wrong Item,Closed
+4967,82198,Food Quality,Resolved
+4968,82225,Payment Issue,Open
+4969,82251,Missing Item,Resolved
+4970,82262,Wrong Item,Resolved
+4971,82265,Food Quality,Open
+4972,82282,Late Delivery,Open
+4973,82295,Late Delivery,Closed
+4974,82316,Payment Issue,Resolved
+4975,82317,Food Quality,Closed
+4976,82332,Food Quality,Closed
+4977,82341,Missing Item,Closed
+4978,82344,Food Quality,Resolved
+4979,82345,Food Quality,Closed
+4980,82372,Food Quality,Open
+4981,82411,Payment Issue,Open
+4982,82414,Missing Item,Resolved
+4983,82485,Refund,Resolved
+4984,82488,Poor Packaging,Open
+4985,82491,Wrong Item,Resolved
+4986,82512,Wrong Item,Resolved
+4987,82538,Payment Issue,Closed
+4988,82553,Refund,Closed
+4989,82557,Late Delivery,Closed
+4990,82585,Late Delivery,Open
+4991,82634,Food Quality,Resolved
+4992,82650,Poor Packaging,Open
+4993,82680,Poor Packaging,Open
+4994,82718,Refund,Closed
+4995,82724,Refund,Resolved
+4996,82745,Missing Item,Open
+4997,82752,Food Quality,Open
+4998,82755,Payment Issue,Open
+4999,82764,Wrong Item,Closed
+5000,82790,Wrong Item,Open
+5001,82799,Payment Issue,Resolved
+5002,82802,Missing Item,Closed
+5003,82812,Missing Item,Closed
+5004,82844,Wrong Item,Closed
+5005,82864,Poor Packaging,Resolved
+5006,82885,Late Delivery,Closed
+5007,82895,Late Delivery,Resolved
+5008,82905,Poor Packaging,Open
+5009,82908,Food Quality,Resolved
+5010,82914,Missing Item,Closed
+5011,82918,Wrong Item,Open
+5012,82952,Wrong Item,Resolved
+5013,82955,Food Quality,Open
+5014,82961,Missing Item,Closed
+5015,82979,Poor Packaging,Resolved
+5016,82986,Wrong Item,Resolved
+5017,83002,Poor Packaging,Resolved
+5018,83020,Refund,Resolved
+5019,83035,Missing Item,Resolved
+5020,83050,Refund,Resolved
+5021,83070,Wrong Item,Closed
+5022,83084,Late Delivery,Resolved
+5023,83122,Food Quality,Open
+5024,83127,Poor Packaging,Open
+5025,83138,Late Delivery,Open
+5026,83144,Late Delivery,Open
+5027,83163,Payment Issue,Open
+5028,83166,Poor Packaging,Open
+5029,83169,Payment Issue,Resolved
+5030,83189,Payment Issue,Resolved
+5031,83211,Payment Issue,Open
+5032,83218,Wrong Item,Open
+5033,83247,Wrong Item,Open
+5034,83254,Wrong Item,Open
+5035,83265,Refund,Resolved
+5036,83299,Payment Issue,Resolved
+5037,83300,Poor Packaging,Open
+5038,83310,Missing Item,Open
+5039,83313,Refund,Resolved
+5040,83319,Missing Item,Open
+5041,83325,Refund,Resolved
+5042,83351,Late Delivery,Resolved
+5043,83353,Late Delivery,Closed
+5044,83380,Payment Issue,Open
+5045,83433,Missing Item,Resolved
+5046,83450,Refund,Closed
+5047,83473,Food Quality,Closed
+5048,83481,Poor Packaging,Closed
+5049,83484,Missing Item,Closed
+5050,83486,Food Quality,Resolved
+5051,83515,Late Delivery,Open
+5052,83532,Payment Issue,Resolved
+5053,83548,Payment Issue,Open
+5054,83557,Payment Issue,Open
+5055,83559,Poor Packaging,Resolved
+5056,83564,Food Quality,Open
+5057,83590,Late Delivery,Open
+5058,83604,Food Quality,Resolved
+5059,83636,Poor Packaging,Closed
+5060,83637,Refund,Resolved
+5061,83674,Wrong Item,Open
+5062,83700,Payment Issue,Open
+5063,83709,Payment Issue,Open
+5064,83728,Food Quality,Resolved
+5065,83737,Refund,Resolved
+5066,83756,Food Quality,Open
+5067,83773,Wrong Item,Closed
+5068,83803,Late Delivery,Resolved
+5069,83836,Payment Issue,Open
+5070,83852,Poor Packaging,Open
+5071,83874,Food Quality,Closed
+5072,83884,Late Delivery,Open
+5073,83901,Wrong Item,Resolved
+5074,83903,Refund,Open
+5075,83914,Poor Packaging,Open
+5076,83928,Payment Issue,Resolved
+5077,83930,Late Delivery,Open
+5078,84013,Wrong Item,Closed
+5079,84023,Missing Item,Resolved
+5080,84025,Missing Item,Resolved
+5081,84027,Wrong Item,Resolved
+5082,84034,Payment Issue,Open
+5083,84049,Food Quality,Closed
+5084,84071,Payment Issue,Open
+5085,84083,Refund,Open
+5086,84100,Refund,Closed
+5087,84118,Refund,Closed
+5088,84130,Refund,Resolved
+5089,84144,Wrong Item,Closed
+5090,84187,Late Delivery,Resolved
+5091,84203,Refund,Open
+5092,84257,Late Delivery,Resolved
+5093,84287,Late Delivery,Resolved
+5094,84306,Payment Issue,Closed
+5095,84323,Refund,Open
+5096,84324,Late Delivery,Open
+5097,84331,Wrong Item,Closed
+5098,84348,Wrong Item,Open
+5099,84377,Food Quality,Closed
+5100,84407,Poor Packaging,Closed
+5101,84424,Food Quality,Open
+5102,84430,Wrong Item,Closed
+5103,84476,Refund,Closed
+5104,84494,Refund,Resolved
+5105,84510,Refund,Closed
+5106,84596,Late Delivery,Resolved
+5107,84642,Refund,Open
+5108,84655,Late Delivery,Closed
+5109,84692,Poor Packaging,Open
+5110,84706,Wrong Item,Open
+5111,84765,Payment Issue,Closed
+5112,84810,Wrong Item,Resolved
+5113,84841,Missing Item,Open
+5114,84856,Payment Issue,Resolved
+5115,84870,Refund,Open
+5116,84878,Payment Issue,Resolved
+5117,84897,Payment Issue,Open
+5118,84909,Food Quality,Resolved
+5119,84922,Payment Issue,Closed
+5120,84952,Missing Item,Open
+5121,84964,Poor Packaging,Resolved
+5122,84975,Late Delivery,Resolved
+5123,84979,Poor Packaging,Open
+5124,84981,Wrong Item,Closed
+5125,84984,Refund,Resolved
+5126,85005,Payment Issue,Closed
+5127,85021,Missing Item,Open
+5128,85092,Payment Issue,Open
+5129,85093,Payment Issue,Resolved
+5130,85119,Payment Issue,Resolved
+5131,85215,Payment Issue,Closed
+5132,85227,Missing Item,Closed
+5133,85235,Wrong Item,Resolved
+5134,85236,Missing Item,Closed
+5135,85277,Poor Packaging,Open
+5136,85295,Poor Packaging,Resolved
+5137,85310,Late Delivery,Closed
+5138,85341,Payment Issue,Open
+5139,85356,Refund,Open
+5140,85357,Missing Item,Resolved
+5141,85366,Refund,Closed
+5142,85370,Refund,Open
+5143,85400,Payment Issue,Closed
+5144,85421,Wrong Item,Open
+5145,85422,Refund,Open
+5146,85455,Missing Item,Open
+5147,85475,Late Delivery,Resolved
+5148,85484,Wrong Item,Resolved
+5149,85511,Wrong Item,Resolved
+5150,85519,Refund,Closed
+5151,85530,Missing Item,Resolved
+5152,85542,Poor Packaging,Closed
+5153,85568,Poor Packaging,Open
+5154,85593,Missing Item,Open
+5155,85605,Wrong Item,Closed
+5156,85623,Missing Item,Closed
+5157,85656,Refund,Closed
+5158,85668,Payment Issue,Open
+5159,85674,Refund,Resolved
+5160,85675,Refund,Open
+5161,85729,Wrong Item,Closed
+5162,85734,Wrong Item,Open
+5163,85754,Poor Packaging,Resolved
+5164,85792,Wrong Item,Open
+5165,85813,Refund,Closed
+5166,85825,Refund,Resolved
+5167,85844,Missing Item,Open
+5168,85850,Missing Item,Open
+5169,85887,Payment Issue,Resolved
+5170,85895,Poor Packaging,Open
+5171,85908,Refund,Resolved
+5172,85912,Refund,Open
+5173,85918,Late Delivery,Closed
+5174,85925,Payment Issue,Resolved
+5175,85930,Missing Item,Resolved
+5176,85963,Poor Packaging,Resolved
+5177,85979,Late Delivery,Resolved
+5178,85992,Payment Issue,Closed
+5179,86001,Refund,Closed
+5180,86008,Late Delivery,Closed
+5181,86009,Food Quality,Resolved
+5182,86010,Refund,Resolved
+5183,86014,Late Delivery,Closed
+5184,86028,Poor Packaging,Closed
+5185,86031,Food Quality,Resolved
+5186,86080,Missing Item,Resolved
+5187,86101,Missing Item,Open
+5188,86102,Missing Item,Open
+5189,86109,Wrong Item,Closed
+5190,86137,Wrong Item,Closed
+5191,86173,Missing Item,Resolved
+5192,86174,Wrong Item,Resolved
+5193,86185,Missing Item,Resolved
+5194,86225,Poor Packaging,Open
+5195,86270,Refund,Closed
+5196,86326,Food Quality,Closed
+5197,86377,Missing Item,Resolved
+5198,86391,Food Quality,Resolved
+5199,86398,Late Delivery,Closed
+5200,86412,Wrong Item,Closed
+5201,86422,Missing Item,Open
+5202,86434,Poor Packaging,Resolved
+5203,86442,Payment Issue,Resolved
+5204,86461,Refund,Open
+5205,86463,Late Delivery,Open
+5206,86477,Payment Issue,Closed
+5207,86497,Late Delivery,Closed
+5208,86529,Missing Item,Open
+5209,86551,Wrong Item,Closed
+5210,86576,Payment Issue,Resolved
+5211,86623,Poor Packaging,Closed
+5212,86649,Wrong Item,Closed
+5213,86662,Late Delivery,Closed
+5214,86664,Missing Item,Open
+5215,86665,Wrong Item,Resolved
+5216,86712,Late Delivery,Closed
+5217,86748,Wrong Item,Closed
+5218,86790,Missing Item,Closed
+5219,86843,Missing Item,Open
+5220,86861,Refund,Resolved
+5221,86870,Missing Item,Open
+5222,86886,Late Delivery,Open
+5223,86888,Payment Issue,Open
+5224,86907,Missing Item,Closed
+5225,86937,Late Delivery,Resolved
+5226,86938,Wrong Item,Resolved
+5227,86993,Food Quality,Open
+5228,87000,Food Quality,Open
+5229,87007,Poor Packaging,Open
+5230,87012,Food Quality,Open
+5231,87026,Poor Packaging,Closed
+5232,87040,Missing Item,Resolved
+5233,87057,Poor Packaging,Resolved
+5234,87131,Late Delivery,Closed
+5235,87155,Poor Packaging,Closed
+5236,87183,Food Quality,Open
+5237,87201,Food Quality,Resolved
+5238,87223,Food Quality,Open
+5239,87234,Wrong Item,Closed
+5240,87250,Payment Issue,Open
+5241,87261,Poor Packaging,Open
+5242,87266,Food Quality,Resolved
+5243,87285,Late Delivery,Closed
+5244,87310,Poor Packaging,Resolved
+5245,87314,Poor Packaging,Resolved
+5246,87359,Late Delivery,Open
+5247,87386,Poor Packaging,Closed
+5248,87393,Refund,Open
+5249,87407,Payment Issue,Closed
+5250,87428,Poor Packaging,Closed
+5251,87434,Poor Packaging,Closed
+5252,87468,Refund,Resolved
+5253,87485,Poor Packaging,Open
+5254,87512,Missing Item,Resolved
+5255,87515,Poor Packaging,Resolved
+5256,87518,Payment Issue,Closed
+5257,87572,Payment Issue,Closed
+5258,87577,Late Delivery,Resolved
+5259,87636,Late Delivery,Resolved
+5260,87646,Wrong Item,Resolved
+5261,87647,Food Quality,Closed
+5262,87649,Payment Issue,Resolved
+5263,87654,Food Quality,Open
+5264,87659,Payment Issue,Open
+5265,87664,Late Delivery,Closed
+5266,87687,Poor Packaging,Open
+5267,87692,Refund,Open
+5268,87697,Refund,Resolved
+5269,87731,Poor Packaging,Resolved
+5270,87754,Late Delivery,Open
+5271,87760,Missing Item,Resolved
+5272,87809,Missing Item,Open
+5273,87810,Wrong Item,Resolved
+5274,87829,Food Quality,Open
+5275,87840,Late Delivery,Open
+5276,87868,Food Quality,Open
+5277,87881,Wrong Item,Closed
+5278,87883,Wrong Item,Open
+5279,87885,Food Quality,Closed
+5280,87900,Poor Packaging,Resolved
+5281,87918,Food Quality,Closed
+5282,87926,Late Delivery,Open
+5283,87937,Refund,Closed
+5284,87954,Missing Item,Resolved
+5285,87969,Food Quality,Closed
+5286,87990,Wrong Item,Resolved
+5287,88010,Food Quality,Resolved
+5288,88037,Late Delivery,Open
+5289,88048,Refund,Open
+5290,88052,Missing Item,Resolved
+5291,88067,Wrong Item,Resolved
+5292,88071,Payment Issue,Resolved
+5293,88097,Poor Packaging,Open
+5294,88121,Payment Issue,Open
+5295,88136,Wrong Item,Resolved
+5296,88145,Wrong Item,Resolved
+5297,88147,Poor Packaging,Resolved
+5298,88169,Late Delivery,Closed
+5299,88194,Food Quality,Closed
+5300,88200,Refund,Open
+5301,88229,Food Quality,Open
+5302,88257,Wrong Item,Resolved
+5303,88282,Poor Packaging,Open
+5304,88298,Food Quality,Open
+5305,88312,Wrong Item,Resolved
+5306,88323,Refund,Closed
+5307,88327,Missing Item,Open
+5308,88333,Payment Issue,Resolved
+5309,88337,Missing Item,Open
+5310,88352,Poor Packaging,Open
+5311,88379,Payment Issue,Resolved
+5312,88431,Wrong Item,Resolved
+5313,88445,Poor Packaging,Open
+5314,88454,Missing Item,Closed
+5315,88483,Payment Issue,Open
+5316,88504,Refund,Resolved
+5317,88520,Late Delivery,Closed
+5318,88522,Missing Item,Closed
+5319,88552,Refund,Resolved
+5320,88637,Refund,Closed
+5321,88638,Missing Item,Open
+5322,88657,Wrong Item,Closed
+5323,88675,Food Quality,Closed
+5324,88691,Payment Issue,Resolved
+5325,88702,Wrong Item,Closed
+5326,88719,Payment Issue,Open
+5327,88746,Payment Issue,Closed
+5328,88761,Wrong Item,Closed
+5329,88782,Food Quality,Open
+5330,88783,Wrong Item,Closed
+5331,88788,Food Quality,Open
+5332,88794,Missing Item,Open
+5333,88806,Late Delivery,Closed
+5334,88823,Food Quality,Resolved
+5335,88828,Payment Issue,Open
+5336,88840,Late Delivery,Open
+5337,88851,Poor Packaging,Closed
+5338,88860,Late Delivery,Closed
+5339,88888,Late Delivery,Resolved
+5340,88889,Food Quality,Open
+5341,88913,Refund,Open
+5342,88932,Wrong Item,Closed
+5343,88952,Wrong Item,Resolved
+5344,88958,Refund,Closed
+5345,88990,Food Quality,Closed
+5346,89009,Food Quality,Open
+5347,89051,Food Quality,Closed
+5348,89076,Refund,Closed
+5349,89080,Refund,Resolved
+5350,89127,Late Delivery,Closed
+5351,89143,Missing Item,Resolved
+5352,89160,Refund,Open
+5353,89173,Poor Packaging,Closed
+5354,89204,Refund,Open
+5355,89205,Late Delivery,Resolved
+5356,89207,Refund,Closed
+5357,89210,Food Quality,Open
+5358,89217,Missing Item,Closed
+5359,89220,Late Delivery,Open
+5360,89254,Payment Issue,Closed
+5361,89314,Poor Packaging,Open
+5362,89354,Food Quality,Closed
+5363,89356,Poor Packaging,Resolved
+5364,89366,Late Delivery,Resolved
+5365,89369,Wrong Item,Open
+5366,89377,Payment Issue,Closed
+5367,89379,Missing Item,Open
+5368,89385,Poor Packaging,Closed
+5369,89388,Wrong Item,Open
+5370,89398,Food Quality,Resolved
+5371,89407,Missing Item,Open
+5372,89443,Food Quality,Resolved
+5373,89454,Poor Packaging,Resolved
+5374,89458,Food Quality,Resolved
+5375,89476,Poor Packaging,Open
+5376,89487,Missing Item,Resolved
+5377,89492,Wrong Item,Open
+5378,89515,Missing Item,Resolved
+5379,89522,Missing Item,Closed
+5380,89525,Wrong Item,Open
+5381,89543,Late Delivery,Closed
+5382,89545,Late Delivery,Resolved
+5383,89550,Food Quality,Resolved
+5384,89551,Payment Issue,Closed
+5385,89559,Payment Issue,Closed
+5386,89569,Refund,Resolved
+5387,89588,Wrong Item,Open
+5388,89653,Wrong Item,Closed
+5389,89654,Food Quality,Open
+5390,89726,Missing Item,Closed
+5391,89757,Late Delivery,Resolved
+5392,89779,Wrong Item,Open
+5393,89800,Payment Issue,Closed
+5394,89811,Missing Item,Resolved
+5395,89854,Food Quality,Closed
+5396,89868,Poor Packaging,Open
+5397,89878,Payment Issue,Resolved
+5398,89879,Wrong Item,Resolved
+5399,89886,Poor Packaging,Open
+5400,89887,Poor Packaging,Resolved
+5401,89895,Food Quality,Resolved
+5402,89899,Refund,Resolved
+5403,89909,Wrong Item,Resolved
+5404,89950,Food Quality,Resolved
+5405,89969,Payment Issue,Closed
+5406,89988,Wrong Item,Resolved
+5407,90012,Missing Item,Closed
+5408,90023,Food Quality,Open
+5409,90025,Wrong Item,Closed
+5410,90045,Missing Item,Resolved
+5411,90064,Food Quality,Closed
+5412,90115,Poor Packaging,Resolved
+5413,90139,Missing Item,Closed
+5414,90147,Wrong Item,Open
+5415,90152,Food Quality,Open
+5416,90194,Refund,Open
+5417,90201,Missing Item,Open
+5418,90203,Wrong Item,Open
+5419,90214,Wrong Item,Resolved
+5420,90217,Food Quality,Resolved
+5421,90241,Payment Issue,Open
+5422,90244,Missing Item,Open
+5423,90248,Poor Packaging,Closed
+5424,90251,Payment Issue,Resolved
+5425,90259,Refund,Open
+5426,90260,Refund,Resolved
+5427,90283,Refund,Resolved
+5428,90287,Payment Issue,Closed
+5429,90298,Missing Item,Resolved
+5430,90300,Payment Issue,Open
+5431,90377,Missing Item,Resolved
+5432,90409,Food Quality,Resolved
+5433,90419,Wrong Item,Resolved
+5434,90426,Poor Packaging,Closed
+5435,90427,Payment Issue,Resolved
+5436,90449,Missing Item,Open
+5437,90472,Late Delivery,Open
+5438,90487,Payment Issue,Closed
+5439,90495,Wrong Item,Closed
+5440,90511,Wrong Item,Closed
+5441,90521,Food Quality,Open
+5442,90543,Refund,Resolved
+5443,90567,Poor Packaging,Open
+5444,90616,Poor Packaging,Open
+5445,90618,Missing Item,Open
+5446,90628,Food Quality,Resolved
+5447,90629,Wrong Item,Open
+5448,90664,Late Delivery,Resolved
+5449,90705,Food Quality,Closed
+5450,90715,Food Quality,Resolved
+5451,90775,Food Quality,Resolved
+5452,90778,Late Delivery,Closed
+5453,90842,Missing Item,Resolved
+5454,90866,Late Delivery,Resolved
+5455,90885,Payment Issue,Resolved
+5456,90909,Food Quality,Resolved
+5457,90923,Payment Issue,Closed
+5458,90936,Late Delivery,Open
+5459,90943,Missing Item,Resolved
+5460,90975,Missing Item,Resolved
+5461,90998,Payment Issue,Open
+5462,91018,Poor Packaging,Open
+5463,91032,Food Quality,Resolved
+5464,91036,Poor Packaging,Resolved
+5465,91057,Wrong Item,Open
+5466,91093,Payment Issue,Open
+5467,91120,Food Quality,Resolved
+5468,91128,Refund,Closed
+5469,91136,Payment Issue,Open
+5470,91162,Poor Packaging,Open
+5471,91185,Wrong Item,Resolved
+5472,91211,Late Delivery,Open
+5473,91222,Wrong Item,Open
+5474,91223,Poor Packaging,Resolved
+5475,91225,Food Quality,Closed
+5476,91252,Food Quality,Resolved
+5477,91267,Payment Issue,Open
+5478,91268,Food Quality,Closed
+5479,91269,Refund,Open
+5480,91282,Refund,Resolved
+5481,91303,Missing Item,Closed
+5482,91340,Poor Packaging,Closed
+5483,91352,Food Quality,Closed
+5484,91357,Wrong Item,Closed
+5485,91359,Poor Packaging,Open
+5486,91364,Wrong Item,Closed
+5487,91416,Food Quality,Open
+5488,91453,Payment Issue,Resolved
+5489,91463,Payment Issue,Open
+5490,91472,Missing Item,Open
+5491,91481,Food Quality,Closed
+5492,91540,Late Delivery,Open
+5493,91546,Missing Item,Closed
+5494,91549,Food Quality,Resolved
+5495,91572,Missing Item,Resolved
+5496,91577,Missing Item,Resolved
+5497,91586,Payment Issue,Resolved
+5498,91596,Food Quality,Closed
+5499,91638,Missing Item,Open
+5500,91655,Poor Packaging,Closed
+5501,91688,Wrong Item,Resolved
+5502,91695,Refund,Open
+5503,91702,Payment Issue,Closed
+5504,91716,Food Quality,Open
+5505,91738,Poor Packaging,Resolved
+5506,91750,Late Delivery,Open
+5507,91777,Food Quality,Closed
+5508,91813,Payment Issue,Resolved
+5509,91857,Wrong Item,Open
+5510,91860,Payment Issue,Open
+5511,91870,Food Quality,Open
+5512,91874,Missing Item,Resolved
+5513,91879,Payment Issue,Open
+5514,91881,Poor Packaging,Open
+5515,91882,Food Quality,Closed
+5516,91885,Missing Item,Resolved
+5517,91924,Food Quality,Closed
+5518,91925,Missing Item,Resolved
+5519,91940,Missing Item,Resolved
+5520,91957,Wrong Item,Open
+5521,91978,Missing Item,Open
+5522,91989,Payment Issue,Resolved
+5523,92038,Food Quality,Closed
+5524,92043,Wrong Item,Resolved
+5525,92076,Poor Packaging,Open
+5526,92106,Missing Item,Closed
+5527,92114,Payment Issue,Closed
+5528,92141,Late Delivery,Closed
+5529,92145,Wrong Item,Resolved
+5530,92148,Poor Packaging,Resolved
+5531,92164,Late Delivery,Closed
+5532,92165,Poor Packaging,Open
+5533,92195,Poor Packaging,Closed
+5534,92270,Food Quality,Open
+5535,92282,Wrong Item,Resolved
+5536,92334,Refund,Open
+5537,92337,Refund,Open
+5538,92385,Late Delivery,Closed
+5539,92388,Wrong Item,Closed
+5540,92400,Missing Item,Closed
+5541,92401,Wrong Item,Resolved
+5542,92411,Food Quality,Resolved
+5543,92424,Late Delivery,Resolved
+5544,92451,Wrong Item,Open
+5545,92462,Missing Item,Closed
+5546,92467,Refund,Resolved
+5547,92507,Missing Item,Open
+5548,92608,Refund,Open
+5549,92636,Payment Issue,Closed
+5550,92637,Refund,Open
+5551,92654,Late Delivery,Closed
+5552,92657,Food Quality,Open
+5553,92659,Wrong Item,Resolved
+5554,92668,Food Quality,Open
+5555,92682,Missing Item,Closed
+5556,92737,Wrong Item,Closed
+5557,92741,Payment Issue,Closed
+5558,92762,Refund,Resolved
+5559,92764,Payment Issue,Resolved
+5560,92787,Food Quality,Open
+5561,92792,Poor Packaging,Closed
+5562,92807,Refund,Open
+5563,92813,Missing Item,Open
+5564,92816,Refund,Closed
+5565,92845,Food Quality,Closed
+5566,92856,Missing Item,Open
+5567,92871,Food Quality,Resolved
+5568,92902,Poor Packaging,Open
+5569,92908,Food Quality,Resolved
+5570,92934,Missing Item,Open
+5571,92949,Missing Item,Closed
+5572,92950,Wrong Item,Closed
+5573,92956,Wrong Item,Resolved
+5574,92979,Payment Issue,Resolved
+5575,92983,Food Quality,Open
+5576,92993,Missing Item,Resolved
+5577,92998,Refund,Open
+5578,93001,Late Delivery,Open
+5579,93016,Wrong Item,Resolved
+5580,93032,Wrong Item,Closed
+5581,93036,Wrong Item,Closed
+5582,93059,Payment Issue,Open
+5583,93074,Late Delivery,Open
+5584,93082,Refund,Resolved
+5585,93139,Late Delivery,Resolved
+5586,93149,Poor Packaging,Resolved
+5587,93151,Poor Packaging,Closed
+5588,93160,Poor Packaging,Open
+5589,93178,Wrong Item,Open
+5590,93187,Late Delivery,Resolved
+5591,93209,Payment Issue,Closed
+5592,93221,Food Quality,Closed
+5593,93229,Poor Packaging,Resolved
+5594,93247,Late Delivery,Open
+5595,93252,Refund,Resolved
+5596,93260,Payment Issue,Closed
+5597,93262,Food Quality,Closed
+5598,93263,Payment Issue,Open
+5599,93270,Poor Packaging,Resolved
+5600,93273,Payment Issue,Open
+5601,93307,Poor Packaging,Closed
+5602,93333,Missing Item,Resolved
+5603,93359,Poor Packaging,Closed
+5604,93382,Payment Issue,Closed
+5605,93421,Wrong Item,Closed
+5606,93462,Refund,Open
+5607,93484,Missing Item,Open
+5608,93502,Food Quality,Open
+5609,93516,Wrong Item,Open
+5610,93561,Missing Item,Open
+5611,93568,Food Quality,Closed
+5612,93581,Refund,Open
+5613,93582,Food Quality,Open
+5614,93620,Wrong Item,Open
+5615,93642,Late Delivery,Closed
+5616,93653,Late Delivery,Open
+5617,93655,Refund,Resolved
+5618,93675,Refund,Open
+5619,93679,Wrong Item,Open
+5620,93717,Missing Item,Resolved
+5621,93726,Refund,Closed
+5622,93745,Late Delivery,Resolved
+5623,93746,Late Delivery,Closed
+5624,93760,Missing Item,Open
+5625,93790,Poor Packaging,Closed
+5626,93797,Food Quality,Resolved
+5627,93820,Wrong Item,Open
+5628,93830,Wrong Item,Open
+5629,93842,Missing Item,Open
+5630,93890,Food Quality,Closed
+5631,93900,Late Delivery,Open
+5632,93911,Wrong Item,Resolved
+5633,93912,Food Quality,Closed
+5634,93915,Food Quality,Closed
+5635,93943,Wrong Item,Resolved
+5636,93945,Poor Packaging,Closed
+5637,93962,Wrong Item,Open
+5638,93963,Refund,Open
+5639,93980,Wrong Item,Closed
+5640,93993,Payment Issue,Resolved
+5641,94006,Refund,Closed
+5642,94045,Late Delivery,Resolved
+5643,94083,Payment Issue,Resolved
+5644,94084,Food Quality,Open
+5645,94105,Wrong Item,Closed
+5646,94109,Poor Packaging,Resolved
+5647,94150,Poor Packaging,Open
+5648,94163,Wrong Item,Closed
+5649,94170,Late Delivery,Open
+5650,94188,Food Quality,Closed
+5651,94200,Wrong Item,Closed
+5652,94241,Late Delivery,Open
+5653,94249,Missing Item,Resolved
+5654,94250,Late Delivery,Closed
+5655,94263,Food Quality,Closed
+5656,94270,Poor Packaging,Open
+5657,94273,Payment Issue,Open
+5658,94292,Poor Packaging,Resolved
+5659,94301,Late Delivery,Open
+5660,94302,Missing Item,Closed
+5661,94325,Late Delivery,Resolved
+5662,94352,Late Delivery,Closed
+5663,94354,Missing Item,Open
+5664,94374,Refund,Open
+5665,94377,Missing Item,Open
+5666,94388,Late Delivery,Open
+5667,94399,Wrong Item,Resolved
+5668,94415,Poor Packaging,Open
+5669,94434,Missing Item,Resolved
+5670,94460,Missing Item,Resolved
+5671,94466,Refund,Resolved
+5672,94478,Refund,Closed
+5673,94495,Wrong Item,Closed
+5674,94546,Late Delivery,Closed
+5675,94555,Payment Issue,Closed
+5676,94578,Food Quality,Open
+5677,94588,Poor Packaging,Closed
+5678,94591,Late Delivery,Closed
+5679,94597,Refund,Resolved
+5680,94642,Wrong Item,Open
+5681,94666,Food Quality,Closed
+5682,94671,Late Delivery,Resolved
+5683,94673,Refund,Closed
+5684,94675,Refund,Open
+5685,94692,Missing Item,Resolved
+5686,94723,Food Quality,Open
+5687,94726,Wrong Item,Closed
+5688,94734,Wrong Item,Closed
+5689,94757,Poor Packaging,Open
+5690,94781,Wrong Item,Closed
+5691,94799,Refund,Open
+5692,94807,Poor Packaging,Resolved
+5693,94835,Late Delivery,Resolved
+5694,94857,Poor Packaging,Closed
+5695,94891,Late Delivery,Open
+5696,94900,Payment Issue,Closed
+5697,94941,Poor Packaging,Open
+5698,94962,Refund,Resolved
+5699,95003,Refund,Resolved
+5700,95015,Food Quality,Resolved
+5701,95017,Poor Packaging,Open
+5702,95046,Payment Issue,Open
+5703,95056,Poor Packaging,Open
+5704,95061,Late Delivery,Resolved
+5705,95068,Food Quality,Open
+5706,95087,Payment Issue,Closed
+5707,95110,Late Delivery,Open
+5708,95128,Poor Packaging,Resolved
+5709,95129,Refund,Open
+5710,95133,Payment Issue,Open
+5711,95157,Poor Packaging,Resolved
+5712,95166,Poor Packaging,Closed
+5713,95177,Wrong Item,Resolved
+5714,95180,Late Delivery,Closed
+5715,95190,Payment Issue,Resolved
+5716,95191,Missing Item,Closed
+5717,95195,Food Quality,Open
+5718,95250,Payment Issue,Resolved
+5719,95357,Wrong Item,Resolved
+5720,95363,Late Delivery,Closed
+5721,95382,Poor Packaging,Resolved
+5722,95396,Food Quality,Closed
+5723,95408,Refund,Resolved
+5724,95421,Food Quality,Open
+5725,95423,Wrong Item,Closed
+5726,95438,Payment Issue,Open
+5727,95459,Missing Item,Open
+5728,95481,Food Quality,Resolved
+5729,95482,Refund,Closed
+5730,95492,Payment Issue,Resolved
+5731,95498,Food Quality,Open
+5732,95545,Refund,Resolved
+5733,95548,Wrong Item,Resolved
+5734,95549,Missing Item,Closed
+5735,95585,Refund,Closed
+5736,95586,Late Delivery,Open
+5737,95594,Payment Issue,Resolved
+5738,95601,Late Delivery,Resolved
+5739,95609,Food Quality,Open
+5740,95665,Refund,Open
+5741,95671,Wrong Item,Closed
+5742,95680,Payment Issue,Closed
+5743,95688,Payment Issue,Open
+5744,95704,Food Quality,Closed
+5745,95710,Missing Item,Resolved
+5746,95735,Payment Issue,Closed
+5747,95752,Refund,Closed
+5748,95767,Poor Packaging,Closed
+5749,95769,Wrong Item,Closed
+5750,95803,Poor Packaging,Closed
+5751,95838,Poor Packaging,Closed
+5752,95853,Late Delivery,Closed
+5753,95874,Late Delivery,Closed
+5754,95878,Payment Issue,Resolved
+5755,95882,Poor Packaging,Open
+5756,95916,Poor Packaging,Resolved
+5757,95918,Wrong Item,Closed
+5758,95921,Poor Packaging,Open
+5759,95942,Missing Item,Resolved
+5760,95948,Late Delivery,Open
+5761,95976,Missing Item,Open
+5762,95985,Missing Item,Open
+5763,96001,Refund,Resolved
+5764,96021,Poor Packaging,Closed
+5765,96044,Wrong Item,Closed
+5766,96130,Food Quality,Resolved
+5767,96137,Poor Packaging,Resolved
+5768,96155,Missing Item,Resolved
+5769,96176,Food Quality,Closed
+5770,96183,Poor Packaging,Closed
+5771,96214,Wrong Item,Closed
+5772,96221,Missing Item,Closed
+5773,96227,Missing Item,Closed
+5774,96245,Late Delivery,Resolved
+5775,96260,Late Delivery,Open
+5776,96263,Missing Item,Resolved
+5777,96268,Food Quality,Closed
+5778,96277,Refund,Open
+5779,96303,Poor Packaging,Open
+5780,96317,Food Quality,Open
+5781,96321,Refund,Closed
+5782,96340,Poor Packaging,Closed
+5783,96370,Wrong Item,Open
+5784,96392,Payment Issue,Resolved
+5785,96450,Food Quality,Open
+5786,96458,Wrong Item,Resolved
+5787,96469,Payment Issue,Closed
+5788,96473,Poor Packaging,Open
+5789,96494,Wrong Item,Open
+5790,96495,Late Delivery,Open
+5791,96496,Missing Item,Open
+5792,96545,Payment Issue,Resolved
+5793,96552,Food Quality,Open
+5794,96554,Refund,Closed
+5795,96561,Food Quality,Resolved
+5796,96579,Refund,Closed
+5797,96580,Late Delivery,Open
+5798,96599,Missing Item,Closed
+5799,96602,Missing Item,Closed
+5800,96611,Food Quality,Resolved
+5801,96655,Poor Packaging,Open
+5802,96661,Wrong Item,Open
+5803,96662,Poor Packaging,Resolved
+5804,96682,Wrong Item,Open
+5805,96688,Food Quality,Closed
+5806,96719,Late Delivery,Open
+5807,96726,Missing Item,Closed
+5808,96731,Late Delivery,Open
+5809,96808,Refund,Open
+5810,96809,Wrong Item,Resolved
+5811,96858,Wrong Item,Closed
+5812,96860,Food Quality,Open
+5813,96861,Missing Item,Resolved
+5814,96869,Wrong Item,Open
+5815,96876,Missing Item,Resolved
+5816,96882,Refund,Closed
+5817,96884,Wrong Item,Closed
+5818,96915,Refund,Open
+5819,96981,Late Delivery,Resolved
+5820,97023,Refund,Open
+5821,97025,Refund,Closed
+5822,97043,Refund,Closed
+5823,97060,Food Quality,Resolved
+5824,97079,Payment Issue,Open
+5825,97085,Missing Item,Closed
+5826,97092,Wrong Item,Open
+5827,97094,Food Quality,Closed
+5828,97103,Poor Packaging,Open
+5829,97121,Poor Packaging,Open
+5830,97132,Late Delivery,Closed
+5831,97150,Wrong Item,Closed
+5832,97154,Late Delivery,Resolved
+5833,97209,Food Quality,Open
+5834,97213,Missing Item,Open
+5835,97241,Late Delivery,Closed
+5836,97258,Payment Issue,Closed
+5837,97259,Payment Issue,Closed
+5838,97294,Food Quality,Closed
+5839,97326,Food Quality,Closed
+5840,97333,Missing Item,Resolved
+5841,97368,Refund,Open
+5842,97372,Refund,Resolved
+5843,97378,Poor Packaging,Open
+5844,97379,Food Quality,Resolved
+5845,97398,Payment Issue,Resolved
+5846,97405,Wrong Item,Resolved
+5847,97426,Late Delivery,Resolved
+5848,97427,Wrong Item,Closed
+5849,97446,Payment Issue,Closed
+5850,97447,Late Delivery,Resolved
+5851,97453,Poor Packaging,Closed
+5852,97458,Food Quality,Closed
+5853,97460,Poor Packaging,Resolved
+5854,97471,Refund,Closed
+5855,97474,Poor Packaging,Open
+5856,97480,Wrong Item,Closed
+5857,97540,Wrong Item,Resolved
+5858,97562,Late Delivery,Resolved
+5859,97565,Late Delivery,Resolved
+5860,97569,Late Delivery,Resolved
+5861,97584,Payment Issue,Open
+5862,97596,Poor Packaging,Open
+5863,97634,Payment Issue,Closed
+5864,97689,Payment Issue,Closed
+5865,97695,Payment Issue,Closed
+5866,97697,Wrong Item,Closed
+5867,97698,Payment Issue,Closed
+5868,97709,Food Quality,Resolved
+5869,97719,Payment Issue,Open
+5870,97726,Late Delivery,Open
+5871,97731,Late Delivery,Resolved
+5872,97732,Poor Packaging,Resolved
+5873,97752,Food Quality,Closed
+5874,97757,Missing Item,Closed
+5875,97780,Food Quality,Closed
+5876,97782,Wrong Item,Resolved
+5877,97794,Wrong Item,Open
+5878,97815,Poor Packaging,Open
+5879,97840,Late Delivery,Closed
+5880,97866,Missing Item,Open
+5881,97899,Poor Packaging,Open
+5882,97932,Poor Packaging,Open
+5883,97942,Refund,Open
+5884,97959,Food Quality,Open
+5885,97963,Payment Issue,Closed
+5886,97972,Late Delivery,Closed
+5887,98024,Missing Item,Closed
+5888,98029,Poor Packaging,Resolved
+5889,98034,Late Delivery,Open
+5890,98035,Wrong Item,Open
+5891,98121,Late Delivery,Resolved
+5892,98125,Late Delivery,Closed
+5893,98131,Missing Item,Open
+5894,98164,Poor Packaging,Resolved
+5895,98221,Late Delivery,Closed
+5896,98257,Refund,Closed
+5897,98266,Poor Packaging,Closed
+5898,98272,Payment Issue,Resolved
+5899,98282,Payment Issue,Closed
+5900,98291,Wrong Item,Open
+5901,98335,Food Quality,Closed
+5902,98340,Refund,Open
+5903,98346,Late Delivery,Resolved
+5904,98348,Payment Issue,Open
+5905,98357,Missing Item,Resolved
+5906,98360,Payment Issue,Resolved
+5907,98371,Late Delivery,Resolved
+5908,98381,Wrong Item,Resolved
+5909,98403,Food Quality,Open
+5910,98426,Payment Issue,Closed
+5911,98464,Refund,Closed
+5912,98468,Payment Issue,Open
+5913,98506,Poor Packaging,Closed
+5914,98522,Late Delivery,Resolved
+5915,98534,Wrong Item,Resolved
+5916,98540,Payment Issue,Resolved
+5917,98546,Missing Item,Open
+5918,98549,Missing Item,Open
+5919,98577,Payment Issue,Open
+5920,98587,Wrong Item,Closed
+5921,98596,Poor Packaging,Closed
+5922,98610,Food Quality,Resolved
+5923,98643,Payment Issue,Resolved
+5924,98645,Late Delivery,Open
+5925,98648,Payment Issue,Resolved
+5926,98649,Food Quality,Open
+5927,98670,Food Quality,Closed
+5928,98684,Late Delivery,Open
+5929,98710,Refund,Resolved
+5930,98716,Late Delivery,Resolved
+5931,98718,Payment Issue,Closed
+5932,98719,Missing Item,Resolved
+5933,98733,Poor Packaging,Resolved
+5934,98742,Payment Issue,Open
+5935,98750,Food Quality,Resolved
+5936,98772,Food Quality,Open
+5937,98778,Missing Item,Closed
+5938,98784,Late Delivery,Closed
+5939,98803,Missing Item,Resolved
+5940,98817,Payment Issue,Closed
+5941,98819,Missing Item,Resolved
+5942,98835,Payment Issue,Closed
+5943,98856,Wrong Item,Closed
+5944,98865,Poor Packaging,Closed
+5945,98868,Wrong Item,Resolved
+5946,98872,Wrong Item,Resolved
+5947,98877,Wrong Item,Resolved
+5948,98893,Poor Packaging,Open
+5949,98908,Missing Item,Closed
+5950,98914,Wrong Item,Resolved
+5951,98928,Wrong Item,Closed
+5952,98932,Payment Issue,Resolved
+5953,98963,Late Delivery,Open
+5954,98970,Wrong Item,Open
+5955,98973,Refund,Closed
+5956,98975,Wrong Item,Closed
+5957,99005,Late Delivery,Closed
+5958,99037,Food Quality,Open
+5959,99054,Food Quality,Resolved
+5960,99058,Missing Item,Resolved
+5961,99062,Payment Issue,Resolved
+5962,99113,Late Delivery,Resolved
+5963,99115,Wrong Item,Open
+5964,99135,Refund,Closed
+5965,99140,Missing Item,Open
+5966,99146,Refund,Open
+5967,99185,Missing Item,Open
+5968,99209,Wrong Item,Open
+5969,99227,Poor Packaging,Open
+5970,99236,Missing Item,Closed
+5971,99294,Payment Issue,Closed
+5972,99350,Refund,Resolved
+5973,99382,Refund,Resolved
+5974,99391,Missing Item,Resolved
+5975,99416,Poor Packaging,Resolved
+5976,99421,Missing Item,Resolved
+5977,99442,Missing Item,Resolved
+5978,99445,Late Delivery,Closed
+5979,99472,Refund,Open
+5980,99495,Refund,Resolved
+5981,99522,Wrong Item,Open
+5982,99546,Wrong Item,Closed
+5983,99552,Poor Packaging,Closed
+5984,99591,Refund,Open
+5985,99609,Wrong Item,Open
+5986,99677,Late Delivery,Open
+5987,99692,Food Quality,Resolved
+5988,99722,Poor Packaging,Resolved
+5989,99727,Wrong Item,Open
+5990,99753,Refund,Open
+5991,99754,Poor Packaging,Closed
+5992,99760,Food Quality,Resolved
+5993,99761,Missing Item,Closed
+5994,99762,Food Quality,Closed
+5995,99773,Payment Issue,Closed
+5996,99788,Late Delivery,Resolved
+5997,99792,Food Quality,Resolved
+5998,99822,Poor Packaging,Open
+5999,99823,Payment Issue,Closed
+6000,99842,Late Delivery,Closed
+6001,99845,Poor Packaging,Resolved
+6002,99857,Food Quality,Resolved
+6003,99858,Late Delivery,Closed
+6004,99862,Payment Issue,Closed
+6005,99875,Missing Item,Closed
+6006,99886,Missing Item,Open
+6007,99902,Wrong Item,Closed
+6008,99910,Payment Issue,Closed
+6009,99976,Refund,Resolved
+6010,99999,Refund,Closed
